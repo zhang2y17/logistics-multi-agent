@@ -1,0 +1,14 @@
+{
+  "version": "3.4.7",
+  "tools": [
+    "bin",
+    "capacity",
+    "contract",
+    "inventory",
+    "route",
+    "sku"
+  ],
+  "transport": "in_process_mcp",
+  "valid_lookup": true,
+  "invalid_id_rejected": true
+}

@@ -1,0 +1,6 @@
+{
+  "python": "3.10.21",
+  "langgraph": "1.1.6",
+  "pydantic": "2.13.5",
+  "execution_mode": "rules"
+}

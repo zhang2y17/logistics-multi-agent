@@ -1,0 +1,9722 @@
+[
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-02",
+    "capacity_kg": 12000,
+    "used_kg": 4557
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-03",
+    "capacity_kg": 12000,
+    "used_kg": 4384
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-04",
+    "capacity_kg": 12000,
+    "used_kg": 4459
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-05",
+    "capacity_kg": 12000,
+    "used_kg": 6952
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-06",
+    "capacity_kg": 12000,
+    "used_kg": 6177
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-07",
+    "capacity_kg": 12000,
+    "used_kg": 6743
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-08",
+    "capacity_kg": 12000,
+    "used_kg": 3286
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-09",
+    "capacity_kg": 12000,
+    "used_kg": 1882
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-10",
+    "capacity_kg": 12000,
+    "used_kg": 6314
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-11",
+    "capacity_kg": 12000,
+    "used_kg": 4941
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-12",
+    "capacity_kg": 12000,
+    "used_kg": 5765
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-13",
+    "capacity_kg": 12000,
+    "used_kg": 9360
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-14",
+    "capacity_kg": 12000,
+    "used_kg": 10751
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-15",
+    "capacity_kg": 12000,
+    "used_kg": 8186
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-16",
+    "capacity_kg": 12000,
+    "used_kg": 4756
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-17",
+    "capacity_kg": 12000,
+    "used_kg": 4770
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-18",
+    "capacity_kg": 12000,
+    "used_kg": 7886
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-19",
+    "capacity_kg": 12000,
+    "used_kg": 6990
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-20",
+    "capacity_kg": 12000,
+    "used_kg": 8885
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-21",
+    "capacity_kg": 12000,
+    "used_kg": 10227
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-22",
+    "capacity_kg": 12000,
+    "used_kg": 6522
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-23",
+    "capacity_kg": 12000,
+    "used_kg": 11169
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-24",
+    "capacity_kg": 12000,
+    "used_kg": 2776
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-25",
+    "capacity_kg": 12000,
+    "used_kg": 9597
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-26",
+    "capacity_kg": 12000,
+    "used_kg": 10256
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-27",
+    "capacity_kg": 12000,
+    "used_kg": 6379
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-28",
+    "capacity_kg": 12000,
+    "used_kg": 7404
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-29",
+    "capacity_kg": 12000,
+    "used_kg": 4860
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-11-30",
+    "capacity_kg": 12000,
+    "used_kg": 6635
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-12-01",
+    "capacity_kg": 12000,
+    "used_kg": 7541
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-12-02",
+    "capacity_kg": 12000,
+    "used_kg": 5952
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-12-03",
+    "capacity_kg": 12000,
+    "used_kg": 9747
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-12-04",
+    "capacity_kg": 12000,
+    "used_kg": 9947
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-12-05",
+    "capacity_kg": 12000,
+    "used_kg": 8040
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-12-06",
+    "capacity_kg": 12000,
+    "used_kg": 5777
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-12-07",
+    "capacity_kg": 12000,
+    "used_kg": 6955
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-12-08",
+    "capacity_kg": 12000,
+    "used_kg": 4645
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-12-09",
+    "capacity_kg": 12000,
+    "used_kg": 10582
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-12-10",
+    "capacity_kg": 12000,
+    "used_kg": 4110
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-12-11",
+    "capacity_kg": 12000,
+    "used_kg": 5581
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-12-12",
+    "capacity_kg": 12000,
+    "used_kg": 10233
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-12-13",
+    "capacity_kg": 12000,
+    "used_kg": 3990
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-12-14",
+    "capacity_kg": 12000,
+    "used_kg": 9588
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-12-15",
+    "capacity_kg": 12000,
+    "used_kg": 7079
+  },
+  {
+    "carrier_id": "C001",
+    "date": "2026-12-16",
+    "capacity_kg": 12000,
+    "used_kg": 10947
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-02",
+    "capacity_kg": 43000,
+    "used_kg": 12746
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-03",
+    "capacity_kg": 43000,
+    "used_kg": 37600
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-04",
+    "capacity_kg": 43000,
+    "used_kg": 22953
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-05",
+    "capacity_kg": 43000,
+    "used_kg": 23919
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-06",
+    "capacity_kg": 43000,
+    "used_kg": 40424
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-07",
+    "capacity_kg": 43000,
+    "used_kg": 18902
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-08",
+    "capacity_kg": 43000,
+    "used_kg": 33329
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-09",
+    "capacity_kg": 43000,
+    "used_kg": 30591
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-10",
+    "capacity_kg": 43000,
+    "used_kg": 8869
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-11",
+    "capacity_kg": 43000,
+    "used_kg": 28676
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-12",
+    "capacity_kg": 43000,
+    "used_kg": 19669
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-13",
+    "capacity_kg": 43000,
+    "used_kg": 17102
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-14",
+    "capacity_kg": 43000,
+    "used_kg": 11242
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-15",
+    "capacity_kg": 43000,
+    "used_kg": 9293
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-16",
+    "capacity_kg": 43000,
+    "used_kg": 26394
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-17",
+    "capacity_kg": 43000,
+    "used_kg": 12495
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-18",
+    "capacity_kg": 43000,
+    "used_kg": 31743
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-19",
+    "capacity_kg": 43000,
+    "used_kg": 16223
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-20",
+    "capacity_kg": 43000,
+    "used_kg": 18311
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-21",
+    "capacity_kg": 43000,
+    "used_kg": 24125
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-22",
+    "capacity_kg": 43000,
+    "used_kg": 38199
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-23",
+    "capacity_kg": 43000,
+    "used_kg": 29733
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-24",
+    "capacity_kg": 43000,
+    "used_kg": 11194
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-25",
+    "capacity_kg": 43000,
+    "used_kg": 7204
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-26",
+    "capacity_kg": 43000,
+    "used_kg": 8606
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-27",
+    "capacity_kg": 43000,
+    "used_kg": 40099
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-28",
+    "capacity_kg": 43000,
+    "used_kg": 7991
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-29",
+    "capacity_kg": 43000,
+    "used_kg": 28060
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-11-30",
+    "capacity_kg": 43000,
+    "used_kg": 20970
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-12-01",
+    "capacity_kg": 43000,
+    "used_kg": 19294
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-12-02",
+    "capacity_kg": 43000,
+    "used_kg": 13733
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-12-03",
+    "capacity_kg": 43000,
+    "used_kg": 8658
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-12-04",
+    "capacity_kg": 43000,
+    "used_kg": 37970
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-12-05",
+    "capacity_kg": 43000,
+    "used_kg": 13791
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-12-06",
+    "capacity_kg": 43000,
+    "used_kg": 31250
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-12-07",
+    "capacity_kg": 43000,
+    "used_kg": 33420
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-12-08",
+    "capacity_kg": 43000,
+    "used_kg": 25299
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-12-09",
+    "capacity_kg": 43000,
+    "used_kg": 14254
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-12-10",
+    "capacity_kg": 43000,
+    "used_kg": 33310
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-12-11",
+    "capacity_kg": 43000,
+    "used_kg": 17769
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-12-12",
+    "capacity_kg": 43000,
+    "used_kg": 40512
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-12-13",
+    "capacity_kg": 43000,
+    "used_kg": 30820
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-12-14",
+    "capacity_kg": 43000,
+    "used_kg": 36731
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-12-15",
+    "capacity_kg": 43000,
+    "used_kg": 28503
+  },
+  {
+    "carrier_id": "C002",
+    "date": "2026-12-16",
+    "capacity_kg": 43000,
+    "used_kg": 27990
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-02",
+    "capacity_kg": 21000,
+    "used_kg": 8809
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-03",
+    "capacity_kg": 21000,
+    "used_kg": 8229
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-04",
+    "capacity_kg": 21000,
+    "used_kg": 9795
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-05",
+    "capacity_kg": 21000,
+    "used_kg": 6013
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-06",
+    "capacity_kg": 21000,
+    "used_kg": 12321
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-07",
+    "capacity_kg": 21000,
+    "used_kg": 9421
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-08",
+    "capacity_kg": 21000,
+    "used_kg": 5751
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-09",
+    "capacity_kg": 21000,
+    "used_kg": 9006
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-10",
+    "capacity_kg": 21000,
+    "used_kg": 18325
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-11",
+    "capacity_kg": 21000,
+    "used_kg": 4704
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-12",
+    "capacity_kg": 21000,
+    "used_kg": 4572
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-13",
+    "capacity_kg": 21000,
+    "used_kg": 17330
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-14",
+    "capacity_kg": 21000,
+    "used_kg": 5330
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-15",
+    "capacity_kg": 21000,
+    "used_kg": 19665
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-16",
+    "capacity_kg": 21000,
+    "used_kg": 18799
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-17",
+    "capacity_kg": 21000,
+    "used_kg": 13325
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-18",
+    "capacity_kg": 21000,
+    "used_kg": 17200
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-19",
+    "capacity_kg": 21000,
+    "used_kg": 16586
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-20",
+    "capacity_kg": 21000,
+    "used_kg": 6567
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-21",
+    "capacity_kg": 21000,
+    "used_kg": 4771
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-22",
+    "capacity_kg": 21000,
+    "used_kg": 16701
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-23",
+    "capacity_kg": 21000,
+    "used_kg": 13811
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-24",
+    "capacity_kg": 21000,
+    "used_kg": 11109
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-25",
+    "capacity_kg": 21000,
+    "used_kg": 15574
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-26",
+    "capacity_kg": 21000,
+    "used_kg": 18397
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-27",
+    "capacity_kg": 21000,
+    "used_kg": 8392
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-28",
+    "capacity_kg": 21000,
+    "used_kg": 13255
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-29",
+    "capacity_kg": 21000,
+    "used_kg": 17857
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-11-30",
+    "capacity_kg": 21000,
+    "used_kg": 10542
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-12-01",
+    "capacity_kg": 21000,
+    "used_kg": 6895
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-12-02",
+    "capacity_kg": 21000,
+    "used_kg": 4082
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-12-03",
+    "capacity_kg": 21000,
+    "used_kg": 16080
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-12-04",
+    "capacity_kg": 21000,
+    "used_kg": 15710
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-12-05",
+    "capacity_kg": 21000,
+    "used_kg": 8454
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-12-06",
+    "capacity_kg": 21000,
+    "used_kg": 5962
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-12-07",
+    "capacity_kg": 21000,
+    "used_kg": 13086
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-12-08",
+    "capacity_kg": 21000,
+    "used_kg": 13114
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-12-09",
+    "capacity_kg": 21000,
+    "used_kg": 4919
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-12-10",
+    "capacity_kg": 21000,
+    "used_kg": 15423
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-12-11",
+    "capacity_kg": 21000,
+    "used_kg": 11635
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-12-12",
+    "capacity_kg": 21000,
+    "used_kg": 14632
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-12-13",
+    "capacity_kg": 21000,
+    "used_kg": 5709
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-12-14",
+    "capacity_kg": 21000,
+    "used_kg": 10056
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-12-15",
+    "capacity_kg": 21000,
+    "used_kg": 13215
+  },
+  {
+    "carrier_id": "C003",
+    "date": "2026-12-16",
+    "capacity_kg": 21000,
+    "used_kg": 6426
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-02",
+    "capacity_kg": 31000,
+    "used_kg": 27806
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-03",
+    "capacity_kg": 31000,
+    "used_kg": 6845
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-04",
+    "capacity_kg": 31000,
+    "used_kg": 7073
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-05",
+    "capacity_kg": 31000,
+    "used_kg": 14903
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-06",
+    "capacity_kg": 31000,
+    "used_kg": 21247
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-07",
+    "capacity_kg": 31000,
+    "used_kg": 14987
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-08",
+    "capacity_kg": 31000,
+    "used_kg": 9539
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-09",
+    "capacity_kg": 31000,
+    "used_kg": 18036
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-10",
+    "capacity_kg": 31000,
+    "used_kg": 12115
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-11",
+    "capacity_kg": 31000,
+    "used_kg": 11230
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-12",
+    "capacity_kg": 31000,
+    "used_kg": 15761
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-13",
+    "capacity_kg": 31000,
+    "used_kg": 19355
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-14",
+    "capacity_kg": 31000,
+    "used_kg": 15909
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-15",
+    "capacity_kg": 31000,
+    "used_kg": 15006
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-16",
+    "capacity_kg": 31000,
+    "used_kg": 19752
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-17",
+    "capacity_kg": 31000,
+    "used_kg": 9655
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-18",
+    "capacity_kg": 31000,
+    "used_kg": 9153
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-19",
+    "capacity_kg": 31000,
+    "used_kg": 21873
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-20",
+    "capacity_kg": 31000,
+    "used_kg": 22316
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-21",
+    "capacity_kg": 31000,
+    "used_kg": 25628
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-22",
+    "capacity_kg": 31000,
+    "used_kg": 16742
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-23",
+    "capacity_kg": 31000,
+    "used_kg": 24734
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-24",
+    "capacity_kg": 31000,
+    "used_kg": 17977
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-25",
+    "capacity_kg": 31000,
+    "used_kg": 23655
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-26",
+    "capacity_kg": 31000,
+    "used_kg": 8672
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-27",
+    "capacity_kg": 31000,
+    "used_kg": 19388
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-28",
+    "capacity_kg": 31000,
+    "used_kg": 17539
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-29",
+    "capacity_kg": 31000,
+    "used_kg": 15541
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-11-30",
+    "capacity_kg": 31000,
+    "used_kg": 20146
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-12-01",
+    "capacity_kg": 31000,
+    "used_kg": 28366
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-12-02",
+    "capacity_kg": 31000,
+    "used_kg": 11562
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-12-03",
+    "capacity_kg": 31000,
+    "used_kg": 17718
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-12-04",
+    "capacity_kg": 31000,
+    "used_kg": 19825
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-12-05",
+    "capacity_kg": 31000,
+    "used_kg": 7777
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-12-06",
+    "capacity_kg": 31000,
+    "used_kg": 9994
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-12-07",
+    "capacity_kg": 31000,
+    "used_kg": 24032
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-12-08",
+    "capacity_kg": 31000,
+    "used_kg": 23429
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-12-09",
+    "capacity_kg": 31000,
+    "used_kg": 21495
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-12-10",
+    "capacity_kg": 31000,
+    "used_kg": 27123
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-12-11",
+    "capacity_kg": 31000,
+    "used_kg": 7682
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-12-12",
+    "capacity_kg": 31000,
+    "used_kg": 23463
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-12-13",
+    "capacity_kg": 31000,
+    "used_kg": 15865
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-12-14",
+    "capacity_kg": 31000,
+    "used_kg": 26005
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-12-15",
+    "capacity_kg": 31000,
+    "used_kg": 28341
+  },
+  {
+    "carrier_id": "C004",
+    "date": "2026-12-16",
+    "capacity_kg": 31000,
+    "used_kg": 25737
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-02",
+    "capacity_kg": 32000,
+    "used_kg": 21189
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-03",
+    "capacity_kg": 32000,
+    "used_kg": 24912
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-04",
+    "capacity_kg": 32000,
+    "used_kg": 22935
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-05",
+    "capacity_kg": 32000,
+    "used_kg": 12616
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-06",
+    "capacity_kg": 32000,
+    "used_kg": 11392
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-07",
+    "capacity_kg": 32000,
+    "used_kg": 12190
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-08",
+    "capacity_kg": 32000,
+    "used_kg": 20658
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-09",
+    "capacity_kg": 32000,
+    "used_kg": 25422
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-10",
+    "capacity_kg": 32000,
+    "used_kg": 6945
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-11",
+    "capacity_kg": 32000,
+    "used_kg": 5938
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-12",
+    "capacity_kg": 32000,
+    "used_kg": 25078
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-13",
+    "capacity_kg": 32000,
+    "used_kg": 17968
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-14",
+    "capacity_kg": 32000,
+    "used_kg": 21663
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-15",
+    "capacity_kg": 32000,
+    "used_kg": 10924
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-16",
+    "capacity_kg": 32000,
+    "used_kg": 21837
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-17",
+    "capacity_kg": 32000,
+    "used_kg": 29002
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-18",
+    "capacity_kg": 32000,
+    "used_kg": 10716
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-19",
+    "capacity_kg": 32000,
+    "used_kg": 6317
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-20",
+    "capacity_kg": 32000,
+    "used_kg": 26165
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-21",
+    "capacity_kg": 32000,
+    "used_kg": 26655
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-22",
+    "capacity_kg": 32000,
+    "used_kg": 22466
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-23",
+    "capacity_kg": 32000,
+    "used_kg": 22264
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-24",
+    "capacity_kg": 32000,
+    "used_kg": 17766
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-25",
+    "capacity_kg": 32000,
+    "used_kg": 10174
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-26",
+    "capacity_kg": 32000,
+    "used_kg": 9124
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-27",
+    "capacity_kg": 32000,
+    "used_kg": 14387
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-28",
+    "capacity_kg": 32000,
+    "used_kg": 22588
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-29",
+    "capacity_kg": 32000,
+    "used_kg": 15322
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-11-30",
+    "capacity_kg": 32000,
+    "used_kg": 25457
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-12-01",
+    "capacity_kg": 32000,
+    "used_kg": 25487
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-12-02",
+    "capacity_kg": 32000,
+    "used_kg": 20749
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-12-03",
+    "capacity_kg": 32000,
+    "used_kg": 11477
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-12-04",
+    "capacity_kg": 32000,
+    "used_kg": 29898
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-12-05",
+    "capacity_kg": 32000,
+    "used_kg": 25410
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-12-06",
+    "capacity_kg": 32000,
+    "used_kg": 30192
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-12-07",
+    "capacity_kg": 32000,
+    "used_kg": 15408
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-12-08",
+    "capacity_kg": 32000,
+    "used_kg": 30135
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-12-09",
+    "capacity_kg": 32000,
+    "used_kg": 8293
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-12-10",
+    "capacity_kg": 32000,
+    "used_kg": 11097
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-12-11",
+    "capacity_kg": 32000,
+    "used_kg": 13359
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-12-12",
+    "capacity_kg": 32000,
+    "used_kg": 25163
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-12-13",
+    "capacity_kg": 32000,
+    "used_kg": 19194
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-12-14",
+    "capacity_kg": 32000,
+    "used_kg": 27050
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-12-15",
+    "capacity_kg": 32000,
+    "used_kg": 19126
+  },
+  {
+    "carrier_id": "C005",
+    "date": "2026-12-16",
+    "capacity_kg": 32000,
+    "used_kg": 9455
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-02",
+    "capacity_kg": 11000,
+    "used_kg": 9968
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-03",
+    "capacity_kg": 11000,
+    "used_kg": 6864
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-04",
+    "capacity_kg": 11000,
+    "used_kg": 5717
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-05",
+    "capacity_kg": 11000,
+    "used_kg": 7062
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-06",
+    "capacity_kg": 11000,
+    "used_kg": 4463
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-07",
+    "capacity_kg": 11000,
+    "used_kg": 9611
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-08",
+    "capacity_kg": 11000,
+    "used_kg": 3396
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-09",
+    "capacity_kg": 11000,
+    "used_kg": 8811
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-10",
+    "capacity_kg": 11000,
+    "used_kg": 7910
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-11",
+    "capacity_kg": 11000,
+    "used_kg": 9224
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-12",
+    "capacity_kg": 11000,
+    "used_kg": 7738
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-13",
+    "capacity_kg": 11000,
+    "used_kg": 9843
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-14",
+    "capacity_kg": 11000,
+    "used_kg": 6443
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-15",
+    "capacity_kg": 11000,
+    "used_kg": 8476
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-16",
+    "capacity_kg": 11000,
+    "used_kg": 2568
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-17",
+    "capacity_kg": 11000,
+    "used_kg": 6593
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-18",
+    "capacity_kg": 11000,
+    "used_kg": 5970
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-19",
+    "capacity_kg": 11000,
+    "used_kg": 7199
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-20",
+    "capacity_kg": 11000,
+    "used_kg": 7014
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-21",
+    "capacity_kg": 11000,
+    "used_kg": 3648
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-22",
+    "capacity_kg": 11000,
+    "used_kg": 1782
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-23",
+    "capacity_kg": 11000,
+    "used_kg": 2184
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-24",
+    "capacity_kg": 11000,
+    "used_kg": 7593
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-25",
+    "capacity_kg": 11000,
+    "used_kg": 7510
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-26",
+    "capacity_kg": 11000,
+    "used_kg": 8466
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-27",
+    "capacity_kg": 11000,
+    "used_kg": 3460
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-28",
+    "capacity_kg": 11000,
+    "used_kg": 4238
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-29",
+    "capacity_kg": 11000,
+    "used_kg": 9874
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-11-30",
+    "capacity_kg": 11000,
+    "used_kg": 2099
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-12-01",
+    "capacity_kg": 11000,
+    "used_kg": 4202
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-12-02",
+    "capacity_kg": 11000,
+    "used_kg": 2959
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-12-03",
+    "capacity_kg": 11000,
+    "used_kg": 4408
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-12-04",
+    "capacity_kg": 11000,
+    "used_kg": 3157
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-12-05",
+    "capacity_kg": 11000,
+    "used_kg": 3275
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-12-06",
+    "capacity_kg": 11000,
+    "used_kg": 6259
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-12-07",
+    "capacity_kg": 11000,
+    "used_kg": 3082
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-12-08",
+    "capacity_kg": 11000,
+    "used_kg": 8969
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-12-09",
+    "capacity_kg": 11000,
+    "used_kg": 6743
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-12-10",
+    "capacity_kg": 11000,
+    "used_kg": 7004
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-12-11",
+    "capacity_kg": 11000,
+    "used_kg": 1965
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-12-12",
+    "capacity_kg": 11000,
+    "used_kg": 2833
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-12-13",
+    "capacity_kg": 11000,
+    "used_kg": 9677
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-12-14",
+    "capacity_kg": 11000,
+    "used_kg": 7863
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-12-15",
+    "capacity_kg": 11000,
+    "used_kg": 5281
+  },
+  {
+    "carrier_id": "C006",
+    "date": "2026-12-16",
+    "capacity_kg": 11000,
+    "used_kg": 7695
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-02",
+    "capacity_kg": 36000,
+    "used_kg": 20815
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-03",
+    "capacity_kg": 36000,
+    "used_kg": 32132
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-04",
+    "capacity_kg": 36000,
+    "used_kg": 30059
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-05",
+    "capacity_kg": 36000,
+    "used_kg": 31840
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-06",
+    "capacity_kg": 36000,
+    "used_kg": 29443
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-07",
+    "capacity_kg": 36000,
+    "used_kg": 6530
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-08",
+    "capacity_kg": 36000,
+    "used_kg": 20364
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-09",
+    "capacity_kg": 36000,
+    "used_kg": 23756
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-10",
+    "capacity_kg": 36000,
+    "used_kg": 25809
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-11",
+    "capacity_kg": 36000,
+    "used_kg": 22109
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-12",
+    "capacity_kg": 36000,
+    "used_kg": 20277
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-13",
+    "capacity_kg": 36000,
+    "used_kg": 20863
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-14",
+    "capacity_kg": 36000,
+    "used_kg": 6206
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-15",
+    "capacity_kg": 36000,
+    "used_kg": 15561
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-16",
+    "capacity_kg": 36000,
+    "used_kg": 26682
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-17",
+    "capacity_kg": 36000,
+    "used_kg": 19939
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-18",
+    "capacity_kg": 36000,
+    "used_kg": 12934
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-19",
+    "capacity_kg": 36000,
+    "used_kg": 20978
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-20",
+    "capacity_kg": 36000,
+    "used_kg": 26364
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-21",
+    "capacity_kg": 36000,
+    "used_kg": 26452
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-22",
+    "capacity_kg": 36000,
+    "used_kg": 12133
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-23",
+    "capacity_kg": 36000,
+    "used_kg": 31851
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-24",
+    "capacity_kg": 36000,
+    "used_kg": 21673
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-25",
+    "capacity_kg": 36000,
+    "used_kg": 27945
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-26",
+    "capacity_kg": 36000,
+    "used_kg": 22299
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-27",
+    "capacity_kg": 36000,
+    "used_kg": 11776
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-28",
+    "capacity_kg": 36000,
+    "used_kg": 18799
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-29",
+    "capacity_kg": 36000,
+    "used_kg": 16841
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-11-30",
+    "capacity_kg": 36000,
+    "used_kg": 22587
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-12-01",
+    "capacity_kg": 36000,
+    "used_kg": 25741
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-12-02",
+    "capacity_kg": 36000,
+    "used_kg": 22527
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-12-03",
+    "capacity_kg": 36000,
+    "used_kg": 20261
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-12-04",
+    "capacity_kg": 36000,
+    "used_kg": 26245
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-12-05",
+    "capacity_kg": 36000,
+    "used_kg": 9526
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-12-06",
+    "capacity_kg": 36000,
+    "used_kg": 20158
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-12-07",
+    "capacity_kg": 36000,
+    "used_kg": 14123
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-12-08",
+    "capacity_kg": 36000,
+    "used_kg": 33619
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-12-09",
+    "capacity_kg": 36000,
+    "used_kg": 12307
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-12-10",
+    "capacity_kg": 36000,
+    "used_kg": 19515
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-12-11",
+    "capacity_kg": 36000,
+    "used_kg": 7815
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-12-12",
+    "capacity_kg": 36000,
+    "used_kg": 7480
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-12-13",
+    "capacity_kg": 36000,
+    "used_kg": 12717
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-12-14",
+    "capacity_kg": 36000,
+    "used_kg": 29812
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-12-15",
+    "capacity_kg": 36000,
+    "used_kg": 23212
+  },
+  {
+    "carrier_id": "C007",
+    "date": "2026-12-16",
+    "capacity_kg": 36000,
+    "used_kg": 7892
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-02",
+    "capacity_kg": 32000,
+    "used_kg": 10059
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-03",
+    "capacity_kg": 32000,
+    "used_kg": 24000
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-04",
+    "capacity_kg": 32000,
+    "used_kg": 13629
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-05",
+    "capacity_kg": 32000,
+    "used_kg": 20088
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-06",
+    "capacity_kg": 32000,
+    "used_kg": 24118
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-07",
+    "capacity_kg": 32000,
+    "used_kg": 16656
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-08",
+    "capacity_kg": 32000,
+    "used_kg": 9925
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-09",
+    "capacity_kg": 32000,
+    "used_kg": 9831
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-10",
+    "capacity_kg": 32000,
+    "used_kg": 9918
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-11",
+    "capacity_kg": 32000,
+    "used_kg": 11167
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-12",
+    "capacity_kg": 32000,
+    "used_kg": 12357
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-13",
+    "capacity_kg": 32000,
+    "used_kg": 8212
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-14",
+    "capacity_kg": 32000,
+    "used_kg": 14768
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-15",
+    "capacity_kg": 32000,
+    "used_kg": 28405
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-16",
+    "capacity_kg": 32000,
+    "used_kg": 4870
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-17",
+    "capacity_kg": 32000,
+    "used_kg": 23997
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-18",
+    "capacity_kg": 32000,
+    "used_kg": 16380
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-19",
+    "capacity_kg": 32000,
+    "used_kg": 29585
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-20",
+    "capacity_kg": 32000,
+    "used_kg": 18679
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-21",
+    "capacity_kg": 32000,
+    "used_kg": 15489
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-22",
+    "capacity_kg": 32000,
+    "used_kg": 25238
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-23",
+    "capacity_kg": 32000,
+    "used_kg": 8030
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-24",
+    "capacity_kg": 32000,
+    "used_kg": 17679
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-25",
+    "capacity_kg": 32000,
+    "used_kg": 30165
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-26",
+    "capacity_kg": 32000,
+    "used_kg": 29509
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-27",
+    "capacity_kg": 32000,
+    "used_kg": 13134
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-28",
+    "capacity_kg": 32000,
+    "used_kg": 18884
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-29",
+    "capacity_kg": 32000,
+    "used_kg": 26106
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-11-30",
+    "capacity_kg": 32000,
+    "used_kg": 24504
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-12-01",
+    "capacity_kg": 32000,
+    "used_kg": 13403
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-12-02",
+    "capacity_kg": 32000,
+    "used_kg": 19496
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-12-03",
+    "capacity_kg": 32000,
+    "used_kg": 4838
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-12-04",
+    "capacity_kg": 32000,
+    "used_kg": 11921
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-12-05",
+    "capacity_kg": 32000,
+    "used_kg": 9849
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-12-06",
+    "capacity_kg": 32000,
+    "used_kg": 29404
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-12-07",
+    "capacity_kg": 32000,
+    "used_kg": 26890
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-12-08",
+    "capacity_kg": 32000,
+    "used_kg": 12482
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-12-09",
+    "capacity_kg": 32000,
+    "used_kg": 11659
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-12-10",
+    "capacity_kg": 32000,
+    "used_kg": 10118
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-12-11",
+    "capacity_kg": 32000,
+    "used_kg": 6202
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-12-12",
+    "capacity_kg": 32000,
+    "used_kg": 16184
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-12-13",
+    "capacity_kg": 32000,
+    "used_kg": 19908
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-12-14",
+    "capacity_kg": 32000,
+    "used_kg": 6943
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-12-15",
+    "capacity_kg": 32000,
+    "used_kg": 19231
+  },
+  {
+    "carrier_id": "C008",
+    "date": "2026-12-16",
+    "capacity_kg": 32000,
+    "used_kg": 15056
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-02",
+    "capacity_kg": 16000,
+    "used_kg": 10509
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-03",
+    "capacity_kg": 16000,
+    "used_kg": 3314
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-04",
+    "capacity_kg": 16000,
+    "used_kg": 5153
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-05",
+    "capacity_kg": 16000,
+    "used_kg": 5347
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-06",
+    "capacity_kg": 16000,
+    "used_kg": 3074
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-07",
+    "capacity_kg": 16000,
+    "used_kg": 3434
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-08",
+    "capacity_kg": 16000,
+    "used_kg": 9554
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-09",
+    "capacity_kg": 16000,
+    "used_kg": 6638
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-10",
+    "capacity_kg": 16000,
+    "used_kg": 9258
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-11",
+    "capacity_kg": 16000,
+    "used_kg": 14293
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-12",
+    "capacity_kg": 16000,
+    "used_kg": 7055
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-13",
+    "capacity_kg": 16000,
+    "used_kg": 13471
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-14",
+    "capacity_kg": 16000,
+    "used_kg": 14937
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-15",
+    "capacity_kg": 16000,
+    "used_kg": 6735
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-16",
+    "capacity_kg": 16000,
+    "used_kg": 10843
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-17",
+    "capacity_kg": 16000,
+    "used_kg": 6333
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-18",
+    "capacity_kg": 16000,
+    "used_kg": 6314
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-19",
+    "capacity_kg": 16000,
+    "used_kg": 13299
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-20",
+    "capacity_kg": 16000,
+    "used_kg": 12404
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-21",
+    "capacity_kg": 16000,
+    "used_kg": 6749
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-22",
+    "capacity_kg": 16000,
+    "used_kg": 14820
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-23",
+    "capacity_kg": 16000,
+    "used_kg": 3829
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-24",
+    "capacity_kg": 16000,
+    "used_kg": 2441
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-25",
+    "capacity_kg": 16000,
+    "used_kg": 10110
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-26",
+    "capacity_kg": 16000,
+    "used_kg": 13395
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-27",
+    "capacity_kg": 16000,
+    "used_kg": 13499
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-28",
+    "capacity_kg": 16000,
+    "used_kg": 15115
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-29",
+    "capacity_kg": 16000,
+    "used_kg": 13431
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-11-30",
+    "capacity_kg": 16000,
+    "used_kg": 13893
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-12-01",
+    "capacity_kg": 16000,
+    "used_kg": 2621
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-12-02",
+    "capacity_kg": 16000,
+    "used_kg": 9368
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-12-03",
+    "capacity_kg": 16000,
+    "used_kg": 2755
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-12-04",
+    "capacity_kg": 16000,
+    "used_kg": 12669
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-12-05",
+    "capacity_kg": 16000,
+    "used_kg": 13902
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-12-06",
+    "capacity_kg": 16000,
+    "used_kg": 8964
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-12-07",
+    "capacity_kg": 16000,
+    "used_kg": 4252
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-12-08",
+    "capacity_kg": 16000,
+    "used_kg": 7403
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-12-09",
+    "capacity_kg": 16000,
+    "used_kg": 6196
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-12-10",
+    "capacity_kg": 16000,
+    "used_kg": 5189
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-12-11",
+    "capacity_kg": 16000,
+    "used_kg": 11719
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-12-12",
+    "capacity_kg": 16000,
+    "used_kg": 6447
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-12-13",
+    "capacity_kg": 16000,
+    "used_kg": 5184
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-12-14",
+    "capacity_kg": 16000,
+    "used_kg": 9014
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-12-15",
+    "capacity_kg": 16000,
+    "used_kg": 9046
+  },
+  {
+    "carrier_id": "C009",
+    "date": "2026-12-16",
+    "capacity_kg": 16000,
+    "used_kg": 14203
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-02",
+    "capacity_kg": 15000,
+    "used_kg": 13166
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-03",
+    "capacity_kg": 15000,
+    "used_kg": 8106
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-04",
+    "capacity_kg": 15000,
+    "used_kg": 12035
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-05",
+    "capacity_kg": 15000,
+    "used_kg": 6462
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-06",
+    "capacity_kg": 15000,
+    "used_kg": 5845
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-07",
+    "capacity_kg": 15000,
+    "used_kg": 5752
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-08",
+    "capacity_kg": 15000,
+    "used_kg": 11626
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-09",
+    "capacity_kg": 15000,
+    "used_kg": 2258
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-10",
+    "capacity_kg": 15000,
+    "used_kg": 10253
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-11",
+    "capacity_kg": 15000,
+    "used_kg": 10147
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-12",
+    "capacity_kg": 15000,
+    "used_kg": 9187
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-13",
+    "capacity_kg": 15000,
+    "used_kg": 5237
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-14",
+    "capacity_kg": 15000,
+    "used_kg": 2453
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-15",
+    "capacity_kg": 15000,
+    "used_kg": 14204
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-16",
+    "capacity_kg": 15000,
+    "used_kg": 9630
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-17",
+    "capacity_kg": 15000,
+    "used_kg": 4666
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-18",
+    "capacity_kg": 15000,
+    "used_kg": 13657
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-19",
+    "capacity_kg": 15000,
+    "used_kg": 3951
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-20",
+    "capacity_kg": 15000,
+    "used_kg": 11656
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-21",
+    "capacity_kg": 15000,
+    "used_kg": 8041
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-22",
+    "capacity_kg": 15000,
+    "used_kg": 14138
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-23",
+    "capacity_kg": 15000,
+    "used_kg": 13880
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-24",
+    "capacity_kg": 15000,
+    "used_kg": 2894
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-25",
+    "capacity_kg": 15000,
+    "used_kg": 7820
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-26",
+    "capacity_kg": 15000,
+    "used_kg": 11810
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-27",
+    "capacity_kg": 15000,
+    "used_kg": 4958
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-28",
+    "capacity_kg": 15000,
+    "used_kg": 5551
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-29",
+    "capacity_kg": 15000,
+    "used_kg": 3653
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-11-30",
+    "capacity_kg": 15000,
+    "used_kg": 4728
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-12-01",
+    "capacity_kg": 15000,
+    "used_kg": 8665
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-12-02",
+    "capacity_kg": 15000,
+    "used_kg": 4077
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-12-03",
+    "capacity_kg": 15000,
+    "used_kg": 4218
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-12-04",
+    "capacity_kg": 15000,
+    "used_kg": 5698
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-12-05",
+    "capacity_kg": 15000,
+    "used_kg": 13672
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-12-06",
+    "capacity_kg": 15000,
+    "used_kg": 7165
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-12-07",
+    "capacity_kg": 15000,
+    "used_kg": 6967
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-12-08",
+    "capacity_kg": 15000,
+    "used_kg": 13833
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-12-09",
+    "capacity_kg": 15000,
+    "used_kg": 13859
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-12-10",
+    "capacity_kg": 15000,
+    "used_kg": 3036
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-12-11",
+    "capacity_kg": 15000,
+    "used_kg": 11893
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-12-12",
+    "capacity_kg": 15000,
+    "used_kg": 12024
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-12-13",
+    "capacity_kg": 15000,
+    "used_kg": 4811
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-12-14",
+    "capacity_kg": 15000,
+    "used_kg": 14211
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-12-15",
+    "capacity_kg": 15000,
+    "used_kg": 6432
+  },
+  {
+    "carrier_id": "C010",
+    "date": "2026-12-16",
+    "capacity_kg": 15000,
+    "used_kg": 9509
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-02",
+    "capacity_kg": 37000,
+    "used_kg": 28800
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-03",
+    "capacity_kg": 37000,
+    "used_kg": 29390
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-04",
+    "capacity_kg": 37000,
+    "used_kg": 14104
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-05",
+    "capacity_kg": 37000,
+    "used_kg": 25005
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-06",
+    "capacity_kg": 37000,
+    "used_kg": 27303
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-07",
+    "capacity_kg": 37000,
+    "used_kg": 34223
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-08",
+    "capacity_kg": 37000,
+    "used_kg": 15333
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-09",
+    "capacity_kg": 37000,
+    "used_kg": 31841
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-10",
+    "capacity_kg": 37000,
+    "used_kg": 7474
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-11",
+    "capacity_kg": 37000,
+    "used_kg": 13620
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-12",
+    "capacity_kg": 37000,
+    "used_kg": 24318
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-13",
+    "capacity_kg": 37000,
+    "used_kg": 34617
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-14",
+    "capacity_kg": 37000,
+    "used_kg": 30647
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-15",
+    "capacity_kg": 37000,
+    "used_kg": 29201
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-16",
+    "capacity_kg": 37000,
+    "used_kg": 19334
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-17",
+    "capacity_kg": 37000,
+    "used_kg": 30054
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-18",
+    "capacity_kg": 37000,
+    "used_kg": 20379
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-19",
+    "capacity_kg": 37000,
+    "used_kg": 31476
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-20",
+    "capacity_kg": 37000,
+    "used_kg": 26118
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-21",
+    "capacity_kg": 37000,
+    "used_kg": 27828
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-22",
+    "capacity_kg": 37000,
+    "used_kg": 31712
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-23",
+    "capacity_kg": 37000,
+    "used_kg": 19636
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-24",
+    "capacity_kg": 37000,
+    "used_kg": 14639
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-25",
+    "capacity_kg": 37000,
+    "used_kg": 9486
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-26",
+    "capacity_kg": 37000,
+    "used_kg": 17924
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-27",
+    "capacity_kg": 37000,
+    "used_kg": 16672
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-28",
+    "capacity_kg": 37000,
+    "used_kg": 27146
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-29",
+    "capacity_kg": 37000,
+    "used_kg": 24255
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-11-30",
+    "capacity_kg": 37000,
+    "used_kg": 9398
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-12-01",
+    "capacity_kg": 37000,
+    "used_kg": 24964
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-12-02",
+    "capacity_kg": 37000,
+    "used_kg": 26071
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-12-03",
+    "capacity_kg": 37000,
+    "used_kg": 24753
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-12-04",
+    "capacity_kg": 37000,
+    "used_kg": 11661
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-12-05",
+    "capacity_kg": 37000,
+    "used_kg": 10467
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-12-06",
+    "capacity_kg": 37000,
+    "used_kg": 18838
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-12-07",
+    "capacity_kg": 37000,
+    "used_kg": 12242
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-12-08",
+    "capacity_kg": 37000,
+    "used_kg": 15229
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-12-09",
+    "capacity_kg": 37000,
+    "used_kg": 34535
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-12-10",
+    "capacity_kg": 37000,
+    "used_kg": 7857
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-12-11",
+    "capacity_kg": 37000,
+    "used_kg": 32460
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-12-12",
+    "capacity_kg": 37000,
+    "used_kg": 33797
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-12-13",
+    "capacity_kg": 37000,
+    "used_kg": 18481
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-12-14",
+    "capacity_kg": 37000,
+    "used_kg": 25717
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-12-15",
+    "capacity_kg": 37000,
+    "used_kg": 7416
+  },
+  {
+    "carrier_id": "C011",
+    "date": "2026-12-16",
+    "capacity_kg": 37000,
+    "used_kg": 29462
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-02",
+    "capacity_kg": 39000,
+    "used_kg": 34596
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-03",
+    "capacity_kg": 39000,
+    "used_kg": 26683
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-04",
+    "capacity_kg": 39000,
+    "used_kg": 24172
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-05",
+    "capacity_kg": 39000,
+    "used_kg": 35664
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-06",
+    "capacity_kg": 39000,
+    "used_kg": 18909
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-07",
+    "capacity_kg": 39000,
+    "used_kg": 6004
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-08",
+    "capacity_kg": 39000,
+    "used_kg": 20969
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-09",
+    "capacity_kg": 39000,
+    "used_kg": 27885
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-10",
+    "capacity_kg": 39000,
+    "used_kg": 32020
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-11",
+    "capacity_kg": 39000,
+    "used_kg": 8215
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-12",
+    "capacity_kg": 39000,
+    "used_kg": 27012
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-13",
+    "capacity_kg": 39000,
+    "used_kg": 35501
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-14",
+    "capacity_kg": 39000,
+    "used_kg": 15915
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-15",
+    "capacity_kg": 39000,
+    "used_kg": 23656
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-16",
+    "capacity_kg": 39000,
+    "used_kg": 20533
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-17",
+    "capacity_kg": 39000,
+    "used_kg": 7709
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-18",
+    "capacity_kg": 39000,
+    "used_kg": 12649
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-19",
+    "capacity_kg": 39000,
+    "used_kg": 24082
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-20",
+    "capacity_kg": 39000,
+    "used_kg": 23496
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-21",
+    "capacity_kg": 39000,
+    "used_kg": 22551
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-22",
+    "capacity_kg": 39000,
+    "used_kg": 7961
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-23",
+    "capacity_kg": 39000,
+    "used_kg": 22559
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-24",
+    "capacity_kg": 39000,
+    "used_kg": 32664
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-25",
+    "capacity_kg": 39000,
+    "used_kg": 15241
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-26",
+    "capacity_kg": 39000,
+    "used_kg": 14773
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-27",
+    "capacity_kg": 39000,
+    "used_kg": 13794
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-28",
+    "capacity_kg": 39000,
+    "used_kg": 7610
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-29",
+    "capacity_kg": 39000,
+    "used_kg": 6897
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-11-30",
+    "capacity_kg": 39000,
+    "used_kg": 15149
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-12-01",
+    "capacity_kg": 39000,
+    "used_kg": 10053
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-12-02",
+    "capacity_kg": 39000,
+    "used_kg": 24949
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-12-03",
+    "capacity_kg": 39000,
+    "used_kg": 33339
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-12-04",
+    "capacity_kg": 39000,
+    "used_kg": 14527
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-12-05",
+    "capacity_kg": 39000,
+    "used_kg": 10372
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-12-06",
+    "capacity_kg": 39000,
+    "used_kg": 30784
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-12-07",
+    "capacity_kg": 39000,
+    "used_kg": 10295
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-12-08",
+    "capacity_kg": 39000,
+    "used_kg": 18188
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-12-09",
+    "capacity_kg": 39000,
+    "used_kg": 35234
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-12-10",
+    "capacity_kg": 39000,
+    "used_kg": 19743
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-12-11",
+    "capacity_kg": 39000,
+    "used_kg": 12754
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-12-12",
+    "capacity_kg": 39000,
+    "used_kg": 13288
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-12-13",
+    "capacity_kg": 39000,
+    "used_kg": 8700
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-12-14",
+    "capacity_kg": 39000,
+    "used_kg": 20238
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-12-15",
+    "capacity_kg": 39000,
+    "used_kg": 37007
+  },
+  {
+    "carrier_id": "C012",
+    "date": "2026-12-16",
+    "capacity_kg": 39000,
+    "used_kg": 10733
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-02",
+    "capacity_kg": 31000,
+    "used_kg": 6247
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-03",
+    "capacity_kg": 31000,
+    "used_kg": 8787
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-04",
+    "capacity_kg": 31000,
+    "used_kg": 9940
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-05",
+    "capacity_kg": 31000,
+    "used_kg": 14882
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-06",
+    "capacity_kg": 31000,
+    "used_kg": 13537
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-07",
+    "capacity_kg": 31000,
+    "used_kg": 28328
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-08",
+    "capacity_kg": 31000,
+    "used_kg": 9717
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-09",
+    "capacity_kg": 31000,
+    "used_kg": 6804
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-10",
+    "capacity_kg": 31000,
+    "used_kg": 15168
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-11",
+    "capacity_kg": 31000,
+    "used_kg": 8370
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-12",
+    "capacity_kg": 31000,
+    "used_kg": 27170
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-13",
+    "capacity_kg": 31000,
+    "used_kg": 6060
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-14",
+    "capacity_kg": 31000,
+    "used_kg": 9514
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-15",
+    "capacity_kg": 31000,
+    "used_kg": 6591
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-16",
+    "capacity_kg": 31000,
+    "used_kg": 21183
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-17",
+    "capacity_kg": 31000,
+    "used_kg": 14768
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-18",
+    "capacity_kg": 31000,
+    "used_kg": 5769
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-19",
+    "capacity_kg": 31000,
+    "used_kg": 21932
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-20",
+    "capacity_kg": 31000,
+    "used_kg": 13345
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-21",
+    "capacity_kg": 31000,
+    "used_kg": 18953
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-22",
+    "capacity_kg": 31000,
+    "used_kg": 27192
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-23",
+    "capacity_kg": 31000,
+    "used_kg": 13603
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-24",
+    "capacity_kg": 31000,
+    "used_kg": 20465
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-25",
+    "capacity_kg": 31000,
+    "used_kg": 17151
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-26",
+    "capacity_kg": 31000,
+    "used_kg": 21429
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-27",
+    "capacity_kg": 31000,
+    "used_kg": 28440
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-28",
+    "capacity_kg": 31000,
+    "used_kg": 15479
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-29",
+    "capacity_kg": 31000,
+    "used_kg": 22620
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-11-30",
+    "capacity_kg": 31000,
+    "used_kg": 18993
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-12-01",
+    "capacity_kg": 31000,
+    "used_kg": 15859
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-12-02",
+    "capacity_kg": 31000,
+    "used_kg": 6379
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-12-03",
+    "capacity_kg": 31000,
+    "used_kg": 11386
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-12-04",
+    "capacity_kg": 31000,
+    "used_kg": 28923
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-12-05",
+    "capacity_kg": 31000,
+    "used_kg": 23309
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-12-06",
+    "capacity_kg": 31000,
+    "used_kg": 19871
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-12-07",
+    "capacity_kg": 31000,
+    "used_kg": 23250
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-12-08",
+    "capacity_kg": 31000,
+    "used_kg": 5448
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-12-09",
+    "capacity_kg": 31000,
+    "used_kg": 17377
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-12-10",
+    "capacity_kg": 31000,
+    "used_kg": 20315
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-12-11",
+    "capacity_kg": 31000,
+    "used_kg": 6702
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-12-12",
+    "capacity_kg": 31000,
+    "used_kg": 12878
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-12-13",
+    "capacity_kg": 31000,
+    "used_kg": 18933
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-12-14",
+    "capacity_kg": 31000,
+    "used_kg": 12716
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-12-15",
+    "capacity_kg": 31000,
+    "used_kg": 6166
+  },
+  {
+    "carrier_id": "C013",
+    "date": "2026-12-16",
+    "capacity_kg": 31000,
+    "used_kg": 10730
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-02",
+    "capacity_kg": 34000,
+    "used_kg": 30222
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-03",
+    "capacity_kg": 34000,
+    "used_kg": 31281
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-04",
+    "capacity_kg": 34000,
+    "used_kg": 27351
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-05",
+    "capacity_kg": 34000,
+    "used_kg": 12588
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-06",
+    "capacity_kg": 34000,
+    "used_kg": 7925
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-07",
+    "capacity_kg": 34000,
+    "used_kg": 13422
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-08",
+    "capacity_kg": 34000,
+    "used_kg": 27551
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-09",
+    "capacity_kg": 34000,
+    "used_kg": 6136
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-10",
+    "capacity_kg": 34000,
+    "used_kg": 23764
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-11",
+    "capacity_kg": 34000,
+    "used_kg": 24458
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-12",
+    "capacity_kg": 34000,
+    "used_kg": 12937
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-13",
+    "capacity_kg": 34000,
+    "used_kg": 16560
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-14",
+    "capacity_kg": 34000,
+    "used_kg": 12917
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-15",
+    "capacity_kg": 34000,
+    "used_kg": 14216
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-16",
+    "capacity_kg": 34000,
+    "used_kg": 7758
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-17",
+    "capacity_kg": 34000,
+    "used_kg": 31420
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-18",
+    "capacity_kg": 34000,
+    "used_kg": 19729
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-19",
+    "capacity_kg": 34000,
+    "used_kg": 19308
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-20",
+    "capacity_kg": 34000,
+    "used_kg": 17386
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-21",
+    "capacity_kg": 34000,
+    "used_kg": 31262
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-22",
+    "capacity_kg": 34000,
+    "used_kg": 28543
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-23",
+    "capacity_kg": 34000,
+    "used_kg": 10709
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-24",
+    "capacity_kg": 34000,
+    "used_kg": 14113
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-25",
+    "capacity_kg": 34000,
+    "used_kg": 7125
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-26",
+    "capacity_kg": 34000,
+    "used_kg": 9402
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-27",
+    "capacity_kg": 34000,
+    "used_kg": 16752
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-28",
+    "capacity_kg": 34000,
+    "used_kg": 12676
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-29",
+    "capacity_kg": 34000,
+    "used_kg": 16649
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-11-30",
+    "capacity_kg": 34000,
+    "used_kg": 25594
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-12-01",
+    "capacity_kg": 34000,
+    "used_kg": 10367
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-12-02",
+    "capacity_kg": 34000,
+    "used_kg": 7555
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-12-03",
+    "capacity_kg": 34000,
+    "used_kg": 10377
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-12-04",
+    "capacity_kg": 34000,
+    "used_kg": 19264
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-12-05",
+    "capacity_kg": 34000,
+    "used_kg": 15223
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-12-06",
+    "capacity_kg": 34000,
+    "used_kg": 8823
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-12-07",
+    "capacity_kg": 34000,
+    "used_kg": 27936
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-12-08",
+    "capacity_kg": 34000,
+    "used_kg": 14374
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-12-09",
+    "capacity_kg": 34000,
+    "used_kg": 28052
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-12-10",
+    "capacity_kg": 34000,
+    "used_kg": 14452
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-12-11",
+    "capacity_kg": 34000,
+    "used_kg": 28313
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-12-12",
+    "capacity_kg": 34000,
+    "used_kg": 14044
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-12-13",
+    "capacity_kg": 34000,
+    "used_kg": 19847
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-12-14",
+    "capacity_kg": 34000,
+    "used_kg": 24794
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-12-15",
+    "capacity_kg": 34000,
+    "used_kg": 9284
+  },
+  {
+    "carrier_id": "C014",
+    "date": "2026-12-16",
+    "capacity_kg": 34000,
+    "used_kg": 18294
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-02",
+    "capacity_kg": 23000,
+    "used_kg": 10268
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-03",
+    "capacity_kg": 23000,
+    "used_kg": 6829
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-04",
+    "capacity_kg": 23000,
+    "used_kg": 21656
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-05",
+    "capacity_kg": 23000,
+    "used_kg": 16242
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-06",
+    "capacity_kg": 23000,
+    "used_kg": 14026
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-07",
+    "capacity_kg": 23000,
+    "used_kg": 11587
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-08",
+    "capacity_kg": 23000,
+    "used_kg": 19708
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-09",
+    "capacity_kg": 23000,
+    "used_kg": 19388
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-10",
+    "capacity_kg": 23000,
+    "used_kg": 19516
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-11",
+    "capacity_kg": 23000,
+    "used_kg": 7478
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-12",
+    "capacity_kg": 23000,
+    "used_kg": 5237
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-13",
+    "capacity_kg": 23000,
+    "used_kg": 12617
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-14",
+    "capacity_kg": 23000,
+    "used_kg": 12724
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-15",
+    "capacity_kg": 23000,
+    "used_kg": 19684
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-16",
+    "capacity_kg": 23000,
+    "used_kg": 17246
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-17",
+    "capacity_kg": 23000,
+    "used_kg": 14014
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-18",
+    "capacity_kg": 23000,
+    "used_kg": 3706
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-19",
+    "capacity_kg": 23000,
+    "used_kg": 12617
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-20",
+    "capacity_kg": 23000,
+    "used_kg": 10061
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-21",
+    "capacity_kg": 23000,
+    "used_kg": 14100
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-22",
+    "capacity_kg": 23000,
+    "used_kg": 14522
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-23",
+    "capacity_kg": 23000,
+    "used_kg": 8905
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-24",
+    "capacity_kg": 23000,
+    "used_kg": 8800
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-25",
+    "capacity_kg": 23000,
+    "used_kg": 11270
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-26",
+    "capacity_kg": 23000,
+    "used_kg": 17152
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-27",
+    "capacity_kg": 23000,
+    "used_kg": 12719
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-28",
+    "capacity_kg": 23000,
+    "used_kg": 18974
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-29",
+    "capacity_kg": 23000,
+    "used_kg": 5360
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-11-30",
+    "capacity_kg": 23000,
+    "used_kg": 14279
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-12-01",
+    "capacity_kg": 23000,
+    "used_kg": 13795
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-12-02",
+    "capacity_kg": 23000,
+    "used_kg": 8940
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-12-03",
+    "capacity_kg": 23000,
+    "used_kg": 8734
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-12-04",
+    "capacity_kg": 23000,
+    "used_kg": 10863
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-12-05",
+    "capacity_kg": 23000,
+    "used_kg": 14058
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-12-06",
+    "capacity_kg": 23000,
+    "used_kg": 20013
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-12-07",
+    "capacity_kg": 23000,
+    "used_kg": 4362
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-12-08",
+    "capacity_kg": 23000,
+    "used_kg": 21176
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-12-09",
+    "capacity_kg": 23000,
+    "used_kg": 19783
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-12-10",
+    "capacity_kg": 23000,
+    "used_kg": 8445
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-12-11",
+    "capacity_kg": 23000,
+    "used_kg": 17336
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-12-12",
+    "capacity_kg": 23000,
+    "used_kg": 19753
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-12-13",
+    "capacity_kg": 23000,
+    "used_kg": 20038
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-12-14",
+    "capacity_kg": 23000,
+    "used_kg": 19863
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-12-15",
+    "capacity_kg": 23000,
+    "used_kg": 8445
+  },
+  {
+    "carrier_id": "C015",
+    "date": "2026-12-16",
+    "capacity_kg": 23000,
+    "used_kg": 9039
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-02",
+    "capacity_kg": 13000,
+    "used_kg": 9875
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-03",
+    "capacity_kg": 13000,
+    "used_kg": 8255
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-04",
+    "capacity_kg": 13000,
+    "used_kg": 9709
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-05",
+    "capacity_kg": 13000,
+    "used_kg": 3315
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-06",
+    "capacity_kg": 13000,
+    "used_kg": 10230
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-07",
+    "capacity_kg": 13000,
+    "used_kg": 5101
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-08",
+    "capacity_kg": 13000,
+    "used_kg": 4470
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-09",
+    "capacity_kg": 13000,
+    "used_kg": 4486
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-10",
+    "capacity_kg": 13000,
+    "used_kg": 7242
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-11",
+    "capacity_kg": 13000,
+    "used_kg": 8464
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-12",
+    "capacity_kg": 13000,
+    "used_kg": 6916
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-13",
+    "capacity_kg": 13000,
+    "used_kg": 5803
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-14",
+    "capacity_kg": 13000,
+    "used_kg": 10499
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-15",
+    "capacity_kg": 13000,
+    "used_kg": 4442
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-16",
+    "capacity_kg": 13000,
+    "used_kg": 10854
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-17",
+    "capacity_kg": 13000,
+    "used_kg": 11796
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-18",
+    "capacity_kg": 13000,
+    "used_kg": 12107
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-19",
+    "capacity_kg": 13000,
+    "used_kg": 2708
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-20",
+    "capacity_kg": 13000,
+    "used_kg": 10032
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-21",
+    "capacity_kg": 13000,
+    "used_kg": 4918
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-22",
+    "capacity_kg": 13000,
+    "used_kg": 6231
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-23",
+    "capacity_kg": 13000,
+    "used_kg": 10928
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-24",
+    "capacity_kg": 13000,
+    "used_kg": 10010
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-25",
+    "capacity_kg": 13000,
+    "used_kg": 3960
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-26",
+    "capacity_kg": 13000,
+    "used_kg": 7610
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-27",
+    "capacity_kg": 13000,
+    "used_kg": 6459
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-28",
+    "capacity_kg": 13000,
+    "used_kg": 5722
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-29",
+    "capacity_kg": 13000,
+    "used_kg": 10352
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-11-30",
+    "capacity_kg": 13000,
+    "used_kg": 7474
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-12-01",
+    "capacity_kg": 13000,
+    "used_kg": 4814
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-12-02",
+    "capacity_kg": 13000,
+    "used_kg": 5371
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-12-03",
+    "capacity_kg": 13000,
+    "used_kg": 5189
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-12-04",
+    "capacity_kg": 13000,
+    "used_kg": 3784
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-12-05",
+    "capacity_kg": 13000,
+    "used_kg": 10118
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-12-06",
+    "capacity_kg": 13000,
+    "used_kg": 6391
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-12-07",
+    "capacity_kg": 13000,
+    "used_kg": 6033
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-12-08",
+    "capacity_kg": 13000,
+    "used_kg": 2787
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-12-09",
+    "capacity_kg": 13000,
+    "used_kg": 10820
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-12-10",
+    "capacity_kg": 13000,
+    "used_kg": 10194
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-12-11",
+    "capacity_kg": 13000,
+    "used_kg": 7720
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-12-12",
+    "capacity_kg": 13000,
+    "used_kg": 6557
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-12-13",
+    "capacity_kg": 13000,
+    "used_kg": 3462
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-12-14",
+    "capacity_kg": 13000,
+    "used_kg": 5630
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-12-15",
+    "capacity_kg": 13000,
+    "used_kg": 10534
+  },
+  {
+    "carrier_id": "C016",
+    "date": "2026-12-16",
+    "capacity_kg": 13000,
+    "used_kg": 8451
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-02",
+    "capacity_kg": 26000,
+    "used_kg": 18240
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-03",
+    "capacity_kg": 26000,
+    "used_kg": 9715
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-04",
+    "capacity_kg": 26000,
+    "used_kg": 23851
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-05",
+    "capacity_kg": 26000,
+    "used_kg": 17914
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-06",
+    "capacity_kg": 26000,
+    "used_kg": 5452
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-07",
+    "capacity_kg": 26000,
+    "used_kg": 12338
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-08",
+    "capacity_kg": 26000,
+    "used_kg": 22820
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-09",
+    "capacity_kg": 26000,
+    "used_kg": 11378
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-10",
+    "capacity_kg": 26000,
+    "used_kg": 8858
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-11",
+    "capacity_kg": 26000,
+    "used_kg": 10716
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-12",
+    "capacity_kg": 26000,
+    "used_kg": 23320
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-13",
+    "capacity_kg": 26000,
+    "used_kg": 20212
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-14",
+    "capacity_kg": 26000,
+    "used_kg": 9522
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-15",
+    "capacity_kg": 26000,
+    "used_kg": 21400
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-16",
+    "capacity_kg": 26000,
+    "used_kg": 4844
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-17",
+    "capacity_kg": 26000,
+    "used_kg": 4829
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-18",
+    "capacity_kg": 26000,
+    "used_kg": 12879
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-19",
+    "capacity_kg": 26000,
+    "used_kg": 20110
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-20",
+    "capacity_kg": 26000,
+    "used_kg": 8965
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-21",
+    "capacity_kg": 26000,
+    "used_kg": 6850
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-22",
+    "capacity_kg": 26000,
+    "used_kg": 23720
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-23",
+    "capacity_kg": 26000,
+    "used_kg": 13295
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-24",
+    "capacity_kg": 26000,
+    "used_kg": 14922
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-25",
+    "capacity_kg": 26000,
+    "used_kg": 20871
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-26",
+    "capacity_kg": 26000,
+    "used_kg": 24145
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-27",
+    "capacity_kg": 26000,
+    "used_kg": 15558
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-28",
+    "capacity_kg": 26000,
+    "used_kg": 17076
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-29",
+    "capacity_kg": 26000,
+    "used_kg": 16667
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-11-30",
+    "capacity_kg": 26000,
+    "used_kg": 11852
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-12-01",
+    "capacity_kg": 26000,
+    "used_kg": 17458
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-12-02",
+    "capacity_kg": 26000,
+    "used_kg": 17583
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-12-03",
+    "capacity_kg": 26000,
+    "used_kg": 8458
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-12-04",
+    "capacity_kg": 26000,
+    "used_kg": 12139
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-12-05",
+    "capacity_kg": 26000,
+    "used_kg": 18143
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-12-06",
+    "capacity_kg": 26000,
+    "used_kg": 21479
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-12-07",
+    "capacity_kg": 26000,
+    "used_kg": 15000
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-12-08",
+    "capacity_kg": 26000,
+    "used_kg": 15353
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-12-09",
+    "capacity_kg": 26000,
+    "used_kg": 14707
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-12-10",
+    "capacity_kg": 26000,
+    "used_kg": 21432
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-12-11",
+    "capacity_kg": 26000,
+    "used_kg": 9647
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-12-12",
+    "capacity_kg": 26000,
+    "used_kg": 11729
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-12-13",
+    "capacity_kg": 26000,
+    "used_kg": 7766
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-12-14",
+    "capacity_kg": 26000,
+    "used_kg": 14801
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-12-15",
+    "capacity_kg": 26000,
+    "used_kg": 18591
+  },
+  {
+    "carrier_id": "C017",
+    "date": "2026-12-16",
+    "capacity_kg": 26000,
+    "used_kg": 10589
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-02",
+    "capacity_kg": 9000,
+    "used_kg": 3913
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-03",
+    "capacity_kg": 9000,
+    "used_kg": 5105
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-04",
+    "capacity_kg": 9000,
+    "used_kg": 5730
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-05",
+    "capacity_kg": 9000,
+    "used_kg": 7450
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-06",
+    "capacity_kg": 9000,
+    "used_kg": 7168
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-07",
+    "capacity_kg": 9000,
+    "used_kg": 5600
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-08",
+    "capacity_kg": 9000,
+    "used_kg": 2190
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-09",
+    "capacity_kg": 9000,
+    "used_kg": 5130
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-10",
+    "capacity_kg": 9000,
+    "used_kg": 1440
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-11",
+    "capacity_kg": 9000,
+    "used_kg": 5415
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-12",
+    "capacity_kg": 9000,
+    "used_kg": 6719
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-13",
+    "capacity_kg": 9000,
+    "used_kg": 3215
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-14",
+    "capacity_kg": 9000,
+    "used_kg": 5684
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-15",
+    "capacity_kg": 9000,
+    "used_kg": 8113
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-16",
+    "capacity_kg": 9000,
+    "used_kg": 4282
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-17",
+    "capacity_kg": 9000,
+    "used_kg": 4018
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-18",
+    "capacity_kg": 9000,
+    "used_kg": 3746
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-19",
+    "capacity_kg": 9000,
+    "used_kg": 2613
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-20",
+    "capacity_kg": 9000,
+    "used_kg": 6588
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-21",
+    "capacity_kg": 9000,
+    "used_kg": 5683
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-22",
+    "capacity_kg": 9000,
+    "used_kg": 1410
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-23",
+    "capacity_kg": 9000,
+    "used_kg": 7164
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-24",
+    "capacity_kg": 9000,
+    "used_kg": 3962
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-25",
+    "capacity_kg": 9000,
+    "used_kg": 8508
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-26",
+    "capacity_kg": 9000,
+    "used_kg": 2001
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-27",
+    "capacity_kg": 9000,
+    "used_kg": 7971
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-28",
+    "capacity_kg": 9000,
+    "used_kg": 1366
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-29",
+    "capacity_kg": 9000,
+    "used_kg": 5711
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-11-30",
+    "capacity_kg": 9000,
+    "used_kg": 1525
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-12-01",
+    "capacity_kg": 9000,
+    "used_kg": 4509
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-12-02",
+    "capacity_kg": 9000,
+    "used_kg": 3758
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-12-03",
+    "capacity_kg": 9000,
+    "used_kg": 2579
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-12-04",
+    "capacity_kg": 9000,
+    "used_kg": 5809
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-12-05",
+    "capacity_kg": 9000,
+    "used_kg": 6915
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-12-06",
+    "capacity_kg": 9000,
+    "used_kg": 1639
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-12-07",
+    "capacity_kg": 9000,
+    "used_kg": 4307
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-12-08",
+    "capacity_kg": 9000,
+    "used_kg": 3937
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-12-09",
+    "capacity_kg": 9000,
+    "used_kg": 8118
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-12-10",
+    "capacity_kg": 9000,
+    "used_kg": 3823
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-12-11",
+    "capacity_kg": 9000,
+    "used_kg": 7150
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-12-12",
+    "capacity_kg": 9000,
+    "used_kg": 4773
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-12-13",
+    "capacity_kg": 9000,
+    "used_kg": 1901
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-12-14",
+    "capacity_kg": 9000,
+    "used_kg": 5131
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-12-15",
+    "capacity_kg": 9000,
+    "used_kg": 3341
+  },
+  {
+    "carrier_id": "C018",
+    "date": "2026-12-16",
+    "capacity_kg": 9000,
+    "used_kg": 2625
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-02",
+    "capacity_kg": 42000,
+    "used_kg": 32234
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-03",
+    "capacity_kg": 42000,
+    "used_kg": 23208
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-04",
+    "capacity_kg": 42000,
+    "used_kg": 38509
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-05",
+    "capacity_kg": 42000,
+    "used_kg": 39239
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-06",
+    "capacity_kg": 42000,
+    "used_kg": 31833
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-07",
+    "capacity_kg": 42000,
+    "used_kg": 9371
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-08",
+    "capacity_kg": 42000,
+    "used_kg": 20843
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-09",
+    "capacity_kg": 42000,
+    "used_kg": 28063
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-10",
+    "capacity_kg": 42000,
+    "used_kg": 33227
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-11",
+    "capacity_kg": 42000,
+    "used_kg": 24653
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-12",
+    "capacity_kg": 42000,
+    "used_kg": 17870
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-13",
+    "capacity_kg": 42000,
+    "used_kg": 13739
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-14",
+    "capacity_kg": 42000,
+    "used_kg": 32803
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-15",
+    "capacity_kg": 42000,
+    "used_kg": 31257
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-16",
+    "capacity_kg": 42000,
+    "used_kg": 38843
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-17",
+    "capacity_kg": 42000,
+    "used_kg": 29065
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-18",
+    "capacity_kg": 42000,
+    "used_kg": 6417
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-19",
+    "capacity_kg": 42000,
+    "used_kg": 18154
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-20",
+    "capacity_kg": 42000,
+    "used_kg": 39534
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-21",
+    "capacity_kg": 42000,
+    "used_kg": 8536
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-22",
+    "capacity_kg": 42000,
+    "used_kg": 14798
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-23",
+    "capacity_kg": 42000,
+    "used_kg": 36898
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-24",
+    "capacity_kg": 42000,
+    "used_kg": 24581
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-25",
+    "capacity_kg": 42000,
+    "used_kg": 14316
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-26",
+    "capacity_kg": 42000,
+    "used_kg": 10457
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-27",
+    "capacity_kg": 42000,
+    "used_kg": 26570
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-28",
+    "capacity_kg": 42000,
+    "used_kg": 36962
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-29",
+    "capacity_kg": 42000,
+    "used_kg": 34552
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-11-30",
+    "capacity_kg": 42000,
+    "used_kg": 20429
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-12-01",
+    "capacity_kg": 42000,
+    "used_kg": 21241
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-12-02",
+    "capacity_kg": 42000,
+    "used_kg": 25755
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-12-03",
+    "capacity_kg": 42000,
+    "used_kg": 11418
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-12-04",
+    "capacity_kg": 42000,
+    "used_kg": 30167
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-12-05",
+    "capacity_kg": 42000,
+    "used_kg": 9178
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-12-06",
+    "capacity_kg": 42000,
+    "used_kg": 8134
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-12-07",
+    "capacity_kg": 42000,
+    "used_kg": 31423
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-12-08",
+    "capacity_kg": 42000,
+    "used_kg": 9656
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-12-09",
+    "capacity_kg": 42000,
+    "used_kg": 28296
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-12-10",
+    "capacity_kg": 42000,
+    "used_kg": 19145
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-12-11",
+    "capacity_kg": 42000,
+    "used_kg": 7300
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-12-12",
+    "capacity_kg": 42000,
+    "used_kg": 34372
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-12-13",
+    "capacity_kg": 42000,
+    "used_kg": 31068
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-12-14",
+    "capacity_kg": 42000,
+    "used_kg": 13244
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-12-15",
+    "capacity_kg": 42000,
+    "used_kg": 35966
+  },
+  {
+    "carrier_id": "C019",
+    "date": "2026-12-16",
+    "capacity_kg": 42000,
+    "used_kg": 12309
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-02",
+    "capacity_kg": 28000,
+    "used_kg": 22444
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-03",
+    "capacity_kg": 28000,
+    "used_kg": 5193
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-04",
+    "capacity_kg": 28000,
+    "used_kg": 22190
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-05",
+    "capacity_kg": 28000,
+    "used_kg": 25907
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-06",
+    "capacity_kg": 28000,
+    "used_kg": 7681
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-07",
+    "capacity_kg": 28000,
+    "used_kg": 5605
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-08",
+    "capacity_kg": 28000,
+    "used_kg": 15556
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-09",
+    "capacity_kg": 28000,
+    "used_kg": 16916
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-10",
+    "capacity_kg": 28000,
+    "used_kg": 10244
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-11",
+    "capacity_kg": 28000,
+    "used_kg": 26408
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-12",
+    "capacity_kg": 28000,
+    "used_kg": 14667
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-13",
+    "capacity_kg": 28000,
+    "used_kg": 19034
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-14",
+    "capacity_kg": 28000,
+    "used_kg": 20751
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-15",
+    "capacity_kg": 28000,
+    "used_kg": 9099
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-16",
+    "capacity_kg": 28000,
+    "used_kg": 5467
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-17",
+    "capacity_kg": 28000,
+    "used_kg": 25409
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-18",
+    "capacity_kg": 28000,
+    "used_kg": 25527
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-19",
+    "capacity_kg": 28000,
+    "used_kg": 8941
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-20",
+    "capacity_kg": 28000,
+    "used_kg": 8225
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-21",
+    "capacity_kg": 28000,
+    "used_kg": 14609
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-22",
+    "capacity_kg": 28000,
+    "used_kg": 19927
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-23",
+    "capacity_kg": 28000,
+    "used_kg": 21288
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-24",
+    "capacity_kg": 28000,
+    "used_kg": 8153
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-25",
+    "capacity_kg": 28000,
+    "used_kg": 15013
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-26",
+    "capacity_kg": 28000,
+    "used_kg": 22667
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-27",
+    "capacity_kg": 28000,
+    "used_kg": 19128
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-28",
+    "capacity_kg": 28000,
+    "used_kg": 23646
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-29",
+    "capacity_kg": 28000,
+    "used_kg": 19286
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-11-30",
+    "capacity_kg": 28000,
+    "used_kg": 11108
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-12-01",
+    "capacity_kg": 28000,
+    "used_kg": 13393
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-12-02",
+    "capacity_kg": 28000,
+    "used_kg": 20350
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-12-03",
+    "capacity_kg": 28000,
+    "used_kg": 22231
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-12-04",
+    "capacity_kg": 28000,
+    "used_kg": 23506
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-12-05",
+    "capacity_kg": 28000,
+    "used_kg": 17825
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-12-06",
+    "capacity_kg": 28000,
+    "used_kg": 17389
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-12-07",
+    "capacity_kg": 28000,
+    "used_kg": 12490
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-12-08",
+    "capacity_kg": 28000,
+    "used_kg": 5833
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-12-09",
+    "capacity_kg": 28000,
+    "used_kg": 11822
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-12-10",
+    "capacity_kg": 28000,
+    "used_kg": 24889
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-12-11",
+    "capacity_kg": 28000,
+    "used_kg": 10836
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-12-12",
+    "capacity_kg": 28000,
+    "used_kg": 26257
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-12-13",
+    "capacity_kg": 28000,
+    "used_kg": 21179
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-12-14",
+    "capacity_kg": 28000,
+    "used_kg": 9428
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-12-15",
+    "capacity_kg": 28000,
+    "used_kg": 15754
+  },
+  {
+    "carrier_id": "C020",
+    "date": "2026-12-16",
+    "capacity_kg": 28000,
+    "used_kg": 6284
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-02",
+    "capacity_kg": 25000,
+    "used_kg": 14264
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-03",
+    "capacity_kg": 25000,
+    "used_kg": 14420
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-04",
+    "capacity_kg": 25000,
+    "used_kg": 13635
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-05",
+    "capacity_kg": 25000,
+    "used_kg": 14192
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-06",
+    "capacity_kg": 25000,
+    "used_kg": 13884
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-07",
+    "capacity_kg": 25000,
+    "used_kg": 20834
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-08",
+    "capacity_kg": 25000,
+    "used_kg": 19231
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-09",
+    "capacity_kg": 25000,
+    "used_kg": 23063
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-10",
+    "capacity_kg": 25000,
+    "used_kg": 7334
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-11",
+    "capacity_kg": 25000,
+    "used_kg": 22730
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-12",
+    "capacity_kg": 25000,
+    "used_kg": 22371
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-13",
+    "capacity_kg": 25000,
+    "used_kg": 19509
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-14",
+    "capacity_kg": 25000,
+    "used_kg": 13567
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-15",
+    "capacity_kg": 25000,
+    "used_kg": 15746
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-16",
+    "capacity_kg": 25000,
+    "used_kg": 19734
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-17",
+    "capacity_kg": 25000,
+    "used_kg": 16357
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-18",
+    "capacity_kg": 25000,
+    "used_kg": 5089
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-19",
+    "capacity_kg": 25000,
+    "used_kg": 22550
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-20",
+    "capacity_kg": 25000,
+    "used_kg": 10608
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-21",
+    "capacity_kg": 25000,
+    "used_kg": 14550
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-22",
+    "capacity_kg": 25000,
+    "used_kg": 21768
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-23",
+    "capacity_kg": 25000,
+    "used_kg": 12113
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-24",
+    "capacity_kg": 25000,
+    "used_kg": 14521
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-25",
+    "capacity_kg": 25000,
+    "used_kg": 21984
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-26",
+    "capacity_kg": 25000,
+    "used_kg": 12440
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-27",
+    "capacity_kg": 25000,
+    "used_kg": 4469
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-28",
+    "capacity_kg": 25000,
+    "used_kg": 12606
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-29",
+    "capacity_kg": 25000,
+    "used_kg": 21133
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-11-30",
+    "capacity_kg": 25000,
+    "used_kg": 9468
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-12-01",
+    "capacity_kg": 25000,
+    "used_kg": 21936
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-12-02",
+    "capacity_kg": 25000,
+    "used_kg": 19968
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-12-03",
+    "capacity_kg": 25000,
+    "used_kg": 11562
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-12-04",
+    "capacity_kg": 25000,
+    "used_kg": 9925
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-12-05",
+    "capacity_kg": 25000,
+    "used_kg": 20439
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-12-06",
+    "capacity_kg": 25000,
+    "used_kg": 5909
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-12-07",
+    "capacity_kg": 25000,
+    "used_kg": 12046
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-12-08",
+    "capacity_kg": 25000,
+    "used_kg": 7883
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-12-09",
+    "capacity_kg": 25000,
+    "used_kg": 4134
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-12-10",
+    "capacity_kg": 25000,
+    "used_kg": 15838
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-12-11",
+    "capacity_kg": 25000,
+    "used_kg": 22753
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-12-12",
+    "capacity_kg": 25000,
+    "used_kg": 16018
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-12-13",
+    "capacity_kg": 25000,
+    "used_kg": 23024
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-12-14",
+    "capacity_kg": 25000,
+    "used_kg": 9979
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-12-15",
+    "capacity_kg": 25000,
+    "used_kg": 19259
+  },
+  {
+    "carrier_id": "C021",
+    "date": "2026-12-16",
+    "capacity_kg": 25000,
+    "used_kg": 4423
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-02",
+    "capacity_kg": 40000,
+    "used_kg": 22732
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-03",
+    "capacity_kg": 40000,
+    "used_kg": 12792
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-04",
+    "capacity_kg": 40000,
+    "used_kg": 36343
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-05",
+    "capacity_kg": 40000,
+    "used_kg": 7802
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-06",
+    "capacity_kg": 40000,
+    "used_kg": 15500
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-07",
+    "capacity_kg": 40000,
+    "used_kg": 9879
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-08",
+    "capacity_kg": 40000,
+    "used_kg": 11808
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-09",
+    "capacity_kg": 40000,
+    "used_kg": 26264
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-10",
+    "capacity_kg": 40000,
+    "used_kg": 31771
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-11",
+    "capacity_kg": 40000,
+    "used_kg": 18625
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-12",
+    "capacity_kg": 40000,
+    "used_kg": 21728
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-13",
+    "capacity_kg": 40000,
+    "used_kg": 14236
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-14",
+    "capacity_kg": 40000,
+    "used_kg": 11045
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-15",
+    "capacity_kg": 40000,
+    "used_kg": 31083
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-16",
+    "capacity_kg": 40000,
+    "used_kg": 10769
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-17",
+    "capacity_kg": 40000,
+    "used_kg": 13919
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-18",
+    "capacity_kg": 40000,
+    "used_kg": 24872
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-19",
+    "capacity_kg": 40000,
+    "used_kg": 27894
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-20",
+    "capacity_kg": 40000,
+    "used_kg": 30729
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-21",
+    "capacity_kg": 40000,
+    "used_kg": 10552
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-22",
+    "capacity_kg": 40000,
+    "used_kg": 25231
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-23",
+    "capacity_kg": 40000,
+    "used_kg": 25398
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-24",
+    "capacity_kg": 40000,
+    "used_kg": 35256
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-25",
+    "capacity_kg": 40000,
+    "used_kg": 16548
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-26",
+    "capacity_kg": 40000,
+    "used_kg": 9699
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-27",
+    "capacity_kg": 40000,
+    "used_kg": 6007
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-28",
+    "capacity_kg": 40000,
+    "used_kg": 13152
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-29",
+    "capacity_kg": 40000,
+    "used_kg": 26856
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-11-30",
+    "capacity_kg": 40000,
+    "used_kg": 15399
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-12-01",
+    "capacity_kg": 40000,
+    "used_kg": 26932
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-12-02",
+    "capacity_kg": 40000,
+    "used_kg": 16347
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-12-03",
+    "capacity_kg": 40000,
+    "used_kg": 34480
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-12-04",
+    "capacity_kg": 40000,
+    "used_kg": 27708
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-12-05",
+    "capacity_kg": 40000,
+    "used_kg": 17187
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-12-06",
+    "capacity_kg": 40000,
+    "used_kg": 29859
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-12-07",
+    "capacity_kg": 40000,
+    "used_kg": 12323
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-12-08",
+    "capacity_kg": 40000,
+    "used_kg": 36015
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-12-09",
+    "capacity_kg": 40000,
+    "used_kg": 28780
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-12-10",
+    "capacity_kg": 40000,
+    "used_kg": 12040
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-12-11",
+    "capacity_kg": 40000,
+    "used_kg": 30453
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-12-12",
+    "capacity_kg": 40000,
+    "used_kg": 9485
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-12-13",
+    "capacity_kg": 40000,
+    "used_kg": 15982
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-12-14",
+    "capacity_kg": 40000,
+    "used_kg": 28936
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-12-15",
+    "capacity_kg": 40000,
+    "used_kg": 20080
+  },
+  {
+    "carrier_id": "C022",
+    "date": "2026-12-16",
+    "capacity_kg": 40000,
+    "used_kg": 28570
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-02",
+    "capacity_kg": 20000,
+    "used_kg": 10146
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-03",
+    "capacity_kg": 20000,
+    "used_kg": 15137
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-04",
+    "capacity_kg": 20000,
+    "used_kg": 11513
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-05",
+    "capacity_kg": 20000,
+    "used_kg": 8454
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-06",
+    "capacity_kg": 20000,
+    "used_kg": 12300
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-07",
+    "capacity_kg": 20000,
+    "used_kg": 9999
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-08",
+    "capacity_kg": 20000,
+    "used_kg": 5076
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-09",
+    "capacity_kg": 20000,
+    "used_kg": 10899
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-10",
+    "capacity_kg": 20000,
+    "used_kg": 15852
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-11",
+    "capacity_kg": 20000,
+    "used_kg": 8377
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-12",
+    "capacity_kg": 20000,
+    "used_kg": 7240
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-13",
+    "capacity_kg": 20000,
+    "used_kg": 6354
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-14",
+    "capacity_kg": 20000,
+    "used_kg": 4163
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-15",
+    "capacity_kg": 20000,
+    "used_kg": 13622
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-16",
+    "capacity_kg": 20000,
+    "used_kg": 13430
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-17",
+    "capacity_kg": 20000,
+    "used_kg": 18737
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-18",
+    "capacity_kg": 20000,
+    "used_kg": 16225
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-19",
+    "capacity_kg": 20000,
+    "used_kg": 16190
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-20",
+    "capacity_kg": 20000,
+    "used_kg": 6774
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-21",
+    "capacity_kg": 20000,
+    "used_kg": 9228
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-22",
+    "capacity_kg": 20000,
+    "used_kg": 5373
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-23",
+    "capacity_kg": 20000,
+    "used_kg": 13341
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-24",
+    "capacity_kg": 20000,
+    "used_kg": 6652
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-25",
+    "capacity_kg": 20000,
+    "used_kg": 18003
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-26",
+    "capacity_kg": 20000,
+    "used_kg": 7836
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-27",
+    "capacity_kg": 20000,
+    "used_kg": 11789
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-28",
+    "capacity_kg": 20000,
+    "used_kg": 10483
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-29",
+    "capacity_kg": 20000,
+    "used_kg": 4094
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-11-30",
+    "capacity_kg": 20000,
+    "used_kg": 5929
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-12-01",
+    "capacity_kg": 20000,
+    "used_kg": 14303
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-12-02",
+    "capacity_kg": 20000,
+    "used_kg": 13092
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-12-03",
+    "capacity_kg": 20000,
+    "used_kg": 14701
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-12-04",
+    "capacity_kg": 20000,
+    "used_kg": 11644
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-12-05",
+    "capacity_kg": 20000,
+    "used_kg": 10607
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-12-06",
+    "capacity_kg": 20000,
+    "used_kg": 9608
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-12-07",
+    "capacity_kg": 20000,
+    "used_kg": 7505
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-12-08",
+    "capacity_kg": 20000,
+    "used_kg": 18617
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-12-09",
+    "capacity_kg": 20000,
+    "used_kg": 7330
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-12-10",
+    "capacity_kg": 20000,
+    "used_kg": 18025
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-12-11",
+    "capacity_kg": 20000,
+    "used_kg": 3876
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-12-12",
+    "capacity_kg": 20000,
+    "used_kg": 6113
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-12-13",
+    "capacity_kg": 20000,
+    "used_kg": 10515
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-12-14",
+    "capacity_kg": 20000,
+    "used_kg": 4826
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-12-15",
+    "capacity_kg": 20000,
+    "used_kg": 15254
+  },
+  {
+    "carrier_id": "C023",
+    "date": "2026-12-16",
+    "capacity_kg": 20000,
+    "used_kg": 9254
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-02",
+    "capacity_kg": 40000,
+    "used_kg": 27398
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-03",
+    "capacity_kg": 40000,
+    "used_kg": 29203
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-04",
+    "capacity_kg": 40000,
+    "used_kg": 14923
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-05",
+    "capacity_kg": 40000,
+    "used_kg": 25741
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-06",
+    "capacity_kg": 40000,
+    "used_kg": 33143
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-07",
+    "capacity_kg": 40000,
+    "used_kg": 36786
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-08",
+    "capacity_kg": 40000,
+    "used_kg": 31942
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-09",
+    "capacity_kg": 40000,
+    "used_kg": 22257
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-10",
+    "capacity_kg": 40000,
+    "used_kg": 17170
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-11",
+    "capacity_kg": 40000,
+    "used_kg": 9795
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-12",
+    "capacity_kg": 40000,
+    "used_kg": 14236
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-13",
+    "capacity_kg": 40000,
+    "used_kg": 23508
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-14",
+    "capacity_kg": 40000,
+    "used_kg": 30396
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-15",
+    "capacity_kg": 40000,
+    "used_kg": 7904
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-16",
+    "capacity_kg": 40000,
+    "used_kg": 11164
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-17",
+    "capacity_kg": 40000,
+    "used_kg": 15332
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-18",
+    "capacity_kg": 40000,
+    "used_kg": 37399
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-19",
+    "capacity_kg": 40000,
+    "used_kg": 8974
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-20",
+    "capacity_kg": 40000,
+    "used_kg": 28681
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-21",
+    "capacity_kg": 40000,
+    "used_kg": 20632
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-22",
+    "capacity_kg": 40000,
+    "used_kg": 22476
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-23",
+    "capacity_kg": 40000,
+    "used_kg": 13551
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-24",
+    "capacity_kg": 40000,
+    "used_kg": 13469
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-25",
+    "capacity_kg": 40000,
+    "used_kg": 23155
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-26",
+    "capacity_kg": 40000,
+    "used_kg": 16143
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-27",
+    "capacity_kg": 40000,
+    "used_kg": 21914
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-28",
+    "capacity_kg": 40000,
+    "used_kg": 36473
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-29",
+    "capacity_kg": 40000,
+    "used_kg": 36461
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-11-30",
+    "capacity_kg": 40000,
+    "used_kg": 10445
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-12-01",
+    "capacity_kg": 40000,
+    "used_kg": 22399
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-12-02",
+    "capacity_kg": 40000,
+    "used_kg": 19983
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-12-03",
+    "capacity_kg": 40000,
+    "used_kg": 35429
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-12-04",
+    "capacity_kg": 40000,
+    "used_kg": 31565
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-12-05",
+    "capacity_kg": 40000,
+    "used_kg": 27775
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-12-06",
+    "capacity_kg": 40000,
+    "used_kg": 16127
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-12-07",
+    "capacity_kg": 40000,
+    "used_kg": 23348
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-12-08",
+    "capacity_kg": 40000,
+    "used_kg": 8847
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-12-09",
+    "capacity_kg": 40000,
+    "used_kg": 11928
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-12-10",
+    "capacity_kg": 40000,
+    "used_kg": 21967
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-12-11",
+    "capacity_kg": 40000,
+    "used_kg": 11318
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-12-12",
+    "capacity_kg": 40000,
+    "used_kg": 29751
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-12-13",
+    "capacity_kg": 40000,
+    "used_kg": 22803
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-12-14",
+    "capacity_kg": 40000,
+    "used_kg": 21021
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-12-15",
+    "capacity_kg": 40000,
+    "used_kg": 10984
+  },
+  {
+    "carrier_id": "C024",
+    "date": "2026-12-16",
+    "capacity_kg": 40000,
+    "used_kg": 7386
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-02",
+    "capacity_kg": 35000,
+    "used_kg": 14038
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-03",
+    "capacity_kg": 35000,
+    "used_kg": 23345
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-04",
+    "capacity_kg": 35000,
+    "used_kg": 5362
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-05",
+    "capacity_kg": 35000,
+    "used_kg": 5995
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-06",
+    "capacity_kg": 35000,
+    "used_kg": 5618
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-07",
+    "capacity_kg": 35000,
+    "used_kg": 26203
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-08",
+    "capacity_kg": 35000,
+    "used_kg": 20885
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-09",
+    "capacity_kg": 35000,
+    "used_kg": 22324
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-10",
+    "capacity_kg": 35000,
+    "used_kg": 24666
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-11",
+    "capacity_kg": 35000,
+    "used_kg": 23643
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-12",
+    "capacity_kg": 35000,
+    "used_kg": 6047
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-13",
+    "capacity_kg": 35000,
+    "used_kg": 12307
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-14",
+    "capacity_kg": 35000,
+    "used_kg": 24719
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-15",
+    "capacity_kg": 35000,
+    "used_kg": 14848
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-16",
+    "capacity_kg": 35000,
+    "used_kg": 29365
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-17",
+    "capacity_kg": 35000,
+    "used_kg": 33059
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-18",
+    "capacity_kg": 35000,
+    "used_kg": 14735
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-19",
+    "capacity_kg": 35000,
+    "used_kg": 28434
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-20",
+    "capacity_kg": 35000,
+    "used_kg": 7274
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-21",
+    "capacity_kg": 35000,
+    "used_kg": 12151
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-22",
+    "capacity_kg": 35000,
+    "used_kg": 6378
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-23",
+    "capacity_kg": 35000,
+    "used_kg": 7139
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-24",
+    "capacity_kg": 35000,
+    "used_kg": 31598
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-25",
+    "capacity_kg": 35000,
+    "used_kg": 32516
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-26",
+    "capacity_kg": 35000,
+    "used_kg": 27206
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-27",
+    "capacity_kg": 35000,
+    "used_kg": 9378
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-28",
+    "capacity_kg": 35000,
+    "used_kg": 22425
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-29",
+    "capacity_kg": 35000,
+    "used_kg": 10849
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-11-30",
+    "capacity_kg": 35000,
+    "used_kg": 15259
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-12-01",
+    "capacity_kg": 35000,
+    "used_kg": 18814
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-12-02",
+    "capacity_kg": 35000,
+    "used_kg": 15629
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-12-03",
+    "capacity_kg": 35000,
+    "used_kg": 16691
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-12-04",
+    "capacity_kg": 35000,
+    "used_kg": 27579
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-12-05",
+    "capacity_kg": 35000,
+    "used_kg": 19764
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-12-06",
+    "capacity_kg": 35000,
+    "used_kg": 22751
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-12-07",
+    "capacity_kg": 35000,
+    "used_kg": 7748
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-12-08",
+    "capacity_kg": 35000,
+    "used_kg": 17686
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-12-09",
+    "capacity_kg": 35000,
+    "used_kg": 15819
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-12-10",
+    "capacity_kg": 35000,
+    "used_kg": 20713
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-12-11",
+    "capacity_kg": 35000,
+    "used_kg": 16215
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-12-12",
+    "capacity_kg": 35000,
+    "used_kg": 25757
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-12-13",
+    "capacity_kg": 35000,
+    "used_kg": 31797
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-12-14",
+    "capacity_kg": 35000,
+    "used_kg": 24563
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-12-15",
+    "capacity_kg": 35000,
+    "used_kg": 8653
+  },
+  {
+    "carrier_id": "C025",
+    "date": "2026-12-16",
+    "capacity_kg": 35000,
+    "used_kg": 26053
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-02",
+    "capacity_kg": 9000,
+    "used_kg": 3579
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-03",
+    "capacity_kg": 9000,
+    "used_kg": 1929
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-04",
+    "capacity_kg": 9000,
+    "used_kg": 6904
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-05",
+    "capacity_kg": 9000,
+    "used_kg": 2252
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-06",
+    "capacity_kg": 9000,
+    "used_kg": 8422
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-07",
+    "capacity_kg": 9000,
+    "used_kg": 1743
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-08",
+    "capacity_kg": 9000,
+    "used_kg": 4406
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-09",
+    "capacity_kg": 9000,
+    "used_kg": 4449
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-10",
+    "capacity_kg": 9000,
+    "used_kg": 2710
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-11",
+    "capacity_kg": 9000,
+    "used_kg": 1785
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-12",
+    "capacity_kg": 9000,
+    "used_kg": 7541
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-13",
+    "capacity_kg": 9000,
+    "used_kg": 1507
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-14",
+    "capacity_kg": 9000,
+    "used_kg": 4978
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-15",
+    "capacity_kg": 9000,
+    "used_kg": 3117
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-16",
+    "capacity_kg": 9000,
+    "used_kg": 7618
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-17",
+    "capacity_kg": 9000,
+    "used_kg": 7426
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-18",
+    "capacity_kg": 9000,
+    "used_kg": 2915
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-19",
+    "capacity_kg": 9000,
+    "used_kg": 4955
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-20",
+    "capacity_kg": 9000,
+    "used_kg": 3950
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-21",
+    "capacity_kg": 9000,
+    "used_kg": 2001
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-22",
+    "capacity_kg": 9000,
+    "used_kg": 2495
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-23",
+    "capacity_kg": 9000,
+    "used_kg": 6086
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-24",
+    "capacity_kg": 9000,
+    "used_kg": 1592
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-25",
+    "capacity_kg": 9000,
+    "used_kg": 3792
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-26",
+    "capacity_kg": 9000,
+    "used_kg": 6384
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-27",
+    "capacity_kg": 9000,
+    "used_kg": 4640
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-28",
+    "capacity_kg": 9000,
+    "used_kg": 7609
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-29",
+    "capacity_kg": 9000,
+    "used_kg": 3043
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-11-30",
+    "capacity_kg": 9000,
+    "used_kg": 4561
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-12-01",
+    "capacity_kg": 9000,
+    "used_kg": 6332
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-12-02",
+    "capacity_kg": 9000,
+    "used_kg": 3565
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-12-03",
+    "capacity_kg": 9000,
+    "used_kg": 3475
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-12-04",
+    "capacity_kg": 9000,
+    "used_kg": 2173
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-12-05",
+    "capacity_kg": 9000,
+    "used_kg": 3819
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-12-06",
+    "capacity_kg": 9000,
+    "used_kg": 5862
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-12-07",
+    "capacity_kg": 9000,
+    "used_kg": 6056
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-12-08",
+    "capacity_kg": 9000,
+    "used_kg": 7331
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-12-09",
+    "capacity_kg": 9000,
+    "used_kg": 2085
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-12-10",
+    "capacity_kg": 9000,
+    "used_kg": 2607
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-12-11",
+    "capacity_kg": 9000,
+    "used_kg": 1670
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-12-12",
+    "capacity_kg": 9000,
+    "used_kg": 7496
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-12-13",
+    "capacity_kg": 9000,
+    "used_kg": 5463
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-12-14",
+    "capacity_kg": 9000,
+    "used_kg": 7743
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-12-15",
+    "capacity_kg": 9000,
+    "used_kg": 2119
+  },
+  {
+    "carrier_id": "C026",
+    "date": "2026-12-16",
+    "capacity_kg": 9000,
+    "used_kg": 3966
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-02",
+    "capacity_kg": 8000,
+    "used_kg": 7062
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-03",
+    "capacity_kg": 8000,
+    "used_kg": 3183
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-04",
+    "capacity_kg": 8000,
+    "used_kg": 7366
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-05",
+    "capacity_kg": 8000,
+    "used_kg": 5445
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-06",
+    "capacity_kg": 8000,
+    "used_kg": 5267
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-07",
+    "capacity_kg": 8000,
+    "used_kg": 6234
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-08",
+    "capacity_kg": 8000,
+    "used_kg": 3780
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-09",
+    "capacity_kg": 8000,
+    "used_kg": 3980
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-10",
+    "capacity_kg": 8000,
+    "used_kg": 4325
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-11",
+    "capacity_kg": 8000,
+    "used_kg": 3982
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-12",
+    "capacity_kg": 8000,
+    "used_kg": 7253
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-13",
+    "capacity_kg": 8000,
+    "used_kg": 7055
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-14",
+    "capacity_kg": 8000,
+    "used_kg": 5748
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-15",
+    "capacity_kg": 8000,
+    "used_kg": 7163
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-16",
+    "capacity_kg": 8000,
+    "used_kg": 4376
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-17",
+    "capacity_kg": 8000,
+    "used_kg": 2478
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-18",
+    "capacity_kg": 8000,
+    "used_kg": 3589
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-19",
+    "capacity_kg": 8000,
+    "used_kg": 4278
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-20",
+    "capacity_kg": 8000,
+    "used_kg": 3012
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-21",
+    "capacity_kg": 8000,
+    "used_kg": 6633
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-22",
+    "capacity_kg": 8000,
+    "used_kg": 3552
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-23",
+    "capacity_kg": 8000,
+    "used_kg": 7279
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-24",
+    "capacity_kg": 8000,
+    "used_kg": 2911
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-25",
+    "capacity_kg": 8000,
+    "used_kg": 3208
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-26",
+    "capacity_kg": 8000,
+    "used_kg": 2546
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-27",
+    "capacity_kg": 8000,
+    "used_kg": 2468
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-28",
+    "capacity_kg": 8000,
+    "used_kg": 3650
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-29",
+    "capacity_kg": 8000,
+    "used_kg": 3719
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-11-30",
+    "capacity_kg": 8000,
+    "used_kg": 1437
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-12-01",
+    "capacity_kg": 8000,
+    "used_kg": 2874
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-12-02",
+    "capacity_kg": 8000,
+    "used_kg": 5663
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-12-03",
+    "capacity_kg": 8000,
+    "used_kg": 7164
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-12-04",
+    "capacity_kg": 8000,
+    "used_kg": 6834
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-12-05",
+    "capacity_kg": 8000,
+    "used_kg": 3104
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-12-06",
+    "capacity_kg": 8000,
+    "used_kg": 7053
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-12-07",
+    "capacity_kg": 8000,
+    "used_kg": 2820
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-12-08",
+    "capacity_kg": 8000,
+    "used_kg": 5890
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-12-09",
+    "capacity_kg": 8000,
+    "used_kg": 5881
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-12-10",
+    "capacity_kg": 8000,
+    "used_kg": 6989
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-12-11",
+    "capacity_kg": 8000,
+    "used_kg": 4504
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-12-12",
+    "capacity_kg": 8000,
+    "used_kg": 6052
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-12-13",
+    "capacity_kg": 8000,
+    "used_kg": 1315
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-12-14",
+    "capacity_kg": 8000,
+    "used_kg": 2207
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-12-15",
+    "capacity_kg": 8000,
+    "used_kg": 7423
+  },
+  {
+    "carrier_id": "C027",
+    "date": "2026-12-16",
+    "capacity_kg": 8000,
+    "used_kg": 1535
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-02",
+    "capacity_kg": 15000,
+    "used_kg": 8798
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-03",
+    "capacity_kg": 15000,
+    "used_kg": 12157
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-04",
+    "capacity_kg": 15000,
+    "used_kg": 13501
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-05",
+    "capacity_kg": 15000,
+    "used_kg": 9178
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-06",
+    "capacity_kg": 15000,
+    "used_kg": 3098
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-07",
+    "capacity_kg": 15000,
+    "used_kg": 12590
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-08",
+    "capacity_kg": 15000,
+    "used_kg": 5158
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-09",
+    "capacity_kg": 15000,
+    "used_kg": 6123
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-10",
+    "capacity_kg": 15000,
+    "used_kg": 11445
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-11",
+    "capacity_kg": 15000,
+    "used_kg": 9529
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-12",
+    "capacity_kg": 15000,
+    "used_kg": 12457
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-13",
+    "capacity_kg": 15000,
+    "used_kg": 9121
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-14",
+    "capacity_kg": 15000,
+    "used_kg": 3845
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-15",
+    "capacity_kg": 15000,
+    "used_kg": 8823
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-16",
+    "capacity_kg": 15000,
+    "used_kg": 3985
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-17",
+    "capacity_kg": 15000,
+    "used_kg": 10931
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-18",
+    "capacity_kg": 15000,
+    "used_kg": 14025
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-19",
+    "capacity_kg": 15000,
+    "used_kg": 5375
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-20",
+    "capacity_kg": 15000,
+    "used_kg": 14019
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-21",
+    "capacity_kg": 15000,
+    "used_kg": 8671
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-22",
+    "capacity_kg": 15000,
+    "used_kg": 9353
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-23",
+    "capacity_kg": 15000,
+    "used_kg": 6743
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-24",
+    "capacity_kg": 15000,
+    "used_kg": 3322
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-25",
+    "capacity_kg": 15000,
+    "used_kg": 5300
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-26",
+    "capacity_kg": 15000,
+    "used_kg": 7610
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-27",
+    "capacity_kg": 15000,
+    "used_kg": 12855
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-28",
+    "capacity_kg": 15000,
+    "used_kg": 5925
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-29",
+    "capacity_kg": 15000,
+    "used_kg": 6731
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-11-30",
+    "capacity_kg": 15000,
+    "used_kg": 4867
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-12-01",
+    "capacity_kg": 15000,
+    "used_kg": 11137
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-12-02",
+    "capacity_kg": 15000,
+    "used_kg": 3253
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-12-03",
+    "capacity_kg": 15000,
+    "used_kg": 7656
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-12-04",
+    "capacity_kg": 15000,
+    "used_kg": 2312
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-12-05",
+    "capacity_kg": 15000,
+    "used_kg": 10789
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-12-06",
+    "capacity_kg": 15000,
+    "used_kg": 11960
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-12-07",
+    "capacity_kg": 15000,
+    "used_kg": 12150
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-12-08",
+    "capacity_kg": 15000,
+    "used_kg": 8985
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-12-09",
+    "capacity_kg": 15000,
+    "used_kg": 13183
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-12-10",
+    "capacity_kg": 15000,
+    "used_kg": 6338
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-12-11",
+    "capacity_kg": 15000,
+    "used_kg": 13994
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-12-12",
+    "capacity_kg": 15000,
+    "used_kg": 4496
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-12-13",
+    "capacity_kg": 15000,
+    "used_kg": 10989
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-12-14",
+    "capacity_kg": 15000,
+    "used_kg": 8995
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-12-15",
+    "capacity_kg": 15000,
+    "used_kg": 7622
+  },
+  {
+    "carrier_id": "C028",
+    "date": "2026-12-16",
+    "capacity_kg": 15000,
+    "used_kg": 13161
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-02",
+    "capacity_kg": 21000,
+    "used_kg": 16432
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-03",
+    "capacity_kg": 21000,
+    "used_kg": 5012
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-04",
+    "capacity_kg": 21000,
+    "used_kg": 16259
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-05",
+    "capacity_kg": 21000,
+    "used_kg": 14446
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-06",
+    "capacity_kg": 21000,
+    "used_kg": 7395
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-07",
+    "capacity_kg": 21000,
+    "used_kg": 14057
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-08",
+    "capacity_kg": 21000,
+    "used_kg": 7868
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-09",
+    "capacity_kg": 21000,
+    "used_kg": 18810
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-10",
+    "capacity_kg": 21000,
+    "used_kg": 9725
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-11",
+    "capacity_kg": 21000,
+    "used_kg": 9913
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-12",
+    "capacity_kg": 21000,
+    "used_kg": 19740
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-13",
+    "capacity_kg": 21000,
+    "used_kg": 9047
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-14",
+    "capacity_kg": 21000,
+    "used_kg": 13948
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-15",
+    "capacity_kg": 21000,
+    "used_kg": 13879
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-16",
+    "capacity_kg": 21000,
+    "used_kg": 9795
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-17",
+    "capacity_kg": 21000,
+    "used_kg": 8918
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-18",
+    "capacity_kg": 21000,
+    "used_kg": 18803
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-19",
+    "capacity_kg": 21000,
+    "used_kg": 8715
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-20",
+    "capacity_kg": 21000,
+    "used_kg": 12652
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-21",
+    "capacity_kg": 21000,
+    "used_kg": 14359
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-22",
+    "capacity_kg": 21000,
+    "used_kg": 11534
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-23",
+    "capacity_kg": 21000,
+    "used_kg": 19718
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-24",
+    "capacity_kg": 21000,
+    "used_kg": 12507
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-25",
+    "capacity_kg": 21000,
+    "used_kg": 5420
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-26",
+    "capacity_kg": 21000,
+    "used_kg": 8227
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-27",
+    "capacity_kg": 21000,
+    "used_kg": 3190
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-28",
+    "capacity_kg": 21000,
+    "used_kg": 17503
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-29",
+    "capacity_kg": 21000,
+    "used_kg": 9983
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-11-30",
+    "capacity_kg": 21000,
+    "used_kg": 12148
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-12-01",
+    "capacity_kg": 21000,
+    "used_kg": 12525
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-12-02",
+    "capacity_kg": 21000,
+    "used_kg": 14046
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-12-03",
+    "capacity_kg": 21000,
+    "used_kg": 18789
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-12-04",
+    "capacity_kg": 21000,
+    "used_kg": 14639
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-12-05",
+    "capacity_kg": 21000,
+    "used_kg": 10814
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-12-06",
+    "capacity_kg": 21000,
+    "used_kg": 7540
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-12-07",
+    "capacity_kg": 21000,
+    "used_kg": 17670
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-12-08",
+    "capacity_kg": 21000,
+    "used_kg": 13277
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-12-09",
+    "capacity_kg": 21000,
+    "used_kg": 3839
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-12-10",
+    "capacity_kg": 21000,
+    "used_kg": 10414
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-12-11",
+    "capacity_kg": 21000,
+    "used_kg": 15326
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-12-12",
+    "capacity_kg": 21000,
+    "used_kg": 6340
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-12-13",
+    "capacity_kg": 21000,
+    "used_kg": 9614
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-12-14",
+    "capacity_kg": 21000,
+    "used_kg": 10148
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-12-15",
+    "capacity_kg": 21000,
+    "used_kg": 18114
+  },
+  {
+    "carrier_id": "C029",
+    "date": "2026-12-16",
+    "capacity_kg": 21000,
+    "used_kg": 12635
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-02",
+    "capacity_kg": 25000,
+    "used_kg": 21545
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-03",
+    "capacity_kg": 25000,
+    "used_kg": 9125
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-04",
+    "capacity_kg": 25000,
+    "used_kg": 23018
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-05",
+    "capacity_kg": 25000,
+    "used_kg": 8503
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-06",
+    "capacity_kg": 25000,
+    "used_kg": 21416
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-07",
+    "capacity_kg": 25000,
+    "used_kg": 11275
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-08",
+    "capacity_kg": 25000,
+    "used_kg": 18367
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-09",
+    "capacity_kg": 25000,
+    "used_kg": 20471
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-10",
+    "capacity_kg": 25000,
+    "used_kg": 9965
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-11",
+    "capacity_kg": 25000,
+    "used_kg": 21888
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-12",
+    "capacity_kg": 25000,
+    "used_kg": 7290
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-13",
+    "capacity_kg": 25000,
+    "used_kg": 18113
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-14",
+    "capacity_kg": 25000,
+    "used_kg": 16950
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-15",
+    "capacity_kg": 25000,
+    "used_kg": 8197
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-16",
+    "capacity_kg": 25000,
+    "used_kg": 17223
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-17",
+    "capacity_kg": 25000,
+    "used_kg": 4843
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-18",
+    "capacity_kg": 25000,
+    "used_kg": 9198
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-19",
+    "capacity_kg": 25000,
+    "used_kg": 21482
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-20",
+    "capacity_kg": 25000,
+    "used_kg": 18524
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-21",
+    "capacity_kg": 25000,
+    "used_kg": 10038
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-22",
+    "capacity_kg": 25000,
+    "used_kg": 4823
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-23",
+    "capacity_kg": 25000,
+    "used_kg": 21816
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-24",
+    "capacity_kg": 25000,
+    "used_kg": 3791
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-25",
+    "capacity_kg": 25000,
+    "used_kg": 18964
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-26",
+    "capacity_kg": 25000,
+    "used_kg": 4497
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-27",
+    "capacity_kg": 25000,
+    "used_kg": 4683
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-28",
+    "capacity_kg": 25000,
+    "used_kg": 4462
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-29",
+    "capacity_kg": 25000,
+    "used_kg": 17106
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-11-30",
+    "capacity_kg": 25000,
+    "used_kg": 5981
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-12-01",
+    "capacity_kg": 25000,
+    "used_kg": 4953
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-12-02",
+    "capacity_kg": 25000,
+    "used_kg": 19176
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-12-03",
+    "capacity_kg": 25000,
+    "used_kg": 4189
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-12-04",
+    "capacity_kg": 25000,
+    "used_kg": 4847
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-12-05",
+    "capacity_kg": 25000,
+    "used_kg": 14218
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-12-06",
+    "capacity_kg": 25000,
+    "used_kg": 19783
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-12-07",
+    "capacity_kg": 25000,
+    "used_kg": 3905
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-12-08",
+    "capacity_kg": 25000,
+    "used_kg": 14927
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-12-09",
+    "capacity_kg": 25000,
+    "used_kg": 16889
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-12-10",
+    "capacity_kg": 25000,
+    "used_kg": 20009
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-12-11",
+    "capacity_kg": 25000,
+    "used_kg": 21168
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-12-12",
+    "capacity_kg": 25000,
+    "used_kg": 9260
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-12-13",
+    "capacity_kg": 25000,
+    "used_kg": 17596
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-12-14",
+    "capacity_kg": 25000,
+    "used_kg": 22785
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-12-15",
+    "capacity_kg": 25000,
+    "used_kg": 20482
+  },
+  {
+    "carrier_id": "C030",
+    "date": "2026-12-16",
+    "capacity_kg": 25000,
+    "used_kg": 23726
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-02",
+    "capacity_kg": 27000,
+    "used_kg": 18275
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-03",
+    "capacity_kg": 27000,
+    "used_kg": 20755
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-04",
+    "capacity_kg": 27000,
+    "used_kg": 14788
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-05",
+    "capacity_kg": 27000,
+    "used_kg": 22143
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-06",
+    "capacity_kg": 27000,
+    "used_kg": 18701
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-07",
+    "capacity_kg": 27000,
+    "used_kg": 12514
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-08",
+    "capacity_kg": 27000,
+    "used_kg": 4285
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-09",
+    "capacity_kg": 27000,
+    "used_kg": 15158
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-10",
+    "capacity_kg": 27000,
+    "used_kg": 14734
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-11",
+    "capacity_kg": 27000,
+    "used_kg": 18375
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-12",
+    "capacity_kg": 27000,
+    "used_kg": 25257
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-13",
+    "capacity_kg": 27000,
+    "used_kg": 13026
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-14",
+    "capacity_kg": 27000,
+    "used_kg": 5354
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-15",
+    "capacity_kg": 27000,
+    "used_kg": 10450
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-16",
+    "capacity_kg": 27000,
+    "used_kg": 22848
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-17",
+    "capacity_kg": 27000,
+    "used_kg": 20102
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-18",
+    "capacity_kg": 27000,
+    "used_kg": 11323
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-19",
+    "capacity_kg": 27000,
+    "used_kg": 15543
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-20",
+    "capacity_kg": 27000,
+    "used_kg": 8766
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-21",
+    "capacity_kg": 27000,
+    "used_kg": 17174
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-22",
+    "capacity_kg": 27000,
+    "used_kg": 20441
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-23",
+    "capacity_kg": 27000,
+    "used_kg": 17320
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-24",
+    "capacity_kg": 27000,
+    "used_kg": 19531
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-25",
+    "capacity_kg": 27000,
+    "used_kg": 11517
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-26",
+    "capacity_kg": 27000,
+    "used_kg": 11672
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-27",
+    "capacity_kg": 27000,
+    "used_kg": 12894
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-28",
+    "capacity_kg": 27000,
+    "used_kg": 19516
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-29",
+    "capacity_kg": 27000,
+    "used_kg": 16557
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-11-30",
+    "capacity_kg": 27000,
+    "used_kg": 20470
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-12-01",
+    "capacity_kg": 27000,
+    "used_kg": 6611
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-12-02",
+    "capacity_kg": 27000,
+    "used_kg": 7466
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-12-03",
+    "capacity_kg": 27000,
+    "used_kg": 23925
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-12-04",
+    "capacity_kg": 27000,
+    "used_kg": 9038
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-12-05",
+    "capacity_kg": 27000,
+    "used_kg": 8763
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-12-06",
+    "capacity_kg": 27000,
+    "used_kg": 14883
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-12-07",
+    "capacity_kg": 27000,
+    "used_kg": 21093
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-12-08",
+    "capacity_kg": 27000,
+    "used_kg": 10034
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-12-09",
+    "capacity_kg": 27000,
+    "used_kg": 11911
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-12-10",
+    "capacity_kg": 27000,
+    "used_kg": 15766
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-12-11",
+    "capacity_kg": 27000,
+    "used_kg": 11637
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-12-12",
+    "capacity_kg": 27000,
+    "used_kg": 22451
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-12-13",
+    "capacity_kg": 27000,
+    "used_kg": 8882
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-12-14",
+    "capacity_kg": 27000,
+    "used_kg": 16723
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-12-15",
+    "capacity_kg": 27000,
+    "used_kg": 10708
+  },
+  {
+    "carrier_id": "C031",
+    "date": "2026-12-16",
+    "capacity_kg": 27000,
+    "used_kg": 7510
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-02",
+    "capacity_kg": 11000,
+    "used_kg": 2186
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-03",
+    "capacity_kg": 11000,
+    "used_kg": 5364
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-04",
+    "capacity_kg": 11000,
+    "used_kg": 9588
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-05",
+    "capacity_kg": 11000,
+    "used_kg": 5350
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-06",
+    "capacity_kg": 11000,
+    "used_kg": 4180
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-07",
+    "capacity_kg": 11000,
+    "used_kg": 3045
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-08",
+    "capacity_kg": 11000,
+    "used_kg": 2129
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-09",
+    "capacity_kg": 11000,
+    "used_kg": 9516
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-10",
+    "capacity_kg": 11000,
+    "used_kg": 3419
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-11",
+    "capacity_kg": 11000,
+    "used_kg": 4552
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-12",
+    "capacity_kg": 11000,
+    "used_kg": 6751
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-13",
+    "capacity_kg": 11000,
+    "used_kg": 2424
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-14",
+    "capacity_kg": 11000,
+    "used_kg": 3378
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-15",
+    "capacity_kg": 11000,
+    "used_kg": 3058
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-16",
+    "capacity_kg": 11000,
+    "used_kg": 5980
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-17",
+    "capacity_kg": 11000,
+    "used_kg": 3795
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-18",
+    "capacity_kg": 11000,
+    "used_kg": 7755
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-19",
+    "capacity_kg": 11000,
+    "used_kg": 8933
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-20",
+    "capacity_kg": 11000,
+    "used_kg": 5298
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-21",
+    "capacity_kg": 11000,
+    "used_kg": 9382
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-22",
+    "capacity_kg": 11000,
+    "used_kg": 7276
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-23",
+    "capacity_kg": 11000,
+    "used_kg": 7569
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-24",
+    "capacity_kg": 11000,
+    "used_kg": 2848
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-25",
+    "capacity_kg": 11000,
+    "used_kg": 4249
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-26",
+    "capacity_kg": 11000,
+    "used_kg": 4836
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-27",
+    "capacity_kg": 11000,
+    "used_kg": 6398
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-28",
+    "capacity_kg": 11000,
+    "used_kg": 5995
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-29",
+    "capacity_kg": 11000,
+    "used_kg": 7235
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-11-30",
+    "capacity_kg": 11000,
+    "used_kg": 3710
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-12-01",
+    "capacity_kg": 11000,
+    "used_kg": 3229
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-12-02",
+    "capacity_kg": 11000,
+    "used_kg": 7120
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-12-03",
+    "capacity_kg": 11000,
+    "used_kg": 5947
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-12-04",
+    "capacity_kg": 11000,
+    "used_kg": 6896
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-12-05",
+    "capacity_kg": 11000,
+    "used_kg": 6285
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-12-06",
+    "capacity_kg": 11000,
+    "used_kg": 9163
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-12-07",
+    "capacity_kg": 11000,
+    "used_kg": 2489
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-12-08",
+    "capacity_kg": 11000,
+    "used_kg": 9936
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-12-09",
+    "capacity_kg": 11000,
+    "used_kg": 7467
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-12-10",
+    "capacity_kg": 11000,
+    "used_kg": 6521
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-12-11",
+    "capacity_kg": 11000,
+    "used_kg": 7695
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-12-12",
+    "capacity_kg": 11000,
+    "used_kg": 9645
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-12-13",
+    "capacity_kg": 11000,
+    "used_kg": 5679
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-12-14",
+    "capacity_kg": 11000,
+    "used_kg": 10343
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-12-15",
+    "capacity_kg": 11000,
+    "used_kg": 10285
+  },
+  {
+    "carrier_id": "C032",
+    "date": "2026-12-16",
+    "capacity_kg": 11000,
+    "used_kg": 3613
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-02",
+    "capacity_kg": 44000,
+    "used_kg": 15879
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-03",
+    "capacity_kg": 44000,
+    "used_kg": 22871
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-04",
+    "capacity_kg": 44000,
+    "used_kg": 36333
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-05",
+    "capacity_kg": 44000,
+    "used_kg": 41168
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-06",
+    "capacity_kg": 44000,
+    "used_kg": 22803
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-07",
+    "capacity_kg": 44000,
+    "used_kg": 13782
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-08",
+    "capacity_kg": 44000,
+    "used_kg": 35994
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-09",
+    "capacity_kg": 44000,
+    "used_kg": 39136
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-10",
+    "capacity_kg": 44000,
+    "used_kg": 22432
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-11",
+    "capacity_kg": 44000,
+    "used_kg": 19105
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-12",
+    "capacity_kg": 44000,
+    "used_kg": 8346
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-13",
+    "capacity_kg": 44000,
+    "used_kg": 15486
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-14",
+    "capacity_kg": 44000,
+    "used_kg": 32745
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-15",
+    "capacity_kg": 44000,
+    "used_kg": 7400
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-16",
+    "capacity_kg": 44000,
+    "used_kg": 39905
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-17",
+    "capacity_kg": 44000,
+    "used_kg": 22930
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-18",
+    "capacity_kg": 44000,
+    "used_kg": 20516
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-19",
+    "capacity_kg": 44000,
+    "used_kg": 9230
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-20",
+    "capacity_kg": 44000,
+    "used_kg": 38858
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-21",
+    "capacity_kg": 44000,
+    "used_kg": 7880
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-22",
+    "capacity_kg": 44000,
+    "used_kg": 14272
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-23",
+    "capacity_kg": 44000,
+    "used_kg": 22576
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-24",
+    "capacity_kg": 44000,
+    "used_kg": 22030
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-25",
+    "capacity_kg": 44000,
+    "used_kg": 10516
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-26",
+    "capacity_kg": 44000,
+    "used_kg": 10092
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-27",
+    "capacity_kg": 44000,
+    "used_kg": 24359
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-28",
+    "capacity_kg": 44000,
+    "used_kg": 38573
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-29",
+    "capacity_kg": 44000,
+    "used_kg": 26175
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-11-30",
+    "capacity_kg": 44000,
+    "used_kg": 39898
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-12-01",
+    "capacity_kg": 44000,
+    "used_kg": 22521
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-12-02",
+    "capacity_kg": 44000,
+    "used_kg": 25983
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-12-03",
+    "capacity_kg": 44000,
+    "used_kg": 38556
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-12-04",
+    "capacity_kg": 44000,
+    "used_kg": 7904
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-12-05",
+    "capacity_kg": 44000,
+    "used_kg": 15843
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-12-06",
+    "capacity_kg": 44000,
+    "used_kg": 33074
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-12-07",
+    "capacity_kg": 44000,
+    "used_kg": 13678
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-12-08",
+    "capacity_kg": 44000,
+    "used_kg": 31197
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-12-09",
+    "capacity_kg": 44000,
+    "used_kg": 10877
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-12-10",
+    "capacity_kg": 44000,
+    "used_kg": 39924
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-12-11",
+    "capacity_kg": 44000,
+    "used_kg": 33631
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-12-12",
+    "capacity_kg": 44000,
+    "used_kg": 24381
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-12-13",
+    "capacity_kg": 44000,
+    "used_kg": 30837
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-12-14",
+    "capacity_kg": 44000,
+    "used_kg": 38263
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-12-15",
+    "capacity_kg": 44000,
+    "used_kg": 35568
+  },
+  {
+    "carrier_id": "C033",
+    "date": "2026-12-16",
+    "capacity_kg": 44000,
+    "used_kg": 10123
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-02",
+    "capacity_kg": 35000,
+    "used_kg": 17989
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-03",
+    "capacity_kg": 35000,
+    "used_kg": 14324
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-04",
+    "capacity_kg": 35000,
+    "used_kg": 31192
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-05",
+    "capacity_kg": 35000,
+    "used_kg": 30734
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-06",
+    "capacity_kg": 35000,
+    "used_kg": 8002
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-07",
+    "capacity_kg": 35000,
+    "used_kg": 29781
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-08",
+    "capacity_kg": 35000,
+    "used_kg": 25919
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-09",
+    "capacity_kg": 35000,
+    "used_kg": 12957
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-10",
+    "capacity_kg": 35000,
+    "used_kg": 6471
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-11",
+    "capacity_kg": 35000,
+    "used_kg": 14237
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-12",
+    "capacity_kg": 35000,
+    "used_kg": 24112
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-13",
+    "capacity_kg": 35000,
+    "used_kg": 17581
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-14",
+    "capacity_kg": 35000,
+    "used_kg": 24261
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-15",
+    "capacity_kg": 35000,
+    "used_kg": 30187
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-16",
+    "capacity_kg": 35000,
+    "used_kg": 11807
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-17",
+    "capacity_kg": 35000,
+    "used_kg": 14936
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-18",
+    "capacity_kg": 35000,
+    "used_kg": 27403
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-19",
+    "capacity_kg": 35000,
+    "used_kg": 6447
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-20",
+    "capacity_kg": 35000,
+    "used_kg": 15035
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-21",
+    "capacity_kg": 35000,
+    "used_kg": 22596
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-22",
+    "capacity_kg": 35000,
+    "used_kg": 14694
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-23",
+    "capacity_kg": 35000,
+    "used_kg": 22717
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-24",
+    "capacity_kg": 35000,
+    "used_kg": 30421
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-25",
+    "capacity_kg": 35000,
+    "used_kg": 19426
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-26",
+    "capacity_kg": 35000,
+    "used_kg": 19417
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-27",
+    "capacity_kg": 35000,
+    "used_kg": 32884
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-28",
+    "capacity_kg": 35000,
+    "used_kg": 20403
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-29",
+    "capacity_kg": 35000,
+    "used_kg": 20023
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-11-30",
+    "capacity_kg": 35000,
+    "used_kg": 11986
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-12-01",
+    "capacity_kg": 35000,
+    "used_kg": 20009
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-12-02",
+    "capacity_kg": 35000,
+    "used_kg": 24445
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-12-03",
+    "capacity_kg": 35000,
+    "used_kg": 21419
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-12-04",
+    "capacity_kg": 35000,
+    "used_kg": 15119
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-12-05",
+    "capacity_kg": 35000,
+    "used_kg": 19149
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-12-06",
+    "capacity_kg": 35000,
+    "used_kg": 23783
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-12-07",
+    "capacity_kg": 35000,
+    "used_kg": 29772
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-12-08",
+    "capacity_kg": 35000,
+    "used_kg": 18103
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-12-09",
+    "capacity_kg": 35000,
+    "used_kg": 23473
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-12-10",
+    "capacity_kg": 35000,
+    "used_kg": 5433
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-12-11",
+    "capacity_kg": 35000,
+    "used_kg": 16872
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-12-12",
+    "capacity_kg": 35000,
+    "used_kg": 19914
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-12-13",
+    "capacity_kg": 35000,
+    "used_kg": 30511
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-12-14",
+    "capacity_kg": 35000,
+    "used_kg": 21515
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-12-15",
+    "capacity_kg": 35000,
+    "used_kg": 24588
+  },
+  {
+    "carrier_id": "C034",
+    "date": "2026-12-16",
+    "capacity_kg": 35000,
+    "used_kg": 15645
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-02",
+    "capacity_kg": 11000,
+    "used_kg": 3939
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-03",
+    "capacity_kg": 11000,
+    "used_kg": 3717
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-04",
+    "capacity_kg": 11000,
+    "used_kg": 2876
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-05",
+    "capacity_kg": 11000,
+    "used_kg": 5184
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-06",
+    "capacity_kg": 11000,
+    "used_kg": 2876
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-07",
+    "capacity_kg": 11000,
+    "used_kg": 2102
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-08",
+    "capacity_kg": 11000,
+    "used_kg": 10245
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-09",
+    "capacity_kg": 11000,
+    "used_kg": 7840
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-10",
+    "capacity_kg": 11000,
+    "used_kg": 2617
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-11",
+    "capacity_kg": 11000,
+    "used_kg": 3100
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-12",
+    "capacity_kg": 11000,
+    "used_kg": 6812
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-13",
+    "capacity_kg": 11000,
+    "used_kg": 9085
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-14",
+    "capacity_kg": 11000,
+    "used_kg": 1738
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-15",
+    "capacity_kg": 11000,
+    "used_kg": 7556
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-16",
+    "capacity_kg": 11000,
+    "used_kg": 9746
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-17",
+    "capacity_kg": 11000,
+    "used_kg": 5857
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-18",
+    "capacity_kg": 11000,
+    "used_kg": 5736
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-19",
+    "capacity_kg": 11000,
+    "used_kg": 8736
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-20",
+    "capacity_kg": 11000,
+    "used_kg": 6015
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-21",
+    "capacity_kg": 11000,
+    "used_kg": 8751
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-22",
+    "capacity_kg": 11000,
+    "used_kg": 3196
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-23",
+    "capacity_kg": 11000,
+    "used_kg": 6276
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-24",
+    "capacity_kg": 11000,
+    "used_kg": 1750
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-25",
+    "capacity_kg": 11000,
+    "used_kg": 9340
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-26",
+    "capacity_kg": 11000,
+    "used_kg": 2856
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-27",
+    "capacity_kg": 11000,
+    "used_kg": 2658
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-28",
+    "capacity_kg": 11000,
+    "used_kg": 2186
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-29",
+    "capacity_kg": 11000,
+    "used_kg": 9582
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-11-30",
+    "capacity_kg": 11000,
+    "used_kg": 7377
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-12-01",
+    "capacity_kg": 11000,
+    "used_kg": 7696
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-12-02",
+    "capacity_kg": 11000,
+    "used_kg": 7002
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-12-03",
+    "capacity_kg": 11000,
+    "used_kg": 7703
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-12-04",
+    "capacity_kg": 11000,
+    "used_kg": 2190
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-12-05",
+    "capacity_kg": 11000,
+    "used_kg": 10364
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-12-06",
+    "capacity_kg": 11000,
+    "used_kg": 6964
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-12-07",
+    "capacity_kg": 11000,
+    "used_kg": 9827
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-12-08",
+    "capacity_kg": 11000,
+    "used_kg": 7136
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-12-09",
+    "capacity_kg": 11000,
+    "used_kg": 8429
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-12-10",
+    "capacity_kg": 11000,
+    "used_kg": 4726
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-12-11",
+    "capacity_kg": 11000,
+    "used_kg": 7598
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-12-12",
+    "capacity_kg": 11000,
+    "used_kg": 7755
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-12-13",
+    "capacity_kg": 11000,
+    "used_kg": 4466
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-12-14",
+    "capacity_kg": 11000,
+    "used_kg": 2313
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-12-15",
+    "capacity_kg": 11000,
+    "used_kg": 9222
+  },
+  {
+    "carrier_id": "C035",
+    "date": "2026-12-16",
+    "capacity_kg": 11000,
+    "used_kg": 9672
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-02",
+    "capacity_kg": 40000,
+    "used_kg": 34948
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-03",
+    "capacity_kg": 40000,
+    "used_kg": 23263
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-04",
+    "capacity_kg": 40000,
+    "used_kg": 17004
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-05",
+    "capacity_kg": 40000,
+    "used_kg": 27854
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-06",
+    "capacity_kg": 40000,
+    "used_kg": 7129
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-07",
+    "capacity_kg": 40000,
+    "used_kg": 36839
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-08",
+    "capacity_kg": 40000,
+    "used_kg": 15520
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-09",
+    "capacity_kg": 40000,
+    "used_kg": 8237
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-10",
+    "capacity_kg": 40000,
+    "used_kg": 12559
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-11",
+    "capacity_kg": 40000,
+    "used_kg": 34064
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-12",
+    "capacity_kg": 40000,
+    "used_kg": 23664
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-13",
+    "capacity_kg": 40000,
+    "used_kg": 32465
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-14",
+    "capacity_kg": 40000,
+    "used_kg": 33566
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-15",
+    "capacity_kg": 40000,
+    "used_kg": 13255
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-16",
+    "capacity_kg": 40000,
+    "used_kg": 21649
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-17",
+    "capacity_kg": 40000,
+    "used_kg": 28244
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-18",
+    "capacity_kg": 40000,
+    "used_kg": 7831
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-19",
+    "capacity_kg": 40000,
+    "used_kg": 20226
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-20",
+    "capacity_kg": 40000,
+    "used_kg": 28867
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-21",
+    "capacity_kg": 40000,
+    "used_kg": 25156
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-22",
+    "capacity_kg": 40000,
+    "used_kg": 34842
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-23",
+    "capacity_kg": 40000,
+    "used_kg": 8306
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-24",
+    "capacity_kg": 40000,
+    "used_kg": 24249
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-25",
+    "capacity_kg": 40000,
+    "used_kg": 15377
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-26",
+    "capacity_kg": 40000,
+    "used_kg": 36053
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-27",
+    "capacity_kg": 40000,
+    "used_kg": 6561
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-28",
+    "capacity_kg": 40000,
+    "used_kg": 19012
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-29",
+    "capacity_kg": 40000,
+    "used_kg": 22232
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-11-30",
+    "capacity_kg": 40000,
+    "used_kg": 8432
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-12-01",
+    "capacity_kg": 40000,
+    "used_kg": 8771
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-12-02",
+    "capacity_kg": 40000,
+    "used_kg": 12910
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-12-03",
+    "capacity_kg": 40000,
+    "used_kg": 26914
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-12-04",
+    "capacity_kg": 40000,
+    "used_kg": 10959
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-12-05",
+    "capacity_kg": 40000,
+    "used_kg": 20238
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-12-06",
+    "capacity_kg": 40000,
+    "used_kg": 17735
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-12-07",
+    "capacity_kg": 40000,
+    "used_kg": 37058
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-12-08",
+    "capacity_kg": 40000,
+    "used_kg": 28843
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-12-09",
+    "capacity_kg": 40000,
+    "used_kg": 35677
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-12-10",
+    "capacity_kg": 40000,
+    "used_kg": 28555
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-12-11",
+    "capacity_kg": 40000,
+    "used_kg": 36230
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-12-12",
+    "capacity_kg": 40000,
+    "used_kg": 11248
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-12-13",
+    "capacity_kg": 40000,
+    "used_kg": 30682
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-12-14",
+    "capacity_kg": 40000,
+    "used_kg": 24767
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-12-15",
+    "capacity_kg": 40000,
+    "used_kg": 31671
+  },
+  {
+    "carrier_id": "C036",
+    "date": "2026-12-16",
+    "capacity_kg": 40000,
+    "used_kg": 30568
+  }
+]

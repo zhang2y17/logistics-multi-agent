@@ -1,0 +1,6 @@
+# Verified rules-mode dependencies for Python 3.10 on Windows x64
+langgraph==1.1.6
+langchain-core==1.2.31
+pydantic==2.13.5
+pyoxigraph==0.5.13
+pytest==8.4.2

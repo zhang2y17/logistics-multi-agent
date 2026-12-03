@@ -1,0 +1,1154 @@
+[
+  {
+    "job_id": "WK0001",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0002",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0003",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0004",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0005",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0006",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0007",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0008",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0009",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0010",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0011",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0012",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0013",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0014",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0015",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0016",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0017",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0018",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0019",
+    "supplier_available": 4
+  },
+  {
+    "job_id": "WK0020",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0021",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0022",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0023",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0024",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0025",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0026",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0027",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0028",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0029",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0030",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0031",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0032",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0033",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0034",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0035",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0036",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0037",
+    "supplier_available": 2
+  },
+  {
+    "job_id": "WK0038",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0039",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0040",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0041",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0042",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0043",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0044",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0045",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0046",
+    "supplier_available": 3
+  },
+  {
+    "job_id": "WK0047",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0048",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0049",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0050",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0051",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0052",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0053",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0054",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0055",
+    "supplier_available": 2
+  },
+  {
+    "job_id": "WK0056",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0057",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0058",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0059",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0060",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0061",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0062",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0063",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0064",
+    "supplier_available": 1
+  },
+  {
+    "job_id": "WK0065",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0066",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0067",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0068",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0069",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0070",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0071",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0072",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0073",
+    "supplier_available": 2
+  },
+  {
+    "job_id": "WK0074",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0075",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0076",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0077",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0078",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0079",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0080",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0081",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0082",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0083",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0084",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0085",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0086",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0087",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0088",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0089",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0090",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0091",
+    "supplier_available": 1
+  },
+  {
+    "job_id": "WK0092",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0093",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0094",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0095",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0096",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0097",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0098",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0099",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0100",
+    "supplier_available": 3
+  },
+  {
+    "job_id": "WK0101",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0102",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0103",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0104",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0105",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0106",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0107",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0108",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0109",
+    "supplier_available": 4
+  },
+  {
+    "job_id": "WK0110",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0111",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0112",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0113",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0114",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0115",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0116",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0117",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0118",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0119",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0120",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0121",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0122",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0123",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0124",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0125",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0126",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0127",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0128",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0129",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0130",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0131",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0132",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0133",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0134",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0135",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0136",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0137",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0138",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0139",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0140",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0141",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0142",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0143",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0144",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0145",
+    "supplier_available": 3
+  },
+  {
+    "job_id": "WK0146",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0147",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0148",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0149",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0150",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0151",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0152",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0153",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0154",
+    "supplier_available": 3
+  },
+  {
+    "job_id": "WK0155",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0156",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0157",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0158",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0159",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0160",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0161",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0162",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0163",
+    "supplier_available": 3
+  },
+  {
+    "job_id": "WK0164",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0165",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0166",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0167",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0168",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0169",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0170",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0171",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0172",
+    "supplier_available": 4
+  },
+  {
+    "job_id": "WK0173",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0174",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0175",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0176",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0177",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0178",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0179",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0180",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0181",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0182",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0183",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0184",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0185",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0186",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0187",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0188",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0189",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0190",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0191",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0192",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0193",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0194",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0195",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0196",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0197",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0198",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0199",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0200",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0201",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0202",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0203",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0204",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0205",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0206",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0207",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0208",
+    "supplier_available": 1
+  },
+  {
+    "job_id": "WK0209",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0210",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0211",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0212",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0213",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0214",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0215",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0216",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0217",
+    "supplier_available": 3
+  },
+  {
+    "job_id": "WK0218",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0219",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0220",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0221",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0222",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0223",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0224",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0225",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0226",
+    "supplier_available": 3
+  },
+  {
+    "job_id": "WK0227",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0228",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0229",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0230",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0231",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0232",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0233",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0234",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0235",
+    "supplier_available": 1
+  },
+  {
+    "job_id": "WK0236",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0237",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0238",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0239",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0240",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0241",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0242",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0243",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0244",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0245",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0246",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0247",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0248",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0249",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0250",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0251",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0252",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0253",
+    "supplier_available": 1
+  },
+  {
+    "job_id": "WK0254",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0255",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0256",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0257",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0258",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0259",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0260",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0261",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0262",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0263",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0264",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0265",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0266",
+    "supplier_available": 6
+  },
+  {
+    "job_id": "WK0267",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0268",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0269",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0270",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0271",
+    "supplier_available": 3
+  },
+  {
+    "job_id": "WK0272",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0273",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0274",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0275",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0276",
+    "supplier_available": 7
+  },
+  {
+    "job_id": "WK0277",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0278",
+    "supplier_available": 5
+  },
+  {
+    "job_id": "WK0279",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0280",
+    "supplier_available": 2
+  },
+  {
+    "job_id": "WK0281",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0282",
+    "supplier_available": 9
+  },
+  {
+    "job_id": "WK0283",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0284",
+    "supplier_available": 8
+  },
+  {
+    "job_id": "WK0285",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0286",
+    "supplier_available": 10
+  },
+  {
+    "job_id": "WK0287",
+    "supplier_available": 11
+  },
+  {
+    "job_id": "WK0288",
+    "supplier_available": 11
+  }
+]

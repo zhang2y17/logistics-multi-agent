@@ -1,0 +1,1904 @@
+[
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0001",
+    "bin_id": "WH-XA-轻27",
+    "qty": 185
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0002",
+    "bin_id": "WH-XA-轻22",
+    "qty": 270
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0003",
+    "bin_id": "WH-XA-重09",
+    "qty": 460
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0004",
+    "bin_id": "WH-XA-重15",
+    "qty": 425
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0005",
+    "bin_id": "WH-XA-重03",
+    "qty": 180
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0006",
+    "bin_id": "WH-XA-重01",
+    "qty": 460
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0007",
+    "bin_id": "WH-XA-地39",
+    "qty": 430
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0009",
+    "bin_id": "WH-XA-重01",
+    "qty": 0
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0010",
+    "bin_id": "WH-XA-重08",
+    "qty": 15
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0011",
+    "bin_id": "WH-XA-地39",
+    "qty": 440
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0012",
+    "bin_id": "WH-XA-地33",
+    "qty": 45
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0014",
+    "bin_id": "WH-XA-地38",
+    "qty": 170
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0016",
+    "bin_id": "WH-XA-轻26",
+    "qty": 310
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0017",
+    "bin_id": "WH-XA-重04",
+    "qty": 435
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0018",
+    "bin_id": "WH-XA-重05",
+    "qty": 325
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0019",
+    "bin_id": "WH-XA-重03",
+    "qty": 35
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0020",
+    "bin_id": "WH-XA-重12",
+    "qty": 480
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0021",
+    "bin_id": "WH-XA-轻20",
+    "qty": 160
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0023",
+    "bin_id": "WH-XA-重09",
+    "qty": 265
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0025",
+    "bin_id": "WH-XA-重10",
+    "qty": 270
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0026",
+    "bin_id": "WH-XA-重07",
+    "qty": 135
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0027",
+    "bin_id": "WH-XA-轻27",
+    "qty": 160
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0028",
+    "bin_id": "WH-XA-重01",
+    "qty": 410
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0029",
+    "bin_id": "WH-XA-重07",
+    "qty": 105
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0031",
+    "bin_id": "WH-XA-重03",
+    "qty": 410
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0032",
+    "bin_id": "WH-XA-重10",
+    "qty": 260
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0033",
+    "bin_id": "WH-XA-重01",
+    "qty": 315
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0034",
+    "bin_id": "WH-XA-重04",
+    "qty": 115
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0035",
+    "bin_id": "WH-XA-重11",
+    "qty": 470
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0037",
+    "bin_id": "WH-XA-地37",
+    "qty": 350
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0038",
+    "bin_id": "WH-XA-重07",
+    "qty": 315
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0039",
+    "bin_id": "WH-XA-重03",
+    "qty": 80
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0040",
+    "bin_id": "WH-XA-重03",
+    "qty": 515
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0041",
+    "bin_id": "WH-XA-重16",
+    "qty": 120
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0043",
+    "bin_id": "WH-XA-重03",
+    "qty": 170
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0044",
+    "bin_id": "WH-XA-重08",
+    "qty": 140
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0045",
+    "bin_id": "WH-XA-重08",
+    "qty": 205
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0047",
+    "bin_id": "WH-XA-轻20",
+    "qty": 450
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0049",
+    "bin_id": "WH-XA-重01",
+    "qty": 35
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0050",
+    "bin_id": "WH-XA-地35",
+    "qty": 150
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0051",
+    "bin_id": "WH-XA-轻31",
+    "qty": 415
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0052",
+    "bin_id": "WH-XA-重16",
+    "qty": 445
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0053",
+    "bin_id": "WH-XA-重13",
+    "qty": 245
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0054",
+    "bin_id": "WH-XA-重13",
+    "qty": 310
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0055",
+    "bin_id": "WH-XA-重15",
+    "qty": 390
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0056",
+    "bin_id": "WH-XA-重09",
+    "qty": 320
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0057",
+    "bin_id": "WH-XA-轻29",
+    "qty": 190
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0058",
+    "bin_id": "WH-XA-重15",
+    "qty": 100
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0059",
+    "bin_id": "WH-XA-重06",
+    "qty": 100
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0060",
+    "bin_id": "WH-XA-重12",
+    "qty": 15
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0061",
+    "bin_id": "WH-XA-重09",
+    "qty": 450
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0062",
+    "bin_id": "WH-XA-重13",
+    "qty": 195
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0063",
+    "bin_id": "WH-XA-地37",
+    "qty": 300
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0065",
+    "bin_id": "WH-XA-轻20",
+    "qty": 100
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0066",
+    "bin_id": "WH-XA-重03",
+    "qty": 465
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0067",
+    "bin_id": "WH-XA-重02",
+    "qty": 240
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0068",
+    "bin_id": "WH-XA-轻28",
+    "qty": 330
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0069",
+    "bin_id": "WH-XA-重09",
+    "qty": 130
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0070",
+    "bin_id": "WH-XA-重12",
+    "qty": 55
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0071",
+    "bin_id": "WH-XA-重07",
+    "qty": 470
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0072",
+    "bin_id": "WH-XA-重08",
+    "qty": 335
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0073",
+    "bin_id": "WH-XA-重10",
+    "qty": 380
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0074",
+    "bin_id": "WH-XA-地36",
+    "qty": 440
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0075",
+    "bin_id": "WH-XA-重05",
+    "qty": 115
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0076",
+    "bin_id": "WH-XA-重08",
+    "qty": 300
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0077",
+    "bin_id": "WH-XA-重12",
+    "qty": 380
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0078",
+    "bin_id": "WH-XA-轻28",
+    "qty": 360
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0079",
+    "bin_id": "WH-XA-重15",
+    "qty": 95
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0080",
+    "bin_id": "WH-XA-地40",
+    "qty": 290
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0081",
+    "bin_id": "WH-XA-重02",
+    "qty": 410
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0082",
+    "bin_id": "WH-XA-重08",
+    "qty": 275
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0083",
+    "bin_id": "WH-XA-地34",
+    "qty": 130
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0084",
+    "bin_id": "WH-XA-重11",
+    "qty": 40
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0085",
+    "bin_id": "WH-XA-重09",
+    "qty": 345
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0086",
+    "bin_id": "WH-XA-重12",
+    "qty": 10
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0087",
+    "bin_id": "WH-XA-重10",
+    "qty": 150
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0088",
+    "bin_id": "WH-XA-重08",
+    "qty": 280
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0089",
+    "bin_id": "WH-XA-重01",
+    "qty": 500
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0090",
+    "bin_id": "WH-XA-重12",
+    "qty": 310
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0091",
+    "bin_id": "WH-XA-地37",
+    "qty": 435
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0092",
+    "bin_id": "WH-XA-重15",
+    "qty": 355
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0093",
+    "bin_id": "WH-XA-重06",
+    "qty": 145
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0094",
+    "bin_id": "WH-XA-重05",
+    "qty": 110
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0095",
+    "bin_id": "WH-XA-轻23",
+    "qty": 35
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0096",
+    "bin_id": "WH-XA-重05",
+    "qty": 160
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0097",
+    "bin_id": "WH-XA-重09",
+    "qty": 355
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0098",
+    "bin_id": "WH-XA-重10",
+    "qty": 210
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0099",
+    "bin_id": "WH-XA-重06",
+    "qty": 185
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0100",
+    "bin_id": "WH-XA-重06",
+    "qty": 485
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0101",
+    "bin_id": "WH-XA-重09",
+    "qty": 465
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0102",
+    "bin_id": "WH-XA-重14",
+    "qty": 50
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0103",
+    "bin_id": "WH-XA-重03",
+    "qty": 370
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0106",
+    "bin_id": "WH-XA-重12",
+    "qty": 260
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0107",
+    "bin_id": "WH-XA-重11",
+    "qty": 215
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0108",
+    "bin_id": "WH-XA-轻30",
+    "qty": 395
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0109",
+    "bin_id": "WH-XA-重02",
+    "qty": 490
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0110",
+    "bin_id": "WH-XA-轻17",
+    "qty": 230
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0111",
+    "bin_id": "WH-XA-重02",
+    "qty": 350
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0112",
+    "bin_id": "WH-XA-轻23",
+    "qty": 110
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0113",
+    "bin_id": "WH-XA-地35",
+    "qty": 185
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0114",
+    "bin_id": "WH-XA-重05",
+    "qty": 140
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0115",
+    "bin_id": "WH-XA-重13",
+    "qty": 360
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0116",
+    "bin_id": "WH-XA-重01",
+    "qty": 460
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0117",
+    "bin_id": "WH-XA-重07",
+    "qty": 185
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0118",
+    "bin_id": "WH-XA-重01",
+    "qty": 295
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0119",
+    "bin_id": "WH-XA-重04",
+    "qty": 285
+  },
+  {
+    "warehouse_id": "WH-XA",
+    "sku_id": "SKU0120",
+    "bin_id": "WH-XA-地34",
+    "qty": 460
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0001",
+    "bin_id": "WH-XY-轻28",
+    "qty": 180
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0002",
+    "bin_id": "WH-XY-轻23",
+    "qty": 130
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0003",
+    "bin_id": "WH-XY-重14",
+    "qty": 215
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0004",
+    "bin_id": "WH-XY-重04",
+    "qty": 220
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0005",
+    "bin_id": "WH-XY-重02",
+    "qty": 345
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0007",
+    "bin_id": "WH-XY-地39",
+    "qty": 255
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0009",
+    "bin_id": "WH-XY-重05",
+    "qty": 215
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0010",
+    "bin_id": "WH-XY-重14",
+    "qty": 60
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0011",
+    "bin_id": "WH-XY-地35",
+    "qty": 415
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0012",
+    "bin_id": "WH-XY-地38",
+    "qty": 315
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0013",
+    "bin_id": "WH-XY-重04",
+    "qty": 35
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0014",
+    "bin_id": "WH-XY-地36",
+    "qty": 95
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0016",
+    "bin_id": "WH-XY-轻21",
+    "qty": 350
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0017",
+    "bin_id": "WH-XY-重06",
+    "qty": 85
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0019",
+    "bin_id": "WH-XY-重13",
+    "qty": 335
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0020",
+    "bin_id": "WH-XY-重01",
+    "qty": 470
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0021",
+    "bin_id": "WH-XY-轻22",
+    "qty": 170
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0022",
+    "bin_id": "WH-XY-重08",
+    "qty": 505
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0023",
+    "bin_id": "WH-XY-重16",
+    "qty": 35
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0024",
+    "bin_id": "WH-XY-重09",
+    "qty": 15
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0025",
+    "bin_id": "WH-XY-重02",
+    "qty": 195
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0026",
+    "bin_id": "WH-XY-重08",
+    "qty": 25
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0027",
+    "bin_id": "WH-XY-轻29",
+    "qty": 350
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0029",
+    "bin_id": "WH-XY-重11",
+    "qty": 205
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0030",
+    "bin_id": "WH-XY-重10",
+    "qty": 130
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0031",
+    "bin_id": "WH-XY-重04",
+    "qty": 165
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0032",
+    "bin_id": "WH-XY-重01",
+    "qty": 375
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0033",
+    "bin_id": "WH-XY-重03",
+    "qty": 355
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0034",
+    "bin_id": "WH-XY-重01",
+    "qty": 380
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0035",
+    "bin_id": "WH-XY-重05",
+    "qty": 330
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0036",
+    "bin_id": "WH-XY-重06",
+    "qty": 510
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0037",
+    "bin_id": "WH-XY-地37",
+    "qty": 505
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0038",
+    "bin_id": "WH-XY-重09",
+    "qty": 345
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0039",
+    "bin_id": "WH-XY-重14",
+    "qty": 250
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0040",
+    "bin_id": "WH-XY-重12",
+    "qty": 135
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0041",
+    "bin_id": "WH-XY-重12",
+    "qty": 340
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0043",
+    "bin_id": "WH-XY-重03",
+    "qty": 275
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0045",
+    "bin_id": "WH-XY-重09",
+    "qty": 165
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0046",
+    "bin_id": "WH-XY-重06",
+    "qty": 330
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0047",
+    "bin_id": "WH-XY-轻19",
+    "qty": 285
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0048",
+    "bin_id": "WH-XY-重03",
+    "qty": 355
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0049",
+    "bin_id": "WH-XY-重03",
+    "qty": 200
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0050",
+    "bin_id": "WH-XY-地36",
+    "qty": 105
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0051",
+    "bin_id": "WH-XY-轻26",
+    "qty": 510
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0053",
+    "bin_id": "WH-XY-重10",
+    "qty": 200
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0055",
+    "bin_id": "WH-XY-重09",
+    "qty": 285
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0056",
+    "bin_id": "WH-XY-重11",
+    "qty": 380
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0057",
+    "bin_id": "WH-XY-轻27",
+    "qty": 325
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0058",
+    "bin_id": "WH-XY-重01",
+    "qty": 515
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0059",
+    "bin_id": "WH-XY-重05",
+    "qty": 45
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0060",
+    "bin_id": "WH-XY-重16",
+    "qty": 80
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0061",
+    "bin_id": "WH-XY-重11",
+    "qty": 265
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0062",
+    "bin_id": "WH-XY-重02",
+    "qty": 75
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0063",
+    "bin_id": "WH-XY-地39",
+    "qty": 465
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0064",
+    "bin_id": "WH-XY-重11",
+    "qty": 25
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0065",
+    "bin_id": "WH-XY-轻30",
+    "qty": 85
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0066",
+    "bin_id": "WH-XY-重01",
+    "qty": 185
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0067",
+    "bin_id": "WH-XY-重09",
+    "qty": 240
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0068",
+    "bin_id": "WH-XY-轻24",
+    "qty": 45
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0069",
+    "bin_id": "WH-XY-重14",
+    "qty": 500
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0070",
+    "bin_id": "WH-XY-重05",
+    "qty": 235
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0071",
+    "bin_id": "WH-XY-重05",
+    "qty": 370
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0072",
+    "bin_id": "WH-XY-重09",
+    "qty": 120
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0073",
+    "bin_id": "WH-XY-重04",
+    "qty": 380
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0074",
+    "bin_id": "WH-XY-地39",
+    "qty": 80
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0075",
+    "bin_id": "WH-XY-重06",
+    "qty": 175
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0076",
+    "bin_id": "WH-XY-重13",
+    "qty": 250
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0077",
+    "bin_id": "WH-XY-重11",
+    "qty": 245
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0078",
+    "bin_id": "WH-XY-轻30",
+    "qty": 275
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0079",
+    "bin_id": "WH-XY-重05",
+    "qty": 30
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0081",
+    "bin_id": "WH-XY-重06",
+    "qty": 385
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0082",
+    "bin_id": "WH-XY-重09",
+    "qty": 355
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0084",
+    "bin_id": "WH-XY-重11",
+    "qty": 15
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0085",
+    "bin_id": "WH-XY-重15",
+    "qty": 340
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0086",
+    "bin_id": "WH-XY-重04",
+    "qty": 305
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0087",
+    "bin_id": "WH-XY-重12",
+    "qty": 390
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0088",
+    "bin_id": "WH-XY-重13",
+    "qty": 385
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0089",
+    "bin_id": "WH-XY-重06",
+    "qty": 485
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0090",
+    "bin_id": "WH-XY-重13",
+    "qty": 495
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0091",
+    "bin_id": "WH-XY-地39",
+    "qty": 55
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0092",
+    "bin_id": "WH-XY-重13",
+    "qty": 460
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0094",
+    "bin_id": "WH-XY-重10",
+    "qty": 220
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0095",
+    "bin_id": "WH-XY-轻25",
+    "qty": 385
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0096",
+    "bin_id": "WH-XY-重11",
+    "qty": 305
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0098",
+    "bin_id": "WH-XY-重08",
+    "qty": 330
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0099",
+    "bin_id": "WH-XY-重01",
+    "qty": 465
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0100",
+    "bin_id": "WH-XY-重15",
+    "qty": 510
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0101",
+    "bin_id": "WH-XY-重06",
+    "qty": 380
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0102",
+    "bin_id": "WH-XY-重07",
+    "qty": 470
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0103",
+    "bin_id": "WH-XY-重15",
+    "qty": 355
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0104",
+    "bin_id": "WH-XY-重05",
+    "qty": 490
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0105",
+    "bin_id": "WH-XY-轻27",
+    "qty": 470
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0106",
+    "bin_id": "WH-XY-重06",
+    "qty": 165
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0107",
+    "bin_id": "WH-XY-重09",
+    "qty": 365
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0108",
+    "bin_id": "WH-XY-轻27",
+    "qty": 210
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0109",
+    "bin_id": "WH-XY-重02",
+    "qty": 135
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0110",
+    "bin_id": "WH-XY-轻26",
+    "qty": 300
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0111",
+    "bin_id": "WH-XY-重15",
+    "qty": 475
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0112",
+    "bin_id": "WH-XY-轻23",
+    "qty": 180
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0113",
+    "bin_id": "WH-XY-地35",
+    "qty": 395
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0115",
+    "bin_id": "WH-XY-重06",
+    "qty": 510
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0116",
+    "bin_id": "WH-XY-重08",
+    "qty": 390
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0118",
+    "bin_id": "WH-XY-重13",
+    "qty": 125
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0119",
+    "bin_id": "WH-XY-重08",
+    "qty": 110
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "sku_id": "SKU0120",
+    "bin_id": "WH-XY-地37",
+    "qty": 190
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0003",
+    "bin_id": "WH-BJ-重06",
+    "qty": 45
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0004",
+    "bin_id": "WH-BJ-重02",
+    "qty": 100
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0006",
+    "bin_id": "WH-BJ-重03",
+    "qty": 55
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0007",
+    "bin_id": "WH-BJ-地35",
+    "qty": 90
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0009",
+    "bin_id": "WH-BJ-重15",
+    "qty": 40
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0010",
+    "bin_id": "WH-BJ-重01",
+    "qty": 345
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0011",
+    "bin_id": "WH-BJ-地36",
+    "qty": 215
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0012",
+    "bin_id": "WH-BJ-地39",
+    "qty": 415
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0013",
+    "bin_id": "WH-BJ-重10",
+    "qty": 395
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0014",
+    "bin_id": "WH-BJ-地39",
+    "qty": 210
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0015",
+    "bin_id": "WH-BJ-重04",
+    "qty": 105
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0016",
+    "bin_id": "WH-BJ-轻28",
+    "qty": 0
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0017",
+    "bin_id": "WH-BJ-重12",
+    "qty": 415
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0018",
+    "bin_id": "WH-BJ-重06",
+    "qty": 330
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0020",
+    "bin_id": "WH-BJ-重10",
+    "qty": 295
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0021",
+    "bin_id": "WH-BJ-轻29",
+    "qty": 150
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0022",
+    "bin_id": "WH-BJ-重03",
+    "qty": 425
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0023",
+    "bin_id": "WH-BJ-重10",
+    "qty": 230
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0024",
+    "bin_id": "WH-BJ-重12",
+    "qty": 200
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0025",
+    "bin_id": "WH-BJ-重05",
+    "qty": 440
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0026",
+    "bin_id": "WH-BJ-重04",
+    "qty": 100
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0027",
+    "bin_id": "WH-BJ-轻22",
+    "qty": 335
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0028",
+    "bin_id": "WH-BJ-重04",
+    "qty": 195
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0029",
+    "bin_id": "WH-BJ-重05",
+    "qty": 345
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0030",
+    "bin_id": "WH-BJ-重01",
+    "qty": 30
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0031",
+    "bin_id": "WH-BJ-重02",
+    "qty": 210
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0032",
+    "bin_id": "WH-BJ-重06",
+    "qty": 245
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0033",
+    "bin_id": "WH-BJ-重08",
+    "qty": 235
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0034",
+    "bin_id": "WH-BJ-重05",
+    "qty": 65
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0035",
+    "bin_id": "WH-BJ-重08",
+    "qty": 395
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0036",
+    "bin_id": "WH-BJ-重07",
+    "qty": 325
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0037",
+    "bin_id": "WH-BJ-地35",
+    "qty": 35
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0038",
+    "bin_id": "WH-BJ-重01",
+    "qty": 480
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0039",
+    "bin_id": "WH-BJ-重02",
+    "qty": 405
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0040",
+    "bin_id": "WH-BJ-重03",
+    "qty": 365
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0041",
+    "bin_id": "WH-BJ-重10",
+    "qty": 460
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0043",
+    "bin_id": "WH-BJ-重12",
+    "qty": 150
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0044",
+    "bin_id": "WH-BJ-重02",
+    "qty": 360
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0045",
+    "bin_id": "WH-BJ-重09",
+    "qty": 90
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0047",
+    "bin_id": "WH-BJ-轻21",
+    "qty": 320
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0049",
+    "bin_id": "WH-BJ-重01",
+    "qty": 220
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0050",
+    "bin_id": "WH-BJ-地36",
+    "qty": 160
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0051",
+    "bin_id": "WH-BJ-轻32",
+    "qty": 265
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0052",
+    "bin_id": "WH-BJ-重07",
+    "qty": 140
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0054",
+    "bin_id": "WH-BJ-重12",
+    "qty": 35
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0055",
+    "bin_id": "WH-BJ-重04",
+    "qty": 370
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0056",
+    "bin_id": "WH-BJ-重14",
+    "qty": 130
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0057",
+    "bin_id": "WH-BJ-轻24",
+    "qty": 380
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0058",
+    "bin_id": "WH-BJ-重14",
+    "qty": 285
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0059",
+    "bin_id": "WH-BJ-重07",
+    "qty": 35
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0060",
+    "bin_id": "WH-BJ-重04",
+    "qty": 270
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0061",
+    "bin_id": "WH-BJ-重11",
+    "qty": 310
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0062",
+    "bin_id": "WH-BJ-重09",
+    "qty": 135
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0064",
+    "bin_id": "WH-BJ-重12",
+    "qty": 280
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0065",
+    "bin_id": "WH-BJ-轻20",
+    "qty": 205
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0066",
+    "bin_id": "WH-BJ-重12",
+    "qty": 505
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0067",
+    "bin_id": "WH-BJ-重12",
+    "qty": 100
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0068",
+    "bin_id": "WH-BJ-轻28",
+    "qty": 435
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0069",
+    "bin_id": "WH-BJ-重14",
+    "qty": 105
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0070",
+    "bin_id": "WH-BJ-重04",
+    "qty": 95
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0071",
+    "bin_id": "WH-BJ-重06",
+    "qty": 30
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0072",
+    "bin_id": "WH-BJ-重05",
+    "qty": 110
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0073",
+    "bin_id": "WH-BJ-重14",
+    "qty": 480
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0074",
+    "bin_id": "WH-BJ-地38",
+    "qty": 100
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0075",
+    "bin_id": "WH-BJ-重10",
+    "qty": 495
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0077",
+    "bin_id": "WH-BJ-重15",
+    "qty": 55
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0078",
+    "bin_id": "WH-BJ-轻28",
+    "qty": 185
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0079",
+    "bin_id": "WH-BJ-重14",
+    "qty": 230
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0080",
+    "bin_id": "WH-BJ-地40",
+    "qty": 265
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0081",
+    "bin_id": "WH-BJ-重02",
+    "qty": 500
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0082",
+    "bin_id": "WH-BJ-重15",
+    "qty": 275
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0083",
+    "bin_id": "WH-BJ-地40",
+    "qty": 385
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0084",
+    "bin_id": "WH-BJ-重13",
+    "qty": 405
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0085",
+    "bin_id": "WH-BJ-重12",
+    "qty": 95
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0086",
+    "bin_id": "WH-BJ-重04",
+    "qty": 425
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0087",
+    "bin_id": "WH-BJ-重14",
+    "qty": 410
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0088",
+    "bin_id": "WH-BJ-重06",
+    "qty": 195
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0089",
+    "bin_id": "WH-BJ-重04",
+    "qty": 35
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0090",
+    "bin_id": "WH-BJ-重02",
+    "qty": 110
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0091",
+    "bin_id": "WH-BJ-地35",
+    "qty": 0
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0093",
+    "bin_id": "WH-BJ-重16",
+    "qty": 50
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0094",
+    "bin_id": "WH-BJ-重10",
+    "qty": 115
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0095",
+    "bin_id": "WH-BJ-轻32",
+    "qty": 260
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0096",
+    "bin_id": "WH-BJ-重11",
+    "qty": 35
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0097",
+    "bin_id": "WH-BJ-重11",
+    "qty": 450
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0098",
+    "bin_id": "WH-BJ-重11",
+    "qty": 390
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0099",
+    "bin_id": "WH-BJ-重02",
+    "qty": 270
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0100",
+    "bin_id": "WH-BJ-重02",
+    "qty": 390
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0102",
+    "bin_id": "WH-BJ-重14",
+    "qty": 340
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0103",
+    "bin_id": "WH-BJ-重13",
+    "qty": 415
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0104",
+    "bin_id": "WH-BJ-重03",
+    "qty": 180
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0105",
+    "bin_id": "WH-BJ-轻30",
+    "qty": 260
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0106",
+    "bin_id": "WH-BJ-重15",
+    "qty": 90
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0108",
+    "bin_id": "WH-BJ-轻24",
+    "qty": 150
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0109",
+    "bin_id": "WH-BJ-重06",
+    "qty": 230
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0110",
+    "bin_id": "WH-BJ-轻27",
+    "qty": 320
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0111",
+    "bin_id": "WH-BJ-重14",
+    "qty": 270
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0112",
+    "bin_id": "WH-BJ-轻32",
+    "qty": 185
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0113",
+    "bin_id": "WH-BJ-地40",
+    "qty": 215
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0115",
+    "bin_id": "WH-BJ-重01",
+    "qty": 365
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0116",
+    "bin_id": "WH-BJ-重03",
+    "qty": 305
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0117",
+    "bin_id": "WH-BJ-重05",
+    "qty": 435
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0118",
+    "bin_id": "WH-BJ-重08",
+    "qty": 345
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0119",
+    "bin_id": "WH-BJ-重11",
+    "qty": 415
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "sku_id": "SKU0120",
+    "bin_id": "WH-BJ-地36",
+    "qty": 345
+  }
+]

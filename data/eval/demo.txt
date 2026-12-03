@@ -1,0 +1,135 @@
+需求上调 {
+  "decision": "issue",
+  "block_reason": "NONE",
+  "steps": [
+    {
+      "role": "inventory",
+      "quantities": {
+        "available_qty": 7,
+        "gap_qty": 8
+      },
+      "reason": "NONE",
+      "evidence": [
+        "work_orders/WK0009",
+        "inventory_holds/WK0009"
+      ],
+      "allocation": []
+    },
+    {
+      "role": "purchase",
+      "quantities": {
+        "purchase_qty": 8
+      },
+      "reason": "NONE",
+      "evidence": [
+        "purchase_orders/WK0009"
+      ],
+      "allocation": []
+    },
+    {
+      "role": "production_plan",
+      "quantities": {
+        "produce_qty": 8,
+        "shift_free": 8
+      },
+      "reason": "NONE",
+      "evidence": [
+        "production_plans/WK0009"
+      ],
+      "allocation": []
+    },
+    {
+      "role": "logistics",
+      "reason": "NONE",
+      "evidence": [
+        "承运商 C057",
+        "线路 L0253",
+        "剩余运力 6504 kg"
+      ]
+    }
+  ],
+  "plan": {
+    "available_qty": 7,
+    "gap_qty": 8,
+    "purchase_qty": 8,
+    "produce_qty": 8,
+    "shift_free": 8,
+    "demand_qty": 15,
+    "forecast_before": 7,
+    "ship_qty": 15,
+    "unmet_qty": 0,
+    "extra_transport_kg": 0,
+    "extra_purchase_qty": 0,
+    "extra_shift_qty": 0
+  },
+  "evidence": [
+    "work_orders/WK0009",
+    "inventory_holds/WK0009",
+    "purchase_orders/WK0009",
+    "production_plans/WK0009",
+    "承运商 C057",
+    "线路 L0253",
+    "剩余运力 6504 kg"
+  ]
+}
+设备争用 {
+  "decision": "block",
+  "block_reason": "DEVICE_CONFLICT",
+  "steps": [
+    {
+      "role": "warehouse_dispatch",
+      "quantities": {},
+      "reason": "DEVICE_CONFLICT",
+      "evidence": [
+        "devices/WK0007",
+        "work_orders/WK0007"
+      ],
+      "allocation": []
+    }
+  ],
+  "plan": {},
+  "evidence": [
+    "devices/WK0007",
+    "work_orders/WK0007"
+  ]
+}
+方案复核 {
+  "decision": "block",
+  "block_reason": "REVIEW_REJECTED",
+  "steps": [
+    {
+      "role": "review",
+      "reason": "REVIEW_REJECTED",
+      "findings": [
+        "方案金额与合同分项不一致"
+      ],
+      "evidence": [
+        "drafts/WK0008"
+      ],
+      "model_mode": "rules"
+    }
+  ],
+  "plan": {},
+  "evidence": [
+    "drafts/WK0008"
+  ]
+}
+ready 已核价，合计 452.66 元，合同运输时效 3 天。
+核验依据：合同 CT000446 v3，线路 L0135，时效 3 天，承运商 C031，剩余运力 4833 kg，仓库 WH-BJ，库位 WH-BJ-重14，库存 SKU0024 可用 10
+请确认发运安排。运力和库存按本次查询时的记录核验。
+参与决策 [('requirement', 'structured'), ('resource_query', '有效候选合同 4'), ('pricing', '分项核价完成'), ('quote', '合同核价 issue'), ('supply', 'issue C031'), ('warehouse', 'issue WH-BJ-重14'), ('supervisor', 'NONE'), ('proposal', '已核价'), ('review', 'NONE')]
+stock 待确认。
+请核对：SKU0024 可用库存 10，需求 11
+核验依据：合同 CT000446 v3，线路 L0135，承运商 C031，剩余运力 4833 kg，仓库 WH-BJ，库存 SKU0024 可用 10，截单 15 点
+参与决策 [('requirement', 'structured'), ('resource_query', '有效候选合同 4'), ('pricing', '分项核价完成'), ('quote', '合同核价 issue'), ('supply', 'issue C031'), ('warehouse', 'block'), ('supervisor', 'STOCK_SHORT'), ('proposal', '待确认')]
+capacity 待确认。
+请核对：2026-12-26 无可用运力记录
+核验依据：合同 CT000446 v3，线路 L0135，仓库 WH-BJ，库位 WH-BJ-重14，库存 SKU0024 可用 10
+参与决策 [('requirement', 'structured'), ('resource_query', '有效候选合同 4'), ('pricing', '分项核价完成'), ('quote', '合同核价 issue'), ('supply', 'block'), ('warehouse', 'issue WH-BJ-重14'), ('supervisor', 'CAPACITY_SHORT'), ('proposal', '待确认')]
+cutoff 待确认。
+请核对：仓库截单时间 15 点，要求 8 点前发运，无法满足
+核验依据：合同 CT000446 v3，线路 L0135，承运商 C031，剩余运力 4833 kg，仓库 WH-BJ，库存 SKU0024 可用 10，截单 15 点
+参与决策 [('requirement', 'structured'), ('resource_query', '有效候选合同 4'), ('pricing', '分项核价完成'), ('quote', '合同核价 issue'), ('supply', 'issue C031'), ('warehouse', 'block'), ('supervisor', 'CUTOFF_MISSED'), ('proposal', '待确认')]
+文本询价 rules 已核价，合计 452.66 元，合同运输时效 3 天。
+核验依据：合同 CT000446 v3，线路 L0135，时效 3 天，承运商 C031，剩余运力 4833 kg，仓库 WH-BJ，库位 WH-BJ-重14，库存 SKU0024 可用 10
+请确认发运安排。运力和库存按本次查询时的记录核验。

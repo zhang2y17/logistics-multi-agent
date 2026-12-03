@@ -1,0 +1,1730 @@
+[
+  {
+    "job_id": "WK0001",
+    "source_bin": "WH-XY-轻20",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0002",
+    "source_bin": "WH-BJ-地36",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0003",
+    "source_bin": "WH-YL-轻28",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0004",
+    "source_bin": "WH-XY-地38",
+    "path_open": false,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0005",
+    "source_bin": "WH-HZ-轻22",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0006",
+    "source_bin": "WH-BJ-轻23",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0007",
+    "source_bin": "WH-HZ-轻26",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0008",
+    "source_bin": "WH-YL-轻20",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0009",
+    "source_bin": "WH-YL-轻27",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0010",
+    "source_bin": "WH-HZ-轻21",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0011",
+    "source_bin": "WH-HZ-地35",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0012",
+    "source_bin": "WH-XA-轻20",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0013",
+    "source_bin": "WH-YL-地33",
+    "path_open": false,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0014",
+    "source_bin": "WH-XA-轻17",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0015",
+    "source_bin": "WH-XA-轻23",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0016",
+    "source_bin": "WH-HZ-地33",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0017",
+    "source_bin": "WH-XY-地39",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0018",
+    "source_bin": "WH-YL-轻22",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0019",
+    "source_bin": "WH-BJ-地36",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0020",
+    "source_bin": "WH-XA-地36",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0021",
+    "source_bin": "WH-YL-地38",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0022",
+    "source_bin": "WH-XY-轻18",
+    "path_open": false,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0023",
+    "source_bin": "WH-HZ-轻32",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0024",
+    "source_bin": "WH-YL-地39",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0025",
+    "source_bin": "WH-XA-地35",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0026",
+    "source_bin": "WH-XY-地36",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0027",
+    "source_bin": "WH-XA-轻24",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0028",
+    "source_bin": "WH-YL-轻26",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0029",
+    "source_bin": "WH-YL-地35",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0030",
+    "source_bin": "WH-XY-轻22",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0031",
+    "source_bin": "WH-XY-轻31",
+    "path_open": false,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0032",
+    "source_bin": "WH-YL-地39",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0033",
+    "source_bin": "WH-BJ-轻29",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0034",
+    "source_bin": "WH-XA-地40",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0035",
+    "source_bin": "WH-XY-地38",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0036",
+    "source_bin": "WH-XY-轻32",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0037",
+    "source_bin": "WH-BJ-轻18",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0038",
+    "source_bin": "WH-XA-地37",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0039",
+    "source_bin": "WH-XA-地35",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0040",
+    "source_bin": "WH-XY-地38",
+    "path_open": false,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0041",
+    "source_bin": "WH-XA-地33",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0042",
+    "source_bin": "WH-HZ-轻26",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0043",
+    "source_bin": "WH-XA-地35",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0044",
+    "source_bin": "WH-BJ-轻22",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0045",
+    "source_bin": "WH-HZ-轻17",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0046",
+    "source_bin": "WH-XY-轻27",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0047",
+    "source_bin": "WH-YL-地34",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0048",
+    "source_bin": "WH-HZ-地34",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0049",
+    "source_bin": "WH-BJ-轻23",
+    "path_open": false,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0050",
+    "source_bin": "WH-XY-轻32",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0051",
+    "source_bin": "WH-BJ-地37",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0052",
+    "source_bin": "WH-XA-地37",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0053",
+    "source_bin": "WH-XA-轻24",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0054",
+    "source_bin": "WH-XA-地36",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0055",
+    "source_bin": "WH-XY-轻31",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0056",
+    "source_bin": "WH-XA-轻32",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0057",
+    "source_bin": "WH-YL-地39",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0058",
+    "source_bin": "WH-XA-地38",
+    "path_open": false,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0059",
+    "source_bin": "WH-HZ-轻20",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0060",
+    "source_bin": "WH-YL-轻22",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0061",
+    "source_bin": "WH-HZ-地35",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0062",
+    "source_bin": "WH-BJ-轻23",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0063",
+    "source_bin": "WH-YL-地35",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0064",
+    "source_bin": "WH-HZ-地34",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0065",
+    "source_bin": "WH-XY-轻18",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0066",
+    "source_bin": "WH-XY-轻20",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0067",
+    "source_bin": "WH-XA-地36",
+    "path_open": false,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0068",
+    "source_bin": "WH-BJ-地38",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0069",
+    "source_bin": "WH-HZ-地37",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0070",
+    "source_bin": "WH-XY-地39",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0071",
+    "source_bin": "WH-HZ-地35",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0072",
+    "source_bin": "WH-YL-轻26",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0073",
+    "source_bin": "WH-HZ-轻17",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0074",
+    "source_bin": "WH-YL-轻18",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0075",
+    "source_bin": "WH-HZ-地40",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0076",
+    "source_bin": "WH-BJ-地40",
+    "path_open": false,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0077",
+    "source_bin": "WH-XY-地36",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0078",
+    "source_bin": "WH-HZ-地37",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0079",
+    "source_bin": "WH-HZ-轻25",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0080",
+    "source_bin": "WH-BJ-地36",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0081",
+    "source_bin": "WH-XY-轻31",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0082",
+    "source_bin": "WH-BJ-地37",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0083",
+    "source_bin": "WH-XY-轻18",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0084",
+    "source_bin": "WH-XA-地34",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0085",
+    "source_bin": "WH-YL-地36",
+    "path_open": false,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0086",
+    "source_bin": "WH-XA-地33",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0087",
+    "source_bin": "WH-XA-轻23",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0088",
+    "source_bin": "WH-HZ-轻22",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0089",
+    "source_bin": "WH-HZ-轻17",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0090",
+    "source_bin": "WH-BJ-轻20",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0091",
+    "source_bin": "WH-YL-轻22",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0092",
+    "source_bin": "WH-BJ-地33",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0093",
+    "source_bin": "WH-YL-地33",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0094",
+    "source_bin": "WH-YL-轻22",
+    "path_open": false,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0095",
+    "source_bin": "WH-XY-地37",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0096",
+    "source_bin": "WH-YL-轻27",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0097",
+    "source_bin": "WH-XA-地40",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0098",
+    "source_bin": "WH-BJ-轻18",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0099",
+    "source_bin": "WH-XY-地36",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0100",
+    "source_bin": "WH-HZ-轻32",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0101",
+    "source_bin": "WH-YL-轻21",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0102",
+    "source_bin": "WH-YL-地38",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0103",
+    "source_bin": "WH-HZ-地33",
+    "path_open": false,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0104",
+    "source_bin": "WH-HZ-地34",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0105",
+    "source_bin": "WH-HZ-地33",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0106",
+    "source_bin": "WH-HZ-轻22",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0107",
+    "source_bin": "WH-XY-地34",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0108",
+    "source_bin": "WH-XA-地37",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0109",
+    "source_bin": "WH-XY-轻20",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0110",
+    "source_bin": "WH-YL-地34",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0111",
+    "source_bin": "WH-XY-地38",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0112",
+    "source_bin": "WH-HZ-地39",
+    "path_open": false,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0113",
+    "source_bin": "WH-XA-地38",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0114",
+    "source_bin": "WH-XY-地38",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0115",
+    "source_bin": "WH-BJ-轻28",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0116",
+    "source_bin": "WH-XA-轻21",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0117",
+    "source_bin": "WH-XY-地34",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0118",
+    "source_bin": "WH-BJ-轻29",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0119",
+    "source_bin": "WH-HZ-地39",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0120",
+    "source_bin": "WH-YL-轻28",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0121",
+    "source_bin": "WH-BJ-轻29",
+    "path_open": false,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0122",
+    "source_bin": "WH-HZ-地34",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0123",
+    "source_bin": "WH-BJ-地37",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0124",
+    "source_bin": "WH-YL-轻28",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0125",
+    "source_bin": "WH-HZ-地33",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0126",
+    "source_bin": "WH-HZ-地37",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0127",
+    "source_bin": "WH-BJ-轻18",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0128",
+    "source_bin": "WH-BJ-地37",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0129",
+    "source_bin": "WH-YL-轻26",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0130",
+    "source_bin": "WH-XA-地36",
+    "path_open": false,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0131",
+    "source_bin": "WH-BJ-地38",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0132",
+    "source_bin": "WH-XY-轻25",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0133",
+    "source_bin": "WH-YL-地38",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0134",
+    "source_bin": "WH-BJ-地35",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0135",
+    "source_bin": "WH-YL-轻29",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0136",
+    "source_bin": "WH-HZ-轻32",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0137",
+    "source_bin": "WH-HZ-地40",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0138",
+    "source_bin": "WH-XY-地37",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0139",
+    "source_bin": "WH-BJ-轻31",
+    "path_open": false,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0140",
+    "source_bin": "WH-BJ-轻20",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0141",
+    "source_bin": "WH-HZ-地34",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0142",
+    "source_bin": "WH-BJ-轻22",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0143",
+    "source_bin": "WH-XY-轻28",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0144",
+    "source_bin": "WH-YL-地33",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0145",
+    "source_bin": "WH-XY-轻29",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0146",
+    "source_bin": "WH-XY-地36",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0147",
+    "source_bin": "WH-XY-地35",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0148",
+    "source_bin": "WH-XY-地39",
+    "path_open": false,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0149",
+    "source_bin": "WH-YL-轻22",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0150",
+    "source_bin": "WH-BJ-地33",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0151",
+    "source_bin": "WH-XA-轻29",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0152",
+    "source_bin": "WH-XY-地38",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0153",
+    "source_bin": "WH-HZ-轻25",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0154",
+    "source_bin": "WH-BJ-地38",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0155",
+    "source_bin": "WH-XY-轻27",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0156",
+    "source_bin": "WH-HZ-轻25",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0157",
+    "source_bin": "WH-XA-轻17",
+    "path_open": false,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0158",
+    "source_bin": "WH-XY-地37",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0159",
+    "source_bin": "WH-HZ-轻22",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0160",
+    "source_bin": "WH-XA-地33",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0161",
+    "source_bin": "WH-HZ-地39",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0162",
+    "source_bin": "WH-XA-轻30",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0163",
+    "source_bin": "WH-YL-轻19",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0164",
+    "source_bin": "WH-XA-地35",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0165",
+    "source_bin": "WH-HZ-轻22",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0166",
+    "source_bin": "WH-XA-轻24",
+    "path_open": false,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0167",
+    "source_bin": "WH-HZ-地39",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0168",
+    "source_bin": "WH-HZ-地33",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0169",
+    "source_bin": "WH-XY-地39",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0170",
+    "source_bin": "WH-BJ-地38",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0171",
+    "source_bin": "WH-HZ-轻17",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0172",
+    "source_bin": "WH-XY-轻31",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0173",
+    "source_bin": "WH-BJ-地33",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0174",
+    "source_bin": "WH-XY-地37",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0175",
+    "source_bin": "WH-YL-轻27",
+    "path_open": false,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0176",
+    "source_bin": "WH-BJ-地33",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0177",
+    "source_bin": "WH-XA-地38",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0178",
+    "source_bin": "WH-XY-地33",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0179",
+    "source_bin": "WH-YL-轻27",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0180",
+    "source_bin": "WH-XY-轻31",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0181",
+    "source_bin": "WH-BJ-地35",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0182",
+    "source_bin": "WH-HZ-地40",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0183",
+    "source_bin": "WH-YL-轻21",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0184",
+    "source_bin": "WH-XA-地36",
+    "path_open": false,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0185",
+    "source_bin": "WH-HZ-地34",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0186",
+    "source_bin": "WH-XA-地35",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0187",
+    "source_bin": "WH-BJ-地40",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0188",
+    "source_bin": "WH-BJ-地36",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0189",
+    "source_bin": "WH-XY-轻21",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0190",
+    "source_bin": "WH-XY-轻17",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0191",
+    "source_bin": "WH-XA-轻20",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0192",
+    "source_bin": "WH-YL-地39",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0193",
+    "source_bin": "WH-YL-轻25",
+    "path_open": false,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0194",
+    "source_bin": "WH-XY-轻29",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0195",
+    "source_bin": "WH-YL-轻22",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0196",
+    "source_bin": "WH-XY-地34",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0197",
+    "source_bin": "WH-YL-轻27",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0198",
+    "source_bin": "WH-BJ-轻20",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0199",
+    "source_bin": "WH-YL-地33",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0200",
+    "source_bin": "WH-HZ-轻17",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0201",
+    "source_bin": "WH-HZ-地37",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0202",
+    "source_bin": "WH-XA-轻21",
+    "path_open": false,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0203",
+    "source_bin": "WH-XY-地37",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0204",
+    "source_bin": "WH-XY-地36",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0205",
+    "source_bin": "WH-HZ-轻22",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0206",
+    "source_bin": "WH-HZ-地34",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0207",
+    "source_bin": "WH-BJ-轻30",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0208",
+    "source_bin": "WH-XY-轻22",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0209",
+    "source_bin": "WH-HZ-地37",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0210",
+    "source_bin": "WH-HZ-轻21",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0211",
+    "source_bin": "WH-BJ-地38",
+    "path_open": false,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0212",
+    "source_bin": "WH-YL-地37",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0213",
+    "source_bin": "WH-BJ-轻18",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0214",
+    "source_bin": "WH-YL-地36",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0215",
+    "source_bin": "WH-YL-地40",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0216",
+    "source_bin": "WH-BJ-轻18",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0217",
+    "source_bin": "WH-XY-地37",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0218",
+    "source_bin": "WH-YL-轻28",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0219",
+    "source_bin": "WH-HZ-地37",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0220",
+    "source_bin": "WH-YL-地35",
+    "path_open": false,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0221",
+    "source_bin": "WH-YL-地33",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0222",
+    "source_bin": "WH-XY-轻31",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0223",
+    "source_bin": "WH-HZ-轻20",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0224",
+    "source_bin": "WH-XY-地33",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0225",
+    "source_bin": "WH-HZ-轻32",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0226",
+    "source_bin": "WH-YL-地35",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0227",
+    "source_bin": "WH-BJ-地40",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0228",
+    "source_bin": "WH-BJ-地40",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0229",
+    "source_bin": "WH-XY-轻24",
+    "path_open": false,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0230",
+    "source_bin": "WH-BJ-轻22",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0231",
+    "source_bin": "WH-YL-轻18",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0232",
+    "source_bin": "WH-XA-地40",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0233",
+    "source_bin": "WH-BJ-地34",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0234",
+    "source_bin": "WH-XY-地35",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0235",
+    "source_bin": "WH-XA-地36",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0236",
+    "source_bin": "WH-XY-地39",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0237",
+    "source_bin": "WH-YL-地33",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0238",
+    "source_bin": "WH-XY-轻32",
+    "path_open": false,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0239",
+    "source_bin": "WH-XY-地34",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0240",
+    "source_bin": "WH-XY-轻27",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0241",
+    "source_bin": "WH-XA-地39",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0242",
+    "source_bin": "WH-XA-地34",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0243",
+    "source_bin": "WH-XY-轻32",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0244",
+    "source_bin": "WH-BJ-轻30",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0245",
+    "source_bin": "WH-XA-地39",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0246",
+    "source_bin": "WH-XY-地37",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0247",
+    "source_bin": "WH-BJ-地37",
+    "path_open": false,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0248",
+    "source_bin": "WH-HZ-地34",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0249",
+    "source_bin": "WH-HZ-地34",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0250",
+    "source_bin": "WH-XY-地39",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0251",
+    "source_bin": "WH-XA-轻21",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0252",
+    "source_bin": "WH-BJ-地33",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0253",
+    "source_bin": "WH-XY-地39",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0254",
+    "source_bin": "WH-YL-地36",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0255",
+    "source_bin": "WH-YL-轻26",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0256",
+    "source_bin": "WH-XY-轻27",
+    "path_open": false,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0257",
+    "source_bin": "WH-BJ-地33",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0258",
+    "source_bin": "WH-BJ-轻18",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0259",
+    "source_bin": "WH-YL-轻18",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0260",
+    "source_bin": "WH-HZ-地39",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0261",
+    "source_bin": "WH-XA-轻24",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0262",
+    "source_bin": "WH-XA-地40",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0263",
+    "source_bin": "WH-BJ-地37",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0264",
+    "source_bin": "WH-YL-地37",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0265",
+    "source_bin": "WH-YL-地37",
+    "path_open": false,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0266",
+    "source_bin": "WH-XA-地37",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0267",
+    "source_bin": "WH-BJ-地36",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0268",
+    "source_bin": "WH-HZ-轻20",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0269",
+    "source_bin": "WH-BJ-地37",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0270",
+    "source_bin": "WH-HZ-地34",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0271",
+    "source_bin": "WH-XA-地35",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0272",
+    "source_bin": "WH-XA-轻20",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0273",
+    "source_bin": "WH-HZ-轻20",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0274",
+    "source_bin": "WH-HZ-轻25",
+    "path_open": false,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0275",
+    "source_bin": "WH-HZ-轻22",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0276",
+    "source_bin": "WH-BJ-地40",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0277",
+    "source_bin": "WH-YL-地33",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0278",
+    "source_bin": "WH-XY-地34",
+    "path_open": true,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0279",
+    "source_bin": "WH-XY-轻18",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0280",
+    "source_bin": "WH-HZ-轻25",
+    "path_open": true,
+    "requested_qty": 9
+  },
+  {
+    "job_id": "WK0281",
+    "source_bin": "WH-XY-地36",
+    "path_open": true,
+    "requested_qty": 7
+  },
+  {
+    "job_id": "WK0282",
+    "source_bin": "WH-BJ-地39",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0283",
+    "source_bin": "WH-XY-地36",
+    "path_open": false,
+    "requested_qty": 10
+  },
+  {
+    "job_id": "WK0284",
+    "source_bin": "WH-XA-地35",
+    "path_open": true,
+    "requested_qty": 4
+  },
+  {
+    "job_id": "WK0285",
+    "source_bin": "WH-XY-轻31",
+    "path_open": true,
+    "requested_qty": 8
+  },
+  {
+    "job_id": "WK0286",
+    "source_bin": "WH-BJ-地39",
+    "path_open": true,
+    "requested_qty": 5
+  },
+  {
+    "job_id": "WK0287",
+    "source_bin": "WH-XA-地39",
+    "path_open": true,
+    "requested_qty": 6
+  },
+  {
+    "job_id": "WK0288",
+    "source_bin": "WH-HZ-地33",
+    "path_open": true,
+    "requested_qty": 8
+  }
+]

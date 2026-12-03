@@ -1,0 +1,1442 @@
+[
+  {
+    "job_id": "WK0001",
+    "contract_id": "CT000132",
+    "total_cents": 35554
+  },
+  {
+    "job_id": "WK0002",
+    "contract_id": "CT000467",
+    "total_cents": 50025
+  },
+  {
+    "job_id": "WK0003",
+    "contract_id": "CT000937",
+    "total_cents": 92795
+  },
+  {
+    "job_id": "WK0004",
+    "contract_id": "CT000066",
+    "total_cents": 21538
+  },
+  {
+    "job_id": "WK0005",
+    "contract_id": "CT001036",
+    "total_cents": 102282
+  },
+  {
+    "job_id": "WK0006",
+    "contract_id": "CT000445",
+    "total_cents": 89147
+  },
+  {
+    "job_id": "WK0007",
+    "contract_id": "CT001006",
+    "total_cents": 82410
+  },
+  {
+    "job_id": "WK0008",
+    "contract_id": "CT000916",
+    "total_cents": 106128
+  },
+  {
+    "job_id": "WK0009",
+    "contract_id": "CT000918",
+    "total_cents": 99559
+  },
+  {
+    "job_id": "WK0010",
+    "contract_id": "CT001006",
+    "total_cents": 77215
+  },
+  {
+    "job_id": "WK0011",
+    "contract_id": "CT000992",
+    "total_cents": 42482
+  },
+  {
+    "job_id": "WK0012",
+    "contract_id": "CT001179",
+    "total_cents": 83852
+  },
+  {
+    "job_id": "WK0013",
+    "contract_id": "CT000943",
+    "total_cents": 114584
+  },
+  {
+    "job_id": "WK0014",
+    "contract_id": "CT001161",
+    "total_cents": 19436
+  },
+  {
+    "job_id": "WK0015",
+    "contract_id": "CT001189",
+    "total_cents": 37502
+  },
+  {
+    "job_id": "WK0016",
+    "contract_id": "CT000992",
+    "total_cents": 52269
+  },
+  {
+    "job_id": "WK0017",
+    "contract_id": "CT000105",
+    "total_cents": 78661
+  },
+  {
+    "job_id": "WK0018",
+    "contract_id": "CT000916",
+    "total_cents": 113090
+  },
+  {
+    "job_id": "WK0019",
+    "contract_id": "CT000491",
+    "total_cents": 43154
+  },
+  {
+    "job_id": "WK0020",
+    "contract_id": "CT001189",
+    "total_cents": 55435
+  },
+  {
+    "job_id": "WK0021",
+    "contract_id": "CT000904",
+    "total_cents": 41386
+  },
+  {
+    "job_id": "WK0022",
+    "contract_id": "CT000079",
+    "total_cents": 85412
+  },
+  {
+    "job_id": "WK0023",
+    "contract_id": "CT000989",
+    "total_cents": 39784
+  },
+  {
+    "job_id": "WK0024",
+    "contract_id": "CT000914",
+    "total_cents": 10000
+  },
+  {
+    "job_id": "WK0025",
+    "contract_id": "CT001147",
+    "total_cents": 98649
+  },
+  {
+    "job_id": "WK0026",
+    "contract_id": "CT000058",
+    "total_cents": 99236
+  },
+  {
+    "job_id": "WK0027",
+    "contract_id": "CT001173",
+    "total_cents": 115328
+  },
+  {
+    "job_id": "WK0028",
+    "contract_id": "CT000943",
+    "total_cents": 88863
+  },
+  {
+    "job_id": "WK0029",
+    "contract_id": "CT000956",
+    "total_cents": 34700
+  },
+  {
+    "job_id": "WK0030",
+    "contract_id": "CT000091",
+    "total_cents": 116602
+  },
+  {
+    "job_id": "WK0031",
+    "contract_id": "CT000111",
+    "total_cents": 56386
+  },
+  {
+    "job_id": "WK0032",
+    "contract_id": "CT000903",
+    "total_cents": 110194
+  },
+  {
+    "job_id": "WK0033",
+    "contract_id": "CT000511",
+    "total_cents": 105839
+  },
+  {
+    "job_id": "WK0034",
+    "contract_id": "CT001139",
+    "total_cents": 12000
+  },
+  {
+    "job_id": "WK0035",
+    "contract_id": "CT000066",
+    "total_cents": 25088
+  },
+  {
+    "job_id": "WK0036",
+    "contract_id": "CT000088",
+    "total_cents": 42645
+  },
+  {
+    "job_id": "WK0037",
+    "contract_id": "CT000518",
+    "total_cents": 34160
+  },
+  {
+    "job_id": "WK0038",
+    "contract_id": "CT001171",
+    "total_cents": 84583
+  },
+  {
+    "job_id": "WK0039",
+    "contract_id": "CT001171",
+    "total_cents": 94734
+  },
+  {
+    "job_id": "WK0040",
+    "contract_id": "CT000126",
+    "total_cents": 51261
+  },
+  {
+    "job_id": "WK0041",
+    "contract_id": "CT001120",
+    "total_cents": 56689
+  },
+  {
+    "job_id": "WK0042",
+    "contract_id": "CT001040",
+    "total_cents": 96383
+  },
+  {
+    "job_id": "WK0043",
+    "contract_id": "CT001156",
+    "total_cents": 83228
+  },
+  {
+    "job_id": "WK0044",
+    "contract_id": "CT000477",
+    "total_cents": 62318
+  },
+  {
+    "job_id": "WK0045",
+    "contract_id": "CT000986",
+    "total_cents": 56014
+  },
+  {
+    "job_id": "WK0046",
+    "contract_id": "CT000075",
+    "total_cents": 66605
+  },
+  {
+    "job_id": "WK0047",
+    "contract_id": "CT000945",
+    "total_cents": 81638
+  },
+  {
+    "job_id": "WK0048",
+    "contract_id": "CT001052",
+    "total_cents": 38868
+  },
+  {
+    "job_id": "WK0049",
+    "contract_id": "CT000470",
+    "total_cents": 139677
+  },
+  {
+    "job_id": "WK0050",
+    "contract_id": "CT000085",
+    "total_cents": 47819
+  },
+  {
+    "job_id": "WK0051",
+    "contract_id": "CT000524",
+    "total_cents": 34000
+  },
+  {
+    "job_id": "WK0052",
+    "contract_id": "CT001183",
+    "total_cents": 91312
+  },
+  {
+    "job_id": "WK0053",
+    "contract_id": "CT001166",
+    "total_cents": 58651
+  },
+  {
+    "job_id": "WK0054",
+    "contract_id": "CT001148",
+    "total_cents": 58026
+  },
+  {
+    "job_id": "WK0055",
+    "contract_id": "CT000075",
+    "total_cents": 58564
+  },
+  {
+    "job_id": "WK0056",
+    "contract_id": "CT001165",
+    "total_cents": 107722
+  },
+  {
+    "job_id": "WK0057",
+    "contract_id": "CT000977",
+    "total_cents": 16500
+  },
+  {
+    "job_id": "WK0058",
+    "contract_id": "CT001155",
+    "total_cents": 46442
+  },
+  {
+    "job_id": "WK0059",
+    "contract_id": "CT001048",
+    "total_cents": 114878
+  },
+  {
+    "job_id": "WK0060",
+    "contract_id": "CT000976",
+    "total_cents": 39357
+  },
+  {
+    "job_id": "WK0061",
+    "contract_id": "CT001029",
+    "total_cents": 54825
+  },
+  {
+    "job_id": "WK0062",
+    "contract_id": "CT000470",
+    "total_cents": 121664
+  },
+  {
+    "job_id": "WK0063",
+    "contract_id": "CT000917",
+    "total_cents": 47813
+  },
+  {
+    "job_id": "WK0064",
+    "contract_id": "CT001003",
+    "total_cents": 37824
+  },
+  {
+    "job_id": "WK0065",
+    "contract_id": "CT000126",
+    "total_cents": 54338
+  },
+  {
+    "job_id": "WK0066",
+    "contract_id": "CT000109",
+    "total_cents": 24206
+  },
+  {
+    "job_id": "WK0067",
+    "contract_id": "CT001189",
+    "total_cents": 54554
+  },
+  {
+    "job_id": "WK0068",
+    "contract_id": "CT000479",
+    "total_cents": 44761
+  },
+  {
+    "job_id": "WK0069",
+    "contract_id": "CT001048",
+    "total_cents": 83656
+  },
+  {
+    "job_id": "WK0070",
+    "contract_id": "CT000073",
+    "total_cents": 104173
+  },
+  {
+    "job_id": "WK0071",
+    "contract_id": "CT001026",
+    "total_cents": 58369
+  },
+  {
+    "job_id": "WK0072",
+    "contract_id": "CT000903",
+    "total_cents": 91979
+  },
+  {
+    "job_id": "WK0073",
+    "contract_id": "CT001040",
+    "total_cents": 22523
+  },
+  {
+    "job_id": "WK0074",
+    "contract_id": "CT000967",
+    "total_cents": 25397
+  },
+  {
+    "job_id": "WK0075",
+    "contract_id": "CT001038",
+    "total_cents": 52744
+  },
+  {
+    "job_id": "WK0076",
+    "contract_id": "CT000467",
+    "total_cents": 82017
+  },
+  {
+    "job_id": "WK0077",
+    "contract_id": "CT000091",
+    "total_cents": 42519
+  },
+  {
+    "job_id": "WK0078",
+    "contract_id": "CT001052",
+    "total_cents": 81019
+  },
+  {
+    "job_id": "WK0079",
+    "contract_id": "CT001013",
+    "total_cents": 20344
+  },
+  {
+    "job_id": "WK0080",
+    "contract_id": "CT000461",
+    "total_cents": 54174
+  },
+  {
+    "job_id": "WK0081",
+    "contract_id": "CT000088",
+    "total_cents": 66367
+  },
+  {
+    "job_id": "WK0082",
+    "contract_id": "CT000483",
+    "total_cents": 84133
+  },
+  {
+    "job_id": "WK0083",
+    "contract_id": "CT000104",
+    "total_cents": 59606
+  },
+  {
+    "job_id": "WK0084",
+    "contract_id": "CT001129",
+    "total_cents": 114653
+  },
+  {
+    "job_id": "WK0085",
+    "contract_id": "CT000967",
+    "total_cents": 62966
+  },
+  {
+    "job_id": "WK0086",
+    "contract_id": "CT001124",
+    "total_cents": 56756
+  },
+  {
+    "job_id": "WK0087",
+    "contract_id": "CT001126",
+    "total_cents": 23398
+  },
+  {
+    "job_id": "WK0088",
+    "contract_id": "CT001019",
+    "total_cents": 103919
+  },
+  {
+    "job_id": "WK0089",
+    "contract_id": "CT001018",
+    "total_cents": 20779
+  },
+  {
+    "job_id": "WK0090",
+    "contract_id": "CT000491",
+    "total_cents": 46774
+  },
+  {
+    "job_id": "WK0091",
+    "contract_id": "CT000943",
+    "total_cents": 90265
+  },
+  {
+    "job_id": "WK0092",
+    "contract_id": "CT000479",
+    "total_cents": 58432
+  },
+  {
+    "job_id": "WK0093",
+    "contract_id": "CT000957",
+    "total_cents": 19000
+  },
+  {
+    "job_id": "WK0094",
+    "contract_id": "CT000907",
+    "total_cents": 102492
+  },
+  {
+    "job_id": "WK0095",
+    "contract_id": "CT000091",
+    "total_cents": 92982
+  },
+  {
+    "job_id": "WK0096",
+    "contract_id": "CT000918",
+    "total_cents": 77039
+  },
+  {
+    "job_id": "WK0097",
+    "contract_id": "CT001169",
+    "total_cents": 13500
+  },
+  {
+    "job_id": "WK0098",
+    "contract_id": "CT000461",
+    "total_cents": 55571
+  },
+  {
+    "job_id": "WK0099",
+    "contract_id": "CT000109",
+    "total_cents": 44899
+  },
+  {
+    "job_id": "WK0100",
+    "contract_id": "CT001052",
+    "total_cents": 43805
+  },
+  {
+    "job_id": "WK0101",
+    "contract_id": "CT000956",
+    "total_cents": 127186
+  },
+  {
+    "job_id": "WK0102",
+    "contract_id": "CT000907",
+    "total_cents": 93657
+  },
+  {
+    "job_id": "WK0103",
+    "contract_id": "CT001038",
+    "total_cents": 51379
+  },
+  {
+    "job_id": "WK0104",
+    "contract_id": "CT001052",
+    "total_cents": 86793
+  },
+  {
+    "job_id": "WK0105",
+    "contract_id": "CT000994",
+    "total_cents": 93702
+  },
+  {
+    "job_id": "WK0106",
+    "contract_id": "CT000995",
+    "total_cents": 76618
+  },
+  {
+    "job_id": "WK0107",
+    "contract_id": "CT000073",
+    "total_cents": 101937
+  },
+  {
+    "job_id": "WK0108",
+    "contract_id": "CT001121",
+    "total_cents": 82160
+  },
+  {
+    "job_id": "WK0109",
+    "contract_id": "CT000072",
+    "total_cents": 20328
+  },
+  {
+    "job_id": "WK0110",
+    "contract_id": "CT000959",
+    "total_cents": 48492
+  },
+  {
+    "job_id": "WK0111",
+    "contract_id": "CT000063",
+    "total_cents": 39929
+  },
+  {
+    "job_id": "WK0112",
+    "contract_id": "CT000993",
+    "total_cents": 11000
+  },
+  {
+    "job_id": "WK0113",
+    "contract_id": "CT001120",
+    "total_cents": 41946
+  },
+  {
+    "job_id": "WK0114",
+    "contract_id": "CT000106",
+    "total_cents": 22587
+  },
+  {
+    "job_id": "WK0115",
+    "contract_id": "CT000516",
+    "total_cents": 76631
+  },
+  {
+    "job_id": "WK0116",
+    "contract_id": "CT001136",
+    "total_cents": 92770
+  },
+  {
+    "job_id": "WK0117",
+    "contract_id": "CT000091",
+    "total_cents": 111589
+  },
+  {
+    "job_id": "WK0118",
+    "contract_id": "CT000470",
+    "total_cents": 98694
+  },
+  {
+    "job_id": "WK0119",
+    "contract_id": "CT001044",
+    "total_cents": 10500
+  },
+  {
+    "job_id": "WK0120",
+    "contract_id": "CT000911",
+    "total_cents": 40945
+  },
+  {
+    "job_id": "WK0121",
+    "contract_id": "CT000473",
+    "total_cents": 86202
+  },
+  {
+    "job_id": "WK0122",
+    "contract_id": "CT001030",
+    "total_cents": 109739
+  },
+  {
+    "job_id": "WK0123",
+    "contract_id": "CT000445",
+    "total_cents": 88039
+  },
+  {
+    "job_id": "WK0124",
+    "contract_id": "CT000970",
+    "total_cents": 99831
+  },
+  {
+    "job_id": "WK0125",
+    "contract_id": "CT001026",
+    "total_cents": 38807
+  },
+  {
+    "job_id": "WK0126",
+    "contract_id": "CT000995",
+    "total_cents": 94892
+  },
+  {
+    "job_id": "WK0127",
+    "contract_id": "CT000524",
+    "total_cents": 54662
+  },
+  {
+    "job_id": "WK0128",
+    "contract_id": "CT000491",
+    "total_cents": 35356
+  },
+  {
+    "job_id": "WK0129",
+    "contract_id": "CT000976",
+    "total_cents": 60738
+  },
+  {
+    "job_id": "WK0130",
+    "contract_id": "CT001124",
+    "total_cents": 63681
+  },
+  {
+    "job_id": "WK0131",
+    "contract_id": "CT000513",
+    "total_cents": 48409
+  },
+  {
+    "job_id": "WK0132",
+    "contract_id": "CT000123",
+    "total_cents": 82833
+  },
+  {
+    "job_id": "WK0133",
+    "contract_id": "CT000925",
+    "total_cents": 101316
+  },
+  {
+    "job_id": "WK0134",
+    "contract_id": "CT000526",
+    "total_cents": 97492
+  },
+  {
+    "job_id": "WK0135",
+    "contract_id": "CT000916",
+    "total_cents": 89309
+  },
+  {
+    "job_id": "WK0136",
+    "contract_id": "CT000992",
+    "total_cents": 53491
+  },
+  {
+    "job_id": "WK0137",
+    "contract_id": "CT001007",
+    "total_cents": 47483
+  },
+  {
+    "job_id": "WK0138",
+    "contract_id": "CT000079",
+    "total_cents": 79964
+  },
+  {
+    "job_id": "WK0139",
+    "contract_id": "CT000509",
+    "total_cents": 94662
+  },
+  {
+    "job_id": "WK0140",
+    "contract_id": "CT000503",
+    "total_cents": 75938
+  },
+  {
+    "job_id": "WK0141",
+    "contract_id": "CT001030",
+    "total_cents": 88742
+  },
+  {
+    "job_id": "WK0142",
+    "contract_id": "CT000498",
+    "total_cents": 89362
+  },
+  {
+    "job_id": "WK0143",
+    "contract_id": "CT000056",
+    "total_cents": 45026
+  },
+  {
+    "job_id": "WK0144",
+    "contract_id": "CT000956",
+    "total_cents": 108102
+  },
+  {
+    "job_id": "WK0145",
+    "contract_id": "CT000100",
+    "total_cents": 57205
+  },
+  {
+    "job_id": "WK0146",
+    "contract_id": "CT000088",
+    "total_cents": 63404
+  },
+  {
+    "job_id": "WK0147",
+    "contract_id": "CT000056",
+    "total_cents": 19000
+  },
+  {
+    "job_id": "WK0148",
+    "contract_id": "CT000107",
+    "total_cents": 68034
+  },
+  {
+    "job_id": "WK0149",
+    "contract_id": "CT000977",
+    "total_cents": 85182
+  },
+  {
+    "job_id": "WK0150",
+    "contract_id": "CT000487",
+    "total_cents": 11500
+  },
+  {
+    "job_id": "WK0151",
+    "contract_id": "CT001134",
+    "total_cents": 83832
+  },
+  {
+    "job_id": "WK0152",
+    "contract_id": "CT000072",
+    "total_cents": 20100
+  },
+  {
+    "job_id": "WK0153",
+    "contract_id": "CT001003",
+    "total_cents": 110138
+  },
+  {
+    "job_id": "WK0154",
+    "contract_id": "CT000461",
+    "total_cents": 50175
+  },
+  {
+    "job_id": "WK0155",
+    "contract_id": "CT000118",
+    "total_cents": 88651
+  },
+  {
+    "job_id": "WK0156",
+    "contract_id": "CT001017",
+    "total_cents": 90280
+  },
+  {
+    "job_id": "WK0157",
+    "contract_id": "CT001133",
+    "total_cents": 22000
+  },
+  {
+    "job_id": "WK0158",
+    "contract_id": "CT000116",
+    "total_cents": 67109
+  },
+  {
+    "job_id": "WK0159",
+    "contract_id": "CT000986",
+    "total_cents": 84703
+  },
+  {
+    "job_id": "WK0160",
+    "contract_id": "CT001148",
+    "total_cents": 48800
+  },
+  {
+    "job_id": "WK0161",
+    "contract_id": "CT001000",
+    "total_cents": 17600
+  },
+  {
+    "job_id": "WK0162",
+    "contract_id": "CT001124",
+    "total_cents": 63427
+  },
+  {
+    "job_id": "WK0163",
+    "contract_id": "CT000967",
+    "total_cents": 67687
+  },
+  {
+    "job_id": "WK0164",
+    "contract_id": "CT001161",
+    "total_cents": 87406
+  },
+  {
+    "job_id": "WK0165",
+    "contract_id": "CT000994",
+    "total_cents": 76977
+  },
+  {
+    "job_id": "WK0166",
+    "contract_id": "CT001182",
+    "total_cents": 61796
+  },
+  {
+    "job_id": "WK0167",
+    "contract_id": "CT001030",
+    "total_cents": 14500
+  },
+  {
+    "job_id": "WK0168",
+    "contract_id": "CT001029",
+    "total_cents": 26430
+  },
+  {
+    "job_id": "WK0169",
+    "contract_id": "CT000091",
+    "total_cents": 55818
+  },
+  {
+    "job_id": "WK0170",
+    "contract_id": "CT000473",
+    "total_cents": 83000
+  },
+  {
+    "job_id": "WK0171",
+    "contract_id": "CT000992",
+    "total_cents": 40582
+  },
+  {
+    "job_id": "WK0172",
+    "contract_id": "CT000095",
+    "total_cents": 77165
+  },
+  {
+    "job_id": "WK0173",
+    "contract_id": "CT000457",
+    "total_cents": 97948
+  },
+  {
+    "job_id": "WK0174",
+    "contract_id": "CT000117",
+    "total_cents": 26642
+  },
+  {
+    "job_id": "WK0175",
+    "contract_id": "CT000927",
+    "total_cents": 85766
+  },
+  {
+    "job_id": "WK0176",
+    "contract_id": "CT000504",
+    "total_cents": 62431
+  },
+  {
+    "job_id": "WK0177",
+    "contract_id": "CT001120",
+    "total_cents": 52920
+  },
+  {
+    "job_id": "WK0178",
+    "contract_id": "CT000100",
+    "total_cents": 93914
+  },
+  {
+    "job_id": "WK0179",
+    "contract_id": "CT000917",
+    "total_cents": 66095
+  },
+  {
+    "job_id": "WK0180",
+    "contract_id": "CT000067",
+    "total_cents": 75004
+  },
+  {
+    "job_id": "WK0181",
+    "contract_id": "CT000467",
+    "total_cents": 41479
+  },
+  {
+    "job_id": "WK0182",
+    "contract_id": "CT000989",
+    "total_cents": 54316
+  },
+  {
+    "job_id": "WK0183",
+    "contract_id": "CT000977",
+    "total_cents": 80221
+  },
+  {
+    "job_id": "WK0184",
+    "contract_id": "CT001124",
+    "total_cents": 57217
+  },
+  {
+    "job_id": "WK0185",
+    "contract_id": "CT001036",
+    "total_cents": 104535
+  },
+  {
+    "job_id": "WK0186",
+    "contract_id": "CT001178",
+    "total_cents": 36852
+  },
+  {
+    "job_id": "WK0187",
+    "contract_id": "CT000503",
+    "total_cents": 83458
+  },
+  {
+    "job_id": "WK0188",
+    "contract_id": "CT000461",
+    "total_cents": 56910
+  },
+  {
+    "job_id": "WK0189",
+    "contract_id": "CT000110",
+    "total_cents": 88887
+  },
+  {
+    "job_id": "WK0190",
+    "contract_id": "CT000100",
+    "total_cents": 129913
+  },
+  {
+    "job_id": "WK0191",
+    "contract_id": "CT001189",
+    "total_cents": 62108
+  },
+  {
+    "job_id": "WK0192",
+    "contract_id": "CT000974",
+    "total_cents": 106278
+  },
+  {
+    "job_id": "WK0193",
+    "contract_id": "CT000958",
+    "total_cents": 110564
+  },
+  {
+    "job_id": "WK0194",
+    "contract_id": "CT000085",
+    "total_cents": 62034
+  },
+  {
+    "job_id": "WK0195",
+    "contract_id": "CT000915",
+    "total_cents": 67682
+  },
+  {
+    "job_id": "WK0196",
+    "contract_id": "CT000056",
+    "total_cents": 50359
+  },
+  {
+    "job_id": "WK0197",
+    "contract_id": "CT000918",
+    "total_cents": 90651
+  },
+  {
+    "job_id": "WK0198",
+    "contract_id": "CT000506",
+    "total_cents": 61013
+  },
+  {
+    "job_id": "WK0199",
+    "contract_id": "CT000939",
+    "total_cents": 49691
+  },
+  {
+    "job_id": "WK0200",
+    "contract_id": "CT001044",
+    "total_cents": 51198
+  },
+  {
+    "job_id": "WK0201",
+    "contract_id": "CT001006",
+    "total_cents": 128101
+  },
+  {
+    "job_id": "WK0202",
+    "contract_id": "CT001156",
+    "total_cents": 22142
+  },
+  {
+    "job_id": "WK0203",
+    "contract_id": "CT000104",
+    "total_cents": 59279
+  },
+  {
+    "job_id": "WK0204",
+    "contract_id": "CT000091",
+    "total_cents": 55249
+  },
+  {
+    "job_id": "WK0205",
+    "contract_id": "CT000986",
+    "total_cents": 89627
+  },
+  {
+    "job_id": "WK0206",
+    "contract_id": "CT000996",
+    "total_cents": 46408
+  },
+  {
+    "job_id": "WK0207",
+    "contract_id": "CT000467",
+    "total_cents": 63635
+  },
+  {
+    "job_id": "WK0208",
+    "contract_id": "CT000113",
+    "total_cents": 84499
+  },
+  {
+    "job_id": "WK0209",
+    "contract_id": "CT001019",
+    "total_cents": 121142
+  },
+  {
+    "job_id": "WK0210",
+    "contract_id": "CT001019",
+    "total_cents": 60877
+  },
+  {
+    "job_id": "WK0211",
+    "contract_id": "CT000503",
+    "total_cents": 80518
+  },
+  {
+    "job_id": "WK0212",
+    "contract_id": "CT000970",
+    "total_cents": 114647
+  },
+  {
+    "job_id": "WK0213",
+    "contract_id": "CT000504",
+    "total_cents": 39627
+  },
+  {
+    "job_id": "WK0214",
+    "contract_id": "CT000908",
+    "total_cents": 62540
+  },
+  {
+    "job_id": "WK0215",
+    "contract_id": "CT000928",
+    "total_cents": 24728
+  },
+  {
+    "job_id": "WK0216",
+    "contract_id": "CT000482",
+    "total_cents": 55774
+  },
+  {
+    "job_id": "WK0217",
+    "contract_id": "CT000118",
+    "total_cents": 89865
+  },
+  {
+    "job_id": "WK0218",
+    "contract_id": "CT000918",
+    "total_cents": 107771
+  },
+  {
+    "job_id": "WK0219",
+    "contract_id": "CT001003",
+    "total_cents": 65761
+  },
+  {
+    "job_id": "WK0220",
+    "contract_id": "CT000915",
+    "total_cents": 36270
+  },
+  {
+    "job_id": "WK0221",
+    "contract_id": "CT000939",
+    "total_cents": 21850
+  },
+  {
+    "job_id": "WK0222",
+    "contract_id": "CT000100",
+    "total_cents": 49838
+  },
+  {
+    "job_id": "WK0223",
+    "contract_id": "CT001010",
+    "total_cents": 60087
+  },
+  {
+    "job_id": "WK0224",
+    "contract_id": "CT000113",
+    "total_cents": 118839
+  },
+  {
+    "job_id": "WK0225",
+    "contract_id": "CT001029",
+    "total_cents": 39092
+  },
+  {
+    "job_id": "WK0226",
+    "contract_id": "CT000917",
+    "total_cents": 40295
+  },
+  {
+    "job_id": "WK0227",
+    "contract_id": "CT000467",
+    "total_cents": 59801
+  },
+  {
+    "job_id": "WK0228",
+    "contract_id": "CT000473",
+    "total_cents": 74129
+  },
+  {
+    "job_id": "WK0229",
+    "contract_id": "CT000118",
+    "total_cents": 34500
+  },
+  {
+    "job_id": "WK0230",
+    "contract_id": "CT000516",
+    "total_cents": 87775
+  },
+  {
+    "job_id": "WK0231",
+    "contract_id": "CT000967",
+    "total_cents": 24404
+  },
+  {
+    "job_id": "WK0232",
+    "contract_id": "CT001139",
+    "total_cents": 12000
+  },
+  {
+    "job_id": "WK0233",
+    "contract_id": "CT000453",
+    "total_cents": 117054
+  },
+  {
+    "job_id": "WK0234",
+    "contract_id": "CT000091",
+    "total_cents": 10500
+  },
+  {
+    "job_id": "WK0235",
+    "contract_id": "CT001140",
+    "total_cents": 54101
+  },
+  {
+    "job_id": "WK0236",
+    "contract_id": "CT000122",
+    "total_cents": 62963
+  },
+  {
+    "job_id": "WK0237",
+    "contract_id": "CT000951",
+    "total_cents": 84934
+  },
+  {
+    "job_id": "WK0238",
+    "contract_id": "CT000056",
+    "total_cents": 41471
+  },
+  {
+    "job_id": "WK0239",
+    "contract_id": "CT000074",
+    "total_cents": 41474
+  },
+  {
+    "job_id": "WK0240",
+    "contract_id": "CT000110",
+    "total_cents": 78857
+  },
+  {
+    "job_id": "WK0241",
+    "contract_id": "CT001153",
+    "total_cents": 36191
+  },
+  {
+    "job_id": "WK0242",
+    "contract_id": "CT001136",
+    "total_cents": 89441
+  },
+  {
+    "job_id": "WK0243",
+    "contract_id": "CT000100",
+    "total_cents": 47725
+  },
+  {
+    "job_id": "WK0244",
+    "contract_id": "CT000511",
+    "total_cents": 115875
+  },
+  {
+    "job_id": "WK0245",
+    "contract_id": "CT001153",
+    "total_cents": 59838
+  },
+  {
+    "job_id": "WK0246",
+    "contract_id": "CT000098",
+    "total_cents": 44863
+  },
+  {
+    "job_id": "WK0247",
+    "contract_id": "CT000506",
+    "total_cents": 64365
+  },
+  {
+    "job_id": "WK0248",
+    "contract_id": "CT001017",
+    "total_cents": 11500
+  },
+  {
+    "job_id": "WK0249",
+    "contract_id": "CT001003",
+    "total_cents": 37824
+  },
+  {
+    "job_id": "WK0250",
+    "contract_id": "CT000107",
+    "total_cents": 61301
+  },
+  {
+    "job_id": "WK0251",
+    "contract_id": "CT001123",
+    "total_cents": 20600
+  },
+  {
+    "job_id": "WK0252",
+    "contract_id": "CT000457",
+    "total_cents": 78820
+  },
+  {
+    "job_id": "WK0253",
+    "contract_id": "CT000107",
+    "total_cents": 44472
+  },
+  {
+    "job_id": "WK0254",
+    "contract_id": "CT000974",
+    "total_cents": 78012
+  },
+  {
+    "job_id": "WK0255",
+    "contract_id": "CT000967",
+    "total_cents": 55592
+  },
+  {
+    "job_id": "WK0256",
+    "contract_id": "CT000089",
+    "total_cents": 87016
+  },
+  {
+    "job_id": "WK0257",
+    "contract_id": "CT000509",
+    "total_cents": 78025
+  },
+  {
+    "job_id": "WK0258",
+    "contract_id": "CT000468",
+    "total_cents": 42311
+  },
+  {
+    "job_id": "WK0259",
+    "contract_id": "CT000953",
+    "total_cents": 22365
+  },
+  {
+    "job_id": "WK0260",
+    "contract_id": "CT001030",
+    "total_cents": 101113
+  },
+  {
+    "job_id": "WK0261",
+    "contract_id": "CT001179",
+    "total_cents": 116629
+  },
+  {
+    "job_id": "WK0262",
+    "contract_id": "CT001147",
+    "total_cents": 13500
+  },
+  {
+    "job_id": "WK0263",
+    "contract_id": "CT000479",
+    "total_cents": 49947
+  },
+  {
+    "job_id": "WK0264",
+    "contract_id": "CT000970",
+    "total_cents": 98242
+  },
+  {
+    "job_id": "WK0265",
+    "contract_id": "CT000965",
+    "total_cents": 95794
+  },
+  {
+    "job_id": "WK0266",
+    "contract_id": "CT001142",
+    "total_cents": 62061
+  },
+  {
+    "job_id": "WK0267",
+    "contract_id": "CT000454",
+    "total_cents": 54243
+  },
+  {
+    "job_id": "WK0268",
+    "contract_id": "CT001026",
+    "total_cents": 88882
+  },
+  {
+    "job_id": "WK0269",
+    "contract_id": "CT000479",
+    "total_cents": 28325
+  },
+  {
+    "job_id": "WK0270",
+    "contract_id": "CT000992",
+    "total_cents": 37940
+  },
+  {
+    "job_id": "WK0271",
+    "contract_id": "CT001120",
+    "total_cents": 63520
+  },
+  {
+    "job_id": "WK0272",
+    "contract_id": "CT001189",
+    "total_cents": 93250
+  },
+  {
+    "job_id": "WK0273",
+    "contract_id": "CT000982",
+    "total_cents": 55147
+  },
+  {
+    "job_id": "WK0274",
+    "contract_id": "CT001044",
+    "total_cents": 23232
+  },
+  {
+    "job_id": "WK0275",
+    "contract_id": "CT001006",
+    "total_cents": 124490
+  },
+  {
+    "job_id": "WK0276",
+    "contract_id": "CT000462",
+    "total_cents": 78298
+  },
+  {
+    "job_id": "WK0277",
+    "contract_id": "CT000972",
+    "total_cents": 24115
+  },
+  {
+    "job_id": "WK0278",
+    "contract_id": "CT000123",
+    "total_cents": 93581
+  },
+  {
+    "job_id": "WK0279",
+    "contract_id": "CT000113",
+    "total_cents": 108810
+  },
+  {
+    "job_id": "WK0280",
+    "contract_id": "CT001016",
+    "total_cents": 23744
+  },
+  {
+    "job_id": "WK0281",
+    "contract_id": "CT000110",
+    "total_cents": 94155
+  },
+  {
+    "job_id": "WK0282",
+    "contract_id": "CT000516",
+    "total_cents": 101246
+  },
+  {
+    "job_id": "WK0283",
+    "contract_id": "CT000085",
+    "total_cents": 50013
+  },
+  {
+    "job_id": "WK0284",
+    "contract_id": "CT001120",
+    "total_cents": 43816
+  },
+  {
+    "job_id": "WK0285",
+    "contract_id": "CT000129",
+    "total_cents": 112294
+  },
+  {
+    "job_id": "WK0286",
+    "contract_id": "CT000490",
+    "total_cents": 99609
+  },
+  {
+    "job_id": "WK0287",
+    "contract_id": "CT001135",
+    "total_cents": 40654
+  },
+  {
+    "job_id": "WK0288",
+    "contract_id": "CT001036",
+    "total_cents": 95992
+  }
+]

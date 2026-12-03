@@ -1,0 +1,84 @@
+{
+  "original_reason_hit": 238,
+  "replayed": {
+    "baseline": {
+      "wrong_issue": 180,
+      "total": 240
+    },
+    "multi_agent": {
+      "wrong_issue": 0,
+      "total": 240,
+      "reason_hit": 240
+    },
+    "controls": {
+      "baseline_false_block": 0,
+      "multi_agent_false_block": 0,
+      "total": 40
+    },
+    "by_kind": {
+      "NO_LANE": {
+        "total": 30,
+        "baseline_wrong": 0,
+        "system_wrong": 0
+      },
+      "RATE_EXPIRED": {
+        "total": 30,
+        "baseline_wrong": 30,
+        "system_wrong": 0
+      },
+      "TIER_AMBIGUOUS": {
+        "total": 30,
+        "baseline_wrong": 30,
+        "system_wrong": 0
+      },
+      "CLAUSE_MISSING": {
+        "total": 30,
+        "baseline_wrong": 0,
+        "system_wrong": 0
+      },
+      "STOCK_SHORT": {
+        "total": 30,
+        "baseline_wrong": 30,
+        "system_wrong": 0
+      },
+      "BIN_UNAVAILABLE": {
+        "total": 30,
+        "baseline_wrong": 30,
+        "system_wrong": 0
+      },
+      "CAPACITY_SHORT": {
+        "total": 30,
+        "baseline_wrong": 30,
+        "system_wrong": 0
+      },
+      "CUTOFF_MISSED": {
+        "total": 30,
+        "baseline_wrong": 30,
+        "system_wrong": 0
+      }
+    }
+  },
+  "details": [
+    {
+      "case_id": "EX00221",
+      "expected": "CUTOFF_MISSED",
+      "previous": "STOCK_SHORT",
+      "actual": "CUTOFF_MISSED",
+      "facts": [
+        "SKU0015 可用库存 0，需求 5",
+        "仓库截单时间 16 点，要求 12 点前发运，无法满足"
+      ]
+    },
+    {
+      "case_id": "EX00226",
+      "expected": "CUTOFF_MISSED",
+      "previous": "STOCK_SHORT",
+      "actual": "CUTOFF_MISSED",
+      "facts": [
+        "SKU0022 可用库存 0，需求 5",
+        "仓库截单时间 17 点，要求 13 点前发运，无法满足"
+      ]
+    }
+  ],
+  "rule": "硬性时间窗已冲突时，即使即时补足库存也无法满足时间要求，主因取截单，保留库存不足依据。"
+}

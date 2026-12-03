@@ -1,0 +1,7 @@
+.venv
+.wheels
+archive
+*.zip
+**/__pycache__
+data/generated/*.db
+data/eval/runs

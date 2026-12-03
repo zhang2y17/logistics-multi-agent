@@ -1,0 +1,1447 @@
+[
+  {
+    "warehouse_id": "WH-XA",
+    "name": "西安国际港务区一号仓",
+    "city": "西安",
+    "dock_slots": 18,
+    "cutoff_hour": 17,
+    "bins": [
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-重01",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 2.792
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-重02",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 2.806
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-重03",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 6.729
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-重04",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 3.927
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-重05",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 0.468
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-重06",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 3.683
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-重07",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 1.486
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-重08",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 0.607
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-重09",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 6.613
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-重10",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 8.737
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-重11",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 2.023
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-重12",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 8.718
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-重13",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 7.153
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-重14",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 1.914
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-重15",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 9.191
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-重16",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 3.911
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-轻17",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 15.254
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-轻18",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 6.589
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-轻19",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 1.563
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-轻20",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 4.64
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-轻21",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 11.004
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-轻22",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 2.021
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-轻23",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 14.117
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-轻24",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 15.562
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-轻25",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 5.64
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-轻26",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 7.122
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-轻27",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 9.971
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-轻28",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 12.297
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-轻29",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 5.563
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-轻30",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 10.223
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-轻31",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 4.877
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-轻32",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 10.062
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-地33",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 14.879
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-地34",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 3.415
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-地35",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 10.217
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-地36",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 18.587
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-地37",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 5.329
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-地38",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 13.084
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-地39",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 16.773
+      },
+      {
+        "warehouse_id": "WH-XA",
+        "bin_id": "WH-XA-地40",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 10.01
+      }
+    ]
+  },
+  {
+    "warehouse_id": "WH-XY",
+    "name": "咸阳秦都仓",
+    "city": "咸阳",
+    "dock_slots": 10,
+    "cutoff_hour": 16,
+    "bins": [
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-重01",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 1.652
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-重02",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 6.598
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-重03",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 1.873
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-重04",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 0.181
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-重05",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 3.914
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-重06",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 5.378
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-重07",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 3.187
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-重08",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 9.068
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-重09",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 5.6
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-重10",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 6.528
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-重11",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 9.74
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-重12",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 3.639
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-重13",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 4.311
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-重14",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 9.771
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-重15",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 0.724
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-重16",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 4.081
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-轻17",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 12.596
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-轻18",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 5.896
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-轻19",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 9.963
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-轻20",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 1.792
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-轻21",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 9.969
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-轻22",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 9.429
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-轻23",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 4.469
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-轻24",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 15.604
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-轻25",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 7.105
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-轻26",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 11.953
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-轻27",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 8.844
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-轻28",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 13.905
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-轻29",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 8.7
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-轻30",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 8.403
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-轻31",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 6.124
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-轻32",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 2.758
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-地33",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 16.044
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-地34",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 17.638
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-地35",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 5.672
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-地36",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 16.563
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-地37",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 24.434
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-地38",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 21.508
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-地39",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 19.419
+      },
+      {
+        "warehouse_id": "WH-XY",
+        "bin_id": "WH-XY-地40",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 22.886
+      }
+    ]
+  },
+  {
+    "warehouse_id": "WH-HZ",
+    "name": "汉中示范仓",
+    "city": "汉中",
+    "dock_slots": 8,
+    "cutoff_hour": 16,
+    "bins": [
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-重01",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 1.806
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-重02",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 6.298
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-重03",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 3.613
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-重04",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 4.965
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-重05",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 6.388
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-重06",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 4.954
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-重07",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 8.243
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-重08",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 8.237
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-重09",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 7.752
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-重10",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 4.65
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-重11",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 1.28
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-重12",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 1.059
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-重13",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 1.308
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-重14",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 9.351
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-重15",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 5.019
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-重16",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 5.24
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-轻17",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 8.362
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-轻18",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 15.781
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-轻19",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 7.788
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-轻20",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 1.884
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-轻21",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 10.985
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-轻22",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 5.855
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-轻23",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 14.306
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-轻24",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 0.219
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-轻25",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 4.362
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-轻26",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 8.782
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-轻27",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 9.932
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-轻28",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 13.211
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-轻29",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 7.647
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-轻30",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 11.524
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-轻31",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 13.76
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-轻32",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 13.201
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-地33",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 0.168
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-地34",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 8.343
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-地35",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 22.092
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-地36",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 4.69
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-地37",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 1.536
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-地38",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 14.693
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-地39",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 22.408
+      },
+      {
+        "warehouse_id": "WH-HZ",
+        "bin_id": "WH-HZ-地40",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 13.271
+      }
+    ]
+  },
+  {
+    "warehouse_id": "WH-YL",
+    "name": "榆林示范仓",
+    "city": "榆林",
+    "dock_slots": 8,
+    "cutoff_hour": 16,
+    "bins": [
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-重01",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 4.278
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-重02",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 2.555
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-重03",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 1.734
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-重04",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 1.358
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-重05",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 6.716
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-重06",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 2.873
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-重07",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 8.568
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-重08",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 6.256
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-重09",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 4.311
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-重10",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 2.579
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-重11",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 3.138
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-重12",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 7.77
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-重13",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 1.585
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-重14",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 4.868
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-重15",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 9.166
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-重16",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 1.935
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-轻17",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 10.748
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-轻18",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 12.913
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-轻19",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 14.122
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-轻20",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 9.146
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-轻21",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 1.312
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-轻22",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 3.315
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-轻23",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 5.019
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-轻24",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 15.186
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-轻25",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 3.058
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-轻26",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 11.042
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-轻27",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 11.182
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-轻28",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 10.8
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-轻29",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 8.24
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-轻30",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 11.171
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-轻31",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 9.373
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-轻32",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 3.821
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-地33",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 21.37
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-地34",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 21.577
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-地35",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 11.915
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-地36",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 4.38
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-地37",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 1.911
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-地38",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 13.176
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-地39",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 0.742
+      },
+      {
+        "warehouse_id": "WH-YL",
+        "bin_id": "WH-YL-地40",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 3.103
+      }
+    ]
+  },
+  {
+    "warehouse_id": "WH-BJ",
+    "name": "宝鸡陈仓仓",
+    "city": "宝鸡",
+    "dock_slots": 8,
+    "cutoff_hour": 15,
+    "bins": [
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-重01",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 3.31
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-重02",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 1.429
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-重03",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 2.941
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-重04",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 8.955
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-重05",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 2.393
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-重06",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 9.328
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-重07",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 6.777
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-重08",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 5.08
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-重09",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 0.504
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-重10",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 5.438
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-重11",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 6.79
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-重12",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 3.3
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-重13",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 7.669
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-重14",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 2.042
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-重15",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 8.719
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-重16",
+        "bin_type": "重型货架",
+        "capacity_m3": 12.0,
+        "used_m3": 8.27
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-轻17",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 15.035
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-轻18",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 10.331
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-轻19",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 4.328
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-轻20",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 7.134
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-轻21",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 1.13
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-轻22",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 4.773
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-轻23",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 11.709
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-轻24",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 4.321
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-轻25",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 3.883
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-轻26",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 6.204
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-轻27",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 13.965
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-轻28",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 14.582
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-轻29",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 6.431
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-轻30",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 8.744
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-轻31",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 7.608
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-轻32",
+        "bin_type": "轻型货架",
+        "capacity_m3": 20.0,
+        "used_m3": 6.784
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-地33",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 3.242
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-地34",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 8.223
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-地35",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 17.138
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-地36",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 17.558
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-地37",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 1.351
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-地38",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 6.503
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-地39",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 7.511
+      },
+      {
+        "warehouse_id": "WH-BJ",
+        "bin_id": "WH-BJ-地40",
+        "bin_type": "地堆",
+        "capacity_m3": 30.0,
+        "used_m3": 9.342
+      }
+    ]
+  }
+]

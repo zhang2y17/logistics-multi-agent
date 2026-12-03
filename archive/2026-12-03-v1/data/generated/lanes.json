@@ -1,0 +1,1542 @@
+[
+  {
+    "lane_id": "L0001",
+    "origin": "临汾",
+    "destination": "商洛",
+    "distance_km": 286,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0002",
+    "origin": "临汾",
+    "destination": "太原",
+    "distance_km": 218,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0003",
+    "origin": "临汾",
+    "destination": "安康",
+    "distance_km": 442,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0004",
+    "origin": "临汾",
+    "destination": "宝鸡",
+    "distance_km": 434,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0005",
+    "origin": "临汾",
+    "destination": "延安",
+    "distance_km": 190,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0006",
+    "origin": "临汾",
+    "destination": "榆林",
+    "distance_km": 291,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0007",
+    "origin": "临汾",
+    "destination": "西安",
+    "distance_km": 304,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0008",
+    "origin": "临汾",
+    "destination": "运城",
+    "distance_km": 127,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0009",
+    "origin": "临汾",
+    "destination": "郑州",
+    "distance_km": 242,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0010",
+    "origin": "临汾",
+    "destination": "重庆",
+    "distance_km": 861,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0011",
+    "origin": "临汾",
+    "destination": "银川",
+    "distance_km": 538,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0012",
+    "origin": "兰州",
+    "destination": "天水",
+    "distance_km": 238,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0013",
+    "origin": "兰州",
+    "destination": "太原",
+    "distance_km": 800,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0014",
+    "origin": "兰州",
+    "destination": "宝鸡",
+    "distance_km": 362,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0015",
+    "origin": "兰州",
+    "destination": "延安",
+    "distance_km": 510,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0016",
+    "origin": "兰州",
+    "destination": "成都",
+    "distance_km": 611,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0017",
+    "origin": "兰州",
+    "destination": "郑州",
+    "distance_km": 899,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0018",
+    "origin": "兰州",
+    "destination": "银川",
+    "distance_km": 343,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0019",
+    "origin": "咸阳",
+    "destination": "太原",
+    "distance_km": 523,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0020",
+    "origin": "咸阳",
+    "destination": "安康",
+    "distance_km": 185,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0021",
+    "origin": "咸阳",
+    "destination": "宝鸡",
+    "distance_km": 135,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0022",
+    "origin": "咸阳",
+    "destination": "平凉",
+    "distance_km": 229,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0023",
+    "origin": "咸阳",
+    "destination": "广元",
+    "distance_km": 339,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0024",
+    "origin": "咸阳",
+    "destination": "延安",
+    "distance_km": 261,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0025",
+    "origin": "咸阳",
+    "destination": "榆林",
+    "distance_km": 449,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0026",
+    "origin": "咸阳",
+    "destination": "汉中",
+    "distance_km": 210,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0027",
+    "origin": "咸阳",
+    "destination": "重庆",
+    "distance_km": 568,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0028",
+    "origin": "咸阳",
+    "destination": "铜川",
+    "distance_km": 67,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0029",
+    "origin": "咸阳",
+    "destination": "银川",
+    "distance_km": 513,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0030",
+    "origin": "商洛",
+    "destination": "临汾",
+    "distance_km": 286,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0031",
+    "origin": "商洛",
+    "destination": "兰州",
+    "distance_km": 607,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0032",
+    "origin": "商洛",
+    "destination": "太原",
+    "distance_km": 503,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0033",
+    "origin": "商洛",
+    "destination": "安康",
+    "distance_km": 156,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0034",
+    "origin": "商洛",
+    "destination": "宝鸡",
+    "distance_km": 255,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0035",
+    "origin": "商洛",
+    "destination": "平凉",
+    "distance_km": 351,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0036",
+    "origin": "商洛",
+    "destination": "西安",
+    "distance_km": 106,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0037",
+    "origin": "商洛",
+    "destination": "银川",
+    "distance_km": 612,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0038",
+    "origin": "天水",
+    "destination": "咸阳",
+    "distance_km": 275,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0039",
+    "origin": "天水",
+    "destination": "太原",
+    "distance_km": 713,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0040",
+    "origin": "天水",
+    "destination": "宝鸡",
+    "distance_km": 141,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0041",
+    "origin": "天水",
+    "destination": "平凉",
+    "distance_km": 138,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0042",
+    "origin": "天水",
+    "destination": "庆阳",
+    "distance_km": 215,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0043",
+    "origin": "天水",
+    "destination": "榆林",
+    "distance_km": 546,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0044",
+    "origin": "天水",
+    "destination": "渭南",
+    "distance_km": 347,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0045",
+    "origin": "天水",
+    "destination": "西安",
+    "distance_km": 296,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0046",
+    "origin": "天水",
+    "destination": "郑州",
+    "distance_km": 723,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0047",
+    "origin": "太原",
+    "destination": "咸阳",
+    "distance_km": 523,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0048",
+    "origin": "太原",
+    "destination": "天水",
+    "distance_km": 713,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0049",
+    "origin": "太原",
+    "destination": "宝鸡",
+    "distance_km": 616,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0050",
+    "origin": "太原",
+    "destination": "延安",
+    "distance_km": 306,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0051",
+    "origin": "太原",
+    "destination": "榆林",
+    "distance_km": 251,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0052",
+    "origin": "太原",
+    "destination": "郑州",
+    "distance_km": 361,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0053",
+    "origin": "太原",
+    "destination": "重庆",
+    "distance_km": 1077,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0054",
+    "origin": "太原",
+    "destination": "铜川",
+    "distance_km": 462,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0055",
+    "origin": "太原",
+    "destination": "银川",
+    "distance_km": 556,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0056",
+    "origin": "安康",
+    "destination": "临汾",
+    "distance_km": 442,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0057",
+    "origin": "安康",
+    "destination": "兰州",
+    "distance_km": 607,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0058",
+    "origin": "安康",
+    "destination": "商洛",
+    "distance_km": 156,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0059",
+    "origin": "安康",
+    "destination": "天水",
+    "distance_km": 372,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0060",
+    "origin": "安康",
+    "destination": "平凉",
+    "distance_km": 384,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0061",
+    "origin": "安康",
+    "destination": "广元",
+    "distance_km": 300,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0062",
+    "origin": "安康",
+    "destination": "榆林",
+    "distance_km": 626,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0063",
+    "origin": "安康",
+    "destination": "渭南",
+    "distance_km": 207,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0064",
+    "origin": "安康",
+    "destination": "运城",
+    "distance_km": 318,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0065",
+    "origin": "安康",
+    "destination": "重庆",
+    "distance_km": 420,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0066",
+    "origin": "宝鸡",
+    "destination": "兰州",
+    "distance_km": 362,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0067",
+    "origin": "宝鸡",
+    "destination": "咸阳",
+    "distance_km": 135,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0068",
+    "origin": "宝鸡",
+    "destination": "太原",
+    "distance_km": 616,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0069",
+    "origin": "宝鸡",
+    "destination": "平凉",
+    "distance_km": 141,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0070",
+    "origin": "宝鸡",
+    "destination": "汉中",
+    "distance_km": 145,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0071",
+    "origin": "宝鸡",
+    "destination": "渭南",
+    "distance_km": 209,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0072",
+    "origin": "宝鸡",
+    "destination": "运城",
+    "distance_km": 352,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0073",
+    "origin": "平凉",
+    "destination": "临汾",
+    "distance_km": 440,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0074",
+    "origin": "平凉",
+    "destination": "兰州",
+    "distance_km": 263,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0075",
+    "origin": "平凉",
+    "destination": "咸阳",
+    "distance_km": 229,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0076",
+    "origin": "平凉",
+    "destination": "太原",
+    "distance_km": 583,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0077",
+    "origin": "平凉",
+    "destination": "安康",
+    "distance_km": 384,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0078",
+    "origin": "平凉",
+    "destination": "宝鸡",
+    "distance_km": 141,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0079",
+    "origin": "平凉",
+    "destination": "广元",
+    "distance_km": 354,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0080",
+    "origin": "平凉",
+    "destination": "成都",
+    "distance_km": 604,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0081",
+    "origin": "平凉",
+    "destination": "榆林",
+    "distance_km": 408,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0082",
+    "origin": "平凉",
+    "destination": "渭南",
+    "distance_km": 282,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0083",
+    "origin": "平凉",
+    "destination": "西安",
+    "distance_km": 245,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0084",
+    "origin": "平凉",
+    "destination": "运城",
+    "distance_km": 396,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0085",
+    "origin": "平凉",
+    "destination": "郑州",
+    "distance_km": 637,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0086",
+    "origin": "平凉",
+    "destination": "重庆",
+    "distance_km": 665,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0087",
+    "origin": "广元",
+    "destination": "临汾",
+    "distance_km": 661,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0088",
+    "origin": "广元",
+    "destination": "商洛",
+    "distance_km": 413,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0089",
+    "origin": "广元",
+    "destination": "太原",
+    "distance_km": 858,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0090",
+    "origin": "广元",
+    "destination": "平凉",
+    "distance_km": 354,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0091",
+    "origin": "广元",
+    "destination": "成都",
+    "distance_km": 267,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0092",
+    "origin": "广元",
+    "destination": "榆林",
+    "distance_km": 740,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0093",
+    "origin": "广元",
+    "destination": "西安",
+    "distance_km": 357,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0094",
+    "origin": "广元",
+    "destination": "运城",
+    "distance_km": 557,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0095",
+    "origin": "广元",
+    "destination": "郑州",
+    "distance_km": 765,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0096",
+    "origin": "广元",
+    "destination": "铜川",
+    "distance_km": 397,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0097",
+    "origin": "庆阳",
+    "destination": "兰州",
+    "distance_km": 345,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0098",
+    "origin": "庆阳",
+    "destination": "咸阳",
+    "distance_km": 181,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0099",
+    "origin": "庆阳",
+    "destination": "商洛",
+    "distance_km": 293,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0100",
+    "origin": "庆阳",
+    "destination": "天水",
+    "distance_km": 215,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0101",
+    "origin": "庆阳",
+    "destination": "太原",
+    "distance_km": 499,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0102",
+    "origin": "庆阳",
+    "destination": "安康",
+    "distance_km": 360,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0103",
+    "origin": "庆阳",
+    "destination": "宝鸡",
+    "distance_km": 154,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0104",
+    "origin": "庆阳",
+    "destination": "平凉",
+    "distance_km": 89,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0105",
+    "origin": "庆阳",
+    "destination": "广元",
+    "distance_km": 400,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0106",
+    "origin": "庆阳",
+    "destination": "延安",
+    "distance_km": 192,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0107",
+    "origin": "庆阳",
+    "destination": "成都",
+    "distance_km": 661,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0108",
+    "origin": "庆阳",
+    "destination": "郑州",
+    "distance_km": 554,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0109",
+    "origin": "庆阳",
+    "destination": "重庆",
+    "distance_km": 691,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0110",
+    "origin": "庆阳",
+    "destination": "铜川",
+    "distance_km": 149,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0111",
+    "origin": "延安",
+    "destination": "咸阳",
+    "distance_km": 261,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0112",
+    "origin": "延安",
+    "destination": "安康",
+    "distance_km": 436,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0113",
+    "origin": "延安",
+    "destination": "广元",
+    "distance_km": 570,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0114",
+    "origin": "延安",
+    "destination": "庆阳",
+    "distance_km": 192,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0115",
+    "origin": "延安",
+    "destination": "汉中",
+    "distance_km": 451,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0116",
+    "origin": "延安",
+    "destination": "运城",
+    "distance_km": 221,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0117",
+    "origin": "延安",
+    "destination": "郑州",
+    "distance_km": 426,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0118",
+    "origin": "延安",
+    "destination": "铜川",
+    "distance_km": 194,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0119",
+    "origin": "成都",
+    "destination": "兰州",
+    "distance_km": 611,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0120",
+    "origin": "成都",
+    "destination": "商洛",
+    "distance_km": 663,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0121",
+    "origin": "成都",
+    "destination": "天水",
+    "distance_km": 472,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0122",
+    "origin": "成都",
+    "destination": "平凉",
+    "distance_km": 604,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0123",
+    "origin": "成都",
+    "destination": "庆阳",
+    "distance_km": 661,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0124",
+    "origin": "成都",
+    "destination": "延安",
+    "distance_km": 836,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0125",
+    "origin": "成都",
+    "destination": "渭南",
+    "distance_km": 671,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0126",
+    "origin": "成都",
+    "destination": "郑州",
+    "distance_km": 1007,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0127",
+    "origin": "成都",
+    "destination": "铜川",
+    "distance_km": 663,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0128",
+    "origin": "榆林",
+    "destination": "临汾",
+    "distance_km": 291,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0129",
+    "origin": "榆林",
+    "destination": "商洛",
+    "distance_km": 492,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0130",
+    "origin": "榆林",
+    "destination": "宝鸡",
+    "distance_km": 490,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0131",
+    "origin": "榆林",
+    "destination": "广元",
+    "distance_km": 740,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0132",
+    "origin": "榆林",
+    "destination": "庆阳",
+    "distance_km": 341,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0133",
+    "origin": "榆林",
+    "destination": "延安",
+    "distance_km": 190,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0134",
+    "origin": "榆林",
+    "destination": "成都",
+    "distance_km": 1002,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0135",
+    "origin": "榆林",
+    "destination": "汉中",
+    "distance_km": 630,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0136",
+    "origin": "榆林",
+    "destination": "渭南",
+    "distance_km": 421,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0137",
+    "origin": "榆林",
+    "destination": "西安",
+    "distance_km": 444,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0138",
+    "origin": "榆林",
+    "destination": "运城",
+    "distance_km": 380,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0139",
+    "origin": "榆林",
+    "destination": "重庆",
+    "distance_km": 1013,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0140",
+    "origin": "榆林",
+    "destination": "银川",
+    "distance_km": 306,
+    "region": "陕北"
+  },
+  {
+    "lane_id": "L0141",
+    "origin": "汉中",
+    "destination": "临汾",
+    "distance_km": 531,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0142",
+    "origin": "汉中",
+    "destination": "兰州",
+    "distance_km": 443,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0143",
+    "origin": "汉中",
+    "destination": "商洛",
+    "distance_km": 285,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0144",
+    "origin": "汉中",
+    "destination": "平凉",
+    "distance_km": 277,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0145",
+    "origin": "汉中",
+    "destination": "广元",
+    "distance_km": 131,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0146",
+    "origin": "汉中",
+    "destination": "庆阳",
+    "distance_km": 299,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0147",
+    "origin": "汉中",
+    "destination": "榆林",
+    "distance_km": 630,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0148",
+    "origin": "汉中",
+    "destination": "渭南",
+    "distance_km": 280,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0149",
+    "origin": "汉中",
+    "destination": "西安",
+    "distance_km": 227,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0150",
+    "origin": "汉中",
+    "destination": "重庆",
+    "distance_km": 392,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0151",
+    "origin": "汉中",
+    "destination": "铜川",
+    "distance_km": 270,
+    "region": "陕南"
+  },
+  {
+    "lane_id": "L0152",
+    "origin": "渭南",
+    "destination": "兰州",
+    "distance_km": 544,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0153",
+    "origin": "渭南",
+    "destination": "咸阳",
+    "distance_km": 76,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0154",
+    "origin": "渭南",
+    "destination": "太原",
+    "distance_km": 464,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0155",
+    "origin": "渭南",
+    "destination": "安康",
+    "distance_km": 207,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0156",
+    "origin": "渭南",
+    "destination": "宝鸡",
+    "distance_km": 209,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0157",
+    "origin": "渭南",
+    "destination": "庆阳",
+    "distance_km": 217,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0158",
+    "origin": "渭南",
+    "destination": "成都",
+    "distance_km": 671,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0159",
+    "origin": "渭南",
+    "destination": "西安",
+    "distance_km": 55,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0160",
+    "origin": "渭南",
+    "destination": "郑州",
+    "distance_km": 378,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0161",
+    "origin": "渭南",
+    "destination": "铜川",
+    "distance_km": 68,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0162",
+    "origin": "西安",
+    "destination": "临汾",
+    "distance_km": 304,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0163",
+    "origin": "西安",
+    "destination": "兰州",
+    "distance_km": 502,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0164",
+    "origin": "西安",
+    "destination": "商洛",
+    "distance_km": 106,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0165",
+    "origin": "西安",
+    "destination": "安康",
+    "distance_km": 184,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0166",
+    "origin": "西安",
+    "destination": "宝鸡",
+    "distance_km": 156,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0167",
+    "origin": "西安",
+    "destination": "平凉",
+    "distance_km": 245,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0168",
+    "origin": "西安",
+    "destination": "广元",
+    "distance_km": 357,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0169",
+    "origin": "西安",
+    "destination": "渭南",
+    "distance_km": 55,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0170",
+    "origin": "西安",
+    "destination": "重庆",
+    "distance_km": 577,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0171",
+    "origin": "西安",
+    "destination": "银川",
+    "distance_km": 521,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0172",
+    "origin": "运城",
+    "destination": "兰州",
+    "distance_km": 659,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0173",
+    "origin": "运城",
+    "destination": "咸阳",
+    "distance_km": 224,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0174",
+    "origin": "运城",
+    "destination": "商洛",
+    "distance_km": 162,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0175",
+    "origin": "运城",
+    "destination": "宝鸡",
+    "distance_km": 352,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0176",
+    "origin": "运城",
+    "destination": "平凉",
+    "distance_km": 396,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0177",
+    "origin": "运城",
+    "destination": "广元",
+    "distance_km": 557,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0178",
+    "origin": "运城",
+    "destination": "庆阳",
+    "distance_km": 314,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0179",
+    "origin": "运城",
+    "destination": "成都",
+    "distance_km": 815,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0180",
+    "origin": "运城",
+    "destination": "榆林",
+    "distance_km": 380,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0181",
+    "origin": "运城",
+    "destination": "郑州",
+    "distance_km": 241,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0182",
+    "origin": "运城",
+    "destination": "铜川",
+    "distance_km": 188,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0183",
+    "origin": "运城",
+    "destination": "银川",
+    "distance_km": 573,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0184",
+    "origin": "郑州",
+    "destination": "商洛",
+    "distance_km": 352,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0185",
+    "origin": "郑州",
+    "destination": "天水",
+    "distance_km": 723,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0186",
+    "origin": "郑州",
+    "destination": "安康",
+    "distance_km": 483,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0187",
+    "origin": "郑州",
+    "destination": "广元",
+    "distance_km": 765,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0188",
+    "origin": "郑州",
+    "destination": "庆阳",
+    "distance_km": 554,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0189",
+    "origin": "郑州",
+    "destination": "榆林",
+    "distance_km": 525,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0190",
+    "origin": "郑州",
+    "destination": "铜川",
+    "distance_km": 428,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0191",
+    "origin": "郑州",
+    "destination": "银川",
+    "distance_km": 780,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0192",
+    "origin": "重庆",
+    "destination": "兰州",
+    "distance_km": 766,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0193",
+    "origin": "重庆",
+    "destination": "天水",
+    "distance_km": 563,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0194",
+    "origin": "重庆",
+    "destination": "太原",
+    "distance_km": 1077,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0195",
+    "origin": "重庆",
+    "destination": "安康",
+    "distance_km": 420,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0196",
+    "origin": "重庆",
+    "destination": "宝鸡",
+    "distance_km": 538,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0197",
+    "origin": "重庆",
+    "destination": "广元",
+    "distance_km": 326,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0198",
+    "origin": "重庆",
+    "destination": "成都",
+    "distance_km": 264,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0199",
+    "origin": "重庆",
+    "destination": "榆林",
+    "distance_km": 1013,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0200",
+    "origin": "重庆",
+    "destination": "渭南",
+    "distance_km": 616,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0201",
+    "origin": "重庆",
+    "destination": "运城",
+    "distance_km": 737,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0202",
+    "origin": "铜川",
+    "destination": "商洛",
+    "distance_km": 146,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0203",
+    "origin": "铜川",
+    "destination": "宝鸡",
+    "distance_km": 167,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0204",
+    "origin": "铜川",
+    "destination": "庆阳",
+    "distance_km": 149,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0205",
+    "origin": "铜川",
+    "destination": "成都",
+    "distance_km": 663,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0206",
+    "origin": "铜川",
+    "destination": "榆林",
+    "distance_km": 383,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0207",
+    "origin": "铜川",
+    "destination": "汉中",
+    "distance_km": 270,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0208",
+    "origin": "铜川",
+    "destination": "渭南",
+    "distance_km": 68,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0209",
+    "origin": "铜川",
+    "destination": "郑州",
+    "distance_km": 428,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0210",
+    "origin": "铜川",
+    "destination": "重庆",
+    "distance_km": 634,
+    "region": "关中"
+  },
+  {
+    "lane_id": "L0211",
+    "origin": "银川",
+    "destination": "临汾",
+    "distance_km": 538,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0212",
+    "origin": "银川",
+    "destination": "天水",
+    "distance_km": 437,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0213",
+    "origin": "银川",
+    "destination": "宝鸡",
+    "distance_km": 467,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0214",
+    "origin": "银川",
+    "destination": "庆阳",
+    "distance_km": 333,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0215",
+    "origin": "银川",
+    "destination": "延安",
+    "distance_km": 357,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0216",
+    "origin": "银川",
+    "destination": "成都",
+    "distance_km": 902,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0217",
+    "origin": "银川",
+    "destination": "榆林",
+    "distance_km": 306,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0218",
+    "origin": "银川",
+    "destination": "渭南",
+    "distance_km": 531,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0219",
+    "origin": "银川",
+    "destination": "运城",
+    "distance_km": 573,
+    "region": "省外"
+  },
+  {
+    "lane_id": "L0220",
+    "origin": "银川",
+    "destination": "郑州",
+    "distance_km": 780,
+    "region": "省外"
+  }
+]

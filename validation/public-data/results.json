@@ -1,0 +1,1139 @@
+{
+  "run_at": "2026-12-03T17:35:59.807818+08:00",
+  "python": "3.10.21",
+  "langgraph": "1.1.6",
+  "mode": "rules / localhost HTTP / SQLite in memory / PyOxigraph",
+  "public_product_specs": [
+    {
+      "name": "BILLY",
+      "article": "002.638.50",
+      "sku": "SKU9901",
+      "cm": [
+        206,
+        30,
+        13
+      ],
+      "kg": "36.85",
+      "url": "https://www.ikea.com/nl/en/p/billy-bookcase-white-00263850/"
+    },
+    {
+      "name": "LACK",
+      "article": "304.499.08",
+      "sku": "SKU9902",
+      "cm": [
+        75,
+        55,
+        5
+      ],
+      "kg": "3.59",
+      "url": "https://www.ikea.com/ie/en/p/lack-side-table-white-30449908/"
+    }
+  ],
+  "public_shipments": [
+    {
+      "origin": "商洛",
+      "destination": "西安",
+      "cargo": "蔬菜",
+      "day": "2022-01-04",
+      "weight": "7500公斤",
+      "kg": 7500,
+      "url": "https://news.youth.cn/hotnews_41880/202201/t20220117_13393241.htm"
+    },
+    {
+      "origin": "汉中",
+      "destination": "西安",
+      "cargo": "蔬菜和生活物资",
+      "day": "2022-01-05",
+      "weight": "25吨",
+      "kg": 25000,
+      "url": "https://acftu.people.com.cn/n1/2022/0110/c67502-32327652.html"
+    }
+  ],
+  "normalization": "县区归入地级市，发运日期格式化为 ISO，两种重量表达等值。测试文本依据公开事实改写。",
+  "assumptions": "家具用宝鸡至临汾示范线路、2026-12-05、每款测试库存10件、示范合同和运力。尺寸单位厘米，重量为单包毛重。运费是测试输出。",
+  "input_sha256": {
+    "capacity.json": "556cd8920d56379766bd482931765a009f0f4077e8544146bfeb5c335556bc53",
+    "carriers.json": "a37774b0a4ebba9d200bdff2f1ff80895754169648f219b6d037d6c461fce0ef",
+    "cities.json": "f88a2e20113a3d10611e2c00f28c544c0d2ad2b21e36c9939996fec2bb52c89b",
+    "cycle_counts.json": "b8ac0036e4e2861535ac3a4c19960ab7c8c03b4a17cce0d18efa20e27bf87d8d",
+    "devices.json": "15d4e77adae3f5311514e83669b023dca0772bb4b079262d0b569df5e2f92164",
+    "drafts.json": "4e5abde20a2f536b960574fa4c8e7068ade2b925cf9a237059af054542d415a9",
+    "inventory.json": "0ecc88eead28c27352c59f9879867b226663518dd55cd87d27657f06167b7683",
+    "inventory_holds.json": "4e8d7781e87ffe35b932143d59367a596016001d078f6761714e4ddd1aaf1324",
+    "lanes.json": "69356596896071f77ee6dbac66186e928981ac18fa0bf7e3aa5f6c8e6b6c843c",
+    "meta.json": "4d62e8f4be55b9ec30c503fa522e43746fc46bbda49b78674eb61390e3a8fb06",
+    "picking_routes.json": "ffafba5cda7af443eb71f4e90673308c77e9157cc078fe12ff6ef52fcb14ec29",
+    "production_plans.json": "35eddb0f517bdb68d264daf4efee0f1d8afc7c410befb8ed070f76edae3dd6e5",
+    "purchase_orders.json": "c16ea77fd4f4d8e5af32ed52e472c3abf52f4fd9221bc599f2959db5700f9647",
+    "rate_cards.json": "10cd5764db9258d44e8c0a965b87bd628a10f634011ea82aac530ba7cad1de4c",
+    "replenishments.json": "d98baba56be486d5efbfaf01fc1f12dd19fd5928d91123d6bdd3d9cfe233e288",
+    "skus.json": "dfe151527cfc073ce99c84813080a6a6950a1bb6430c10bb09c8eca2ee56c13c",
+    "warehouses.json": "03505e6cc3c0bce4806c82ae3c80c91baa0c4b5161c84199924da908ba5b1b5c",
+    "work_orders.json": "6122415b3ff89b40954d409979dda4de00ff701ee8956c3aae814b6585558eca"
+  },
+  "cases": [
+    {
+      "case": "商洛-7500公斤",
+      "input": {
+        "text": "商洛到西安，蔬菜，7500公斤，发运日期 2022-01-04"
+      },
+      "http_status": 200,
+      "decision": "block",
+      "reason": "TIER_AMBIGUOUS",
+      "expected_decision": "block",
+      "cents": null,
+      "contract": null,
+      "contract_version": null,
+      "breakdown": null,
+      "proposal": {
+        "status": "待确认",
+        "text": "待确认。\n请核对：体积未确认，计费重量可能跨档，暂不出整票金额\n核验依据：尚无可引用的业务记录",
+        "evidence": [],
+        "prompt_version": "proposal/v1",
+        "mode": "rules",
+        "warning": null
+      },
+      "intake": {
+        "parsed": {
+          "inquiry_id": "unknown",
+          "origin": "商洛",
+          "destination": "西安",
+          "weight_kg": 7500.0,
+          "volume_m3": null,
+          "pieces": 1,
+          "pickup": null,
+          "delivery": null,
+          "upstairs": false,
+          "floor": 0,
+          "insured": false,
+          "declared_value": 0.0,
+          "quote_date": "2022-01-04",
+          "preferred": "none"
+        },
+        "missing": [
+          "volume_m3",
+          "pickup",
+          "delivery"
+        ],
+        "evidence": [
+          "询价 unknown",
+          "明确字段 destination,inquiry_id,origin,quote_date,weight_kg"
+        ],
+        "model_mode": "rules"
+      },
+      "review": {
+        "role": "review",
+        "reason": "TIER_AMBIGUOUS",
+        "findings": [
+          "上游已拦截"
+        ],
+        "evidence": []
+      },
+      "evidence": [],
+      "warnings": [
+        "体积未确认，计费重量可能跨档，暂不出整票金额"
+      ],
+      "checks": {
+        "no_promise": true,
+        "route": true,
+        "weight": true
+      }
+    },
+    {
+      "case": "商洛-7.5吨",
+      "input": {
+        "text": "商洛到西安，蔬菜，7.5吨，发运日期 2022-01-04"
+      },
+      "http_status": 200,
+      "decision": "block",
+      "reason": "CLAUSE_MISSING",
+      "expected_decision": "block",
+      "cents": null,
+      "contract": null,
+      "contract_version": null,
+      "breakdown": null,
+      "proposal": {
+        "status": "待确认",
+        "text": "待确认。\n请核对：请核对询价起讫地、重量、体积、日期及服务条款。\n核验依据：尚无可引用的业务记录",
+        "evidence": [],
+        "prompt_version": "proposal/v1",
+        "mode": "rules",
+        "warning": null
+      },
+      "intake": {
+        "parsed": {
+          "origin": "商洛",
+          "destination": "西安",
+          "quote_date": "2022-01-04",
+          "inquiry_id": "unknown"
+        },
+        "missing": [
+          "weight_kg",
+          "volume_m3",
+          "pickup",
+          "delivery"
+        ],
+        "evidence": [
+          "询价 unknown",
+          "明确字段 destination,inquiry_id,origin,quote_date"
+        ],
+        "model_mode": "rules"
+      },
+      "review": {
+        "role": "review",
+        "reason": "CLAUSE_MISSING",
+        "findings": [
+          "上游已拦截"
+        ],
+        "evidence": []
+      },
+      "evidence": [],
+      "warnings": [
+        "请核对询价起讫地、重量、体积、日期及服务条款。"
+      ],
+      "checks": {
+        "no_promise": true,
+        "route": true,
+        "weight": false
+      }
+    },
+    {
+      "case": "汉中-25吨",
+      "input": {
+        "text": "汉中到西安，蔬菜和生活物资，25吨，发运日期 2022-01-05"
+      },
+      "http_status": 200,
+      "decision": "block",
+      "reason": "CLAUSE_MISSING",
+      "expected_decision": "block",
+      "cents": null,
+      "contract": null,
+      "contract_version": null,
+      "breakdown": null,
+      "proposal": {
+        "status": "待确认",
+        "text": "待确认。\n请核对：请核对询价起讫地、重量、体积、日期及服务条款。\n核验依据：尚无可引用的业务记录",
+        "evidence": [],
+        "prompt_version": "proposal/v1",
+        "mode": "rules",
+        "warning": null
+      },
+      "intake": {
+        "parsed": {
+          "origin": "汉中",
+          "destination": "西安",
+          "quote_date": "2022-01-05",
+          "inquiry_id": "unknown"
+        },
+        "missing": [
+          "weight_kg",
+          "volume_m3",
+          "pickup",
+          "delivery"
+        ],
+        "evidence": [
+          "询价 unknown",
+          "明确字段 destination,inquiry_id,origin,quote_date"
+        ],
+        "model_mode": "rules"
+      },
+      "review": {
+        "role": "review",
+        "reason": "CLAUSE_MISSING",
+        "findings": [
+          "上游已拦截"
+        ],
+        "evidence": []
+      },
+      "evidence": [],
+      "warnings": [
+        "请核对询价起讫地、重量、体积、日期及服务条款。"
+      ],
+      "checks": {
+        "no_promise": true,
+        "route": true,
+        "weight": false
+      }
+    },
+    {
+      "case": "汉中-25000公斤",
+      "input": {
+        "text": "汉中到西安，蔬菜和生活物资，25000公斤，发运日期 2022-01-05"
+      },
+      "http_status": 200,
+      "decision": "block",
+      "reason": "TIER_AMBIGUOUS",
+      "expected_decision": "block",
+      "cents": null,
+      "contract": null,
+      "contract_version": null,
+      "breakdown": null,
+      "proposal": {
+        "status": "待确认",
+        "text": "待确认。\n请核对：体积未确认，计费重量可能跨档，暂不出整票金额\n核验依据：尚无可引用的业务记录",
+        "evidence": [],
+        "prompt_version": "proposal/v1",
+        "mode": "rules",
+        "warning": null
+      },
+      "intake": {
+        "parsed": {
+          "inquiry_id": "unknown",
+          "origin": "汉中",
+          "destination": "西安",
+          "weight_kg": 25000.0,
+          "volume_m3": null,
+          "pieces": 1,
+          "pickup": null,
+          "delivery": null,
+          "upstairs": false,
+          "floor": 0,
+          "insured": false,
+          "declared_value": 0.0,
+          "quote_date": "2022-01-05",
+          "preferred": "none"
+        },
+        "missing": [
+          "volume_m3",
+          "pickup",
+          "delivery"
+        ],
+        "evidence": [
+          "询价 unknown",
+          "明确字段 destination,inquiry_id,origin,quote_date,weight_kg"
+        ],
+        "model_mode": "rules"
+      },
+      "review": {
+        "role": "review",
+        "reason": "TIER_AMBIGUOUS",
+        "findings": [
+          "上游已拦截"
+        ],
+        "evidence": []
+      },
+      "evidence": [],
+      "warnings": [
+        "体积未确认，计费重量可能跨档，暂不出整票金额"
+      ],
+      "checks": {
+        "no_promise": true,
+        "route": true,
+        "weight": true
+      }
+    },
+    {
+      "case": "BILLY-normal",
+      "input": {
+        "request_id": "BILLY-normal",
+        "inquiry": {
+          "inquiry_id": "DEMO-Q",
+          "origin": "宝鸡",
+          "destination": "临汾",
+          "weight_kg": 368.5,
+          "volume_m3": 0.8034,
+          "pieces": 10,
+          "pickup": false,
+          "delivery": true,
+          "quote_date": "2026-12-05"
+        },
+        "task": {
+          "task_id": "DEMO-T",
+          "warehouse_id": "WH-BJ",
+          "sku_id": "SKU9901",
+          "qty": 10,
+          "direction": "outbound"
+        }
+      },
+      "http_status": 200,
+      "decision": "issue",
+      "reason": "NONE",
+      "expected_decision": "issue",
+      "cents": 39217,
+      "contract": "CT000446",
+      "contract_version": 3,
+      "breakdown": {
+        "chargeable_kg": 368.5,
+        "applied_tier_upper_kg": 1000,
+        "applied_rate_per_kg": 0.4808,
+        "linehaul": 177.17,
+        "pickup_fee": 0.0,
+        "delivery_fee": 215.0,
+        "upstairs_fee": 0.0,
+        "insurance_fee": 0.0,
+        "total": 392.17
+      },
+      "proposal": {
+        "status": "已核价",
+        "text": "已核价，合计 392.17 元，合同运输时效 3 天。\n核验依据：合同 CT000446 v3，线路 L0135，时效 3 天，承运商 C031，剩余运力 4833 kg，仓库 WH-BJ，库位 WH-BJ-重14，库存 SKU9901 可用 10\n请确认发运安排。运力和库存按本次查询时的记录核验。",
+        "evidence": [
+          "合同 CT000446 v3",
+          "线路 L0135",
+          "时效 3 天",
+          "承运商 C031",
+          "剩余运力 4833 kg",
+          "仓库 WH-BJ",
+          "库位 WH-BJ-重14",
+          "库存 SKU9901 可用 10"
+        ],
+        "prompt_version": "proposal/v1",
+        "mode": "rules",
+        "warning": null
+      },
+      "intake": {
+        "parsed": {
+          "inquiry_id": "DEMO-Q",
+          "origin": "宝鸡",
+          "destination": "临汾",
+          "weight_kg": 368.5,
+          "volume_m3": 0.8034,
+          "pieces": 10,
+          "pickup": false,
+          "delivery": true,
+          "upstairs": false,
+          "floor": 0,
+          "insured": false,
+          "declared_value": 0.0,
+          "quote_date": "2026-12-05",
+          "preferred": "none"
+        },
+        "missing": [],
+        "evidence": [
+          "询价 BILLY-normal",
+          "明确字段 delivery,destination,inquiry_id,origin,pickup,pieces,quote_date,volume_m3,weight_kg"
+        ],
+        "model_mode": "structured"
+      },
+      "review": {
+        "role": "review",
+        "reason": "NONE",
+        "findings": [],
+        "evidence": [
+          "合同 CT000446 v3",
+          "线路 L0135",
+          "时效 3 天",
+          "承运商 C031",
+          "剩余运力 4833 kg",
+          "仓库 WH-BJ",
+          "库位 WH-BJ-重14",
+          "库存 SKU9901 可用 10"
+        ],
+        "model_mode": "rules"
+      },
+      "evidence": [
+        "合同 CT000446 v3",
+        "线路 L0135",
+        "时效 3 天",
+        "承运商 C031",
+        "剩余运力 4833 kg",
+        "仓库 WH-BJ",
+        "库位 WH-BJ-重14",
+        "库存 SKU9901 可用 10"
+      ],
+      "warnings": [],
+      "expected_cents": 39217,
+      "expected_billable_kg": "368.50",
+      "checks": {
+        "decision": true,
+        "reason": true,
+        "chargeable_weight": true,
+        "price": true,
+        "independent_review": true
+      }
+    },
+    {
+      "case": "BILLY-stock",
+      "input": {
+        "request_id": "BILLY-stock",
+        "inquiry": {
+          "inquiry_id": "DEMO-Q",
+          "origin": "宝鸡",
+          "destination": "临汾",
+          "weight_kg": 405.35,
+          "volume_m3": 0.88374,
+          "pieces": 11,
+          "pickup": false,
+          "delivery": true,
+          "quote_date": "2026-12-05"
+        },
+        "task": {
+          "task_id": "DEMO-T",
+          "warehouse_id": "WH-BJ",
+          "sku_id": "SKU9901",
+          "qty": 11,
+          "direction": "outbound"
+        }
+      },
+      "http_status": 200,
+      "decision": "block",
+      "reason": "STOCK_SHORT",
+      "expected_decision": "block",
+      "cents": null,
+      "contract": null,
+      "contract_version": null,
+      "breakdown": null,
+      "proposal": {
+        "status": "待确认",
+        "text": "待确认。\n请核对：SKU9901 可用库存 10，需求 11\n核验依据：合同 CT000446 v3，线路 L0135，承运商 C031，剩余运力 4833 kg，仓库 WH-BJ，库存 SKU9901 可用 10，截单 15 点",
+        "evidence": [
+          "合同 CT000446 v3",
+          "线路 L0135",
+          "承运商 C031",
+          "剩余运力 4833 kg",
+          "仓库 WH-BJ",
+          "库存 SKU9901 可用 10",
+          "截单 15 点"
+        ],
+        "prompt_version": "proposal/v1",
+        "mode": "rules",
+        "warning": null
+      },
+      "intake": {
+        "parsed": {
+          "inquiry_id": "DEMO-Q",
+          "origin": "宝鸡",
+          "destination": "临汾",
+          "weight_kg": 405.35,
+          "volume_m3": 0.88374,
+          "pieces": 11,
+          "pickup": false,
+          "delivery": true,
+          "upstairs": false,
+          "floor": 0,
+          "insured": false,
+          "declared_value": 0.0,
+          "quote_date": "2026-12-05",
+          "preferred": "none"
+        },
+        "missing": [],
+        "evidence": [
+          "询价 BILLY-stock",
+          "明确字段 delivery,destination,inquiry_id,origin,pickup,pieces,quote_date,volume_m3,weight_kg"
+        ],
+        "model_mode": "structured"
+      },
+      "review": {
+        "role": "review",
+        "reason": "STOCK_SHORT",
+        "findings": [
+          "上游已拦截"
+        ],
+        "evidence": [
+          "合同 CT000446 v3",
+          "线路 L0135",
+          "承运商 C031",
+          "剩余运力 4833 kg",
+          "仓库 WH-BJ",
+          "库存 SKU9901 可用 10",
+          "截单 15 点"
+        ]
+      },
+      "evidence": [
+        "合同 CT000446 v3",
+        "线路 L0135",
+        "承运商 C031",
+        "剩余运力 4833 kg",
+        "仓库 WH-BJ",
+        "库存 SKU9901 可用 10",
+        "截单 15 点"
+      ],
+      "warnings": [
+        "SKU9901 可用库存 10，需求 11"
+      ],
+      "checks": {
+        "decision": true,
+        "reason": true,
+        "no_promise": true
+      }
+    },
+    {
+      "case": "BILLY-volume_mismatch",
+      "input": {
+        "request_id": "BILLY-volume_mismatch",
+        "inquiry": {
+          "inquiry_id": "DEMO-Q",
+          "origin": "宝鸡",
+          "destination": "临汾",
+          "weight_kg": 368.5,
+          "volume_m3": 0.8044,
+          "pieces": 10,
+          "pickup": false,
+          "delivery": true,
+          "quote_date": "2026-12-05"
+        },
+        "task": {
+          "task_id": "DEMO-T",
+          "warehouse_id": "WH-BJ",
+          "sku_id": "SKU9901",
+          "qty": 10,
+          "direction": "outbound"
+        }
+      },
+      "http_status": 200,
+      "decision": "block",
+      "reason": "TASK_CONFLICT",
+      "expected_decision": "block",
+      "cents": null,
+      "contract": null,
+      "contract_version": null,
+      "breakdown": null,
+      "proposal": {
+        "status": "待确认",
+        "text": "待确认。\n请核对：询价重量或体积与出库货品数量不一致，请复核。\n核验依据：合同 CT000446 v3，线路 L0135",
+        "evidence": [
+          "合同 CT000446 v3",
+          "线路 L0135"
+        ],
+        "prompt_version": "proposal/v1",
+        "mode": "rules",
+        "warning": null
+      },
+      "intake": {
+        "parsed": {
+          "inquiry_id": "DEMO-Q",
+          "origin": "宝鸡",
+          "destination": "临汾",
+          "weight_kg": 368.5,
+          "volume_m3": 0.8044,
+          "pieces": 10,
+          "pickup": false,
+          "delivery": true,
+          "upstairs": false,
+          "floor": 0,
+          "insured": false,
+          "declared_value": 0.0,
+          "quote_date": "2026-12-05",
+          "preferred": "none"
+        },
+        "missing": [],
+        "evidence": [
+          "询价 BILLY-volume_mismatch",
+          "明确字段 delivery,destination,inquiry_id,origin,pickup,pieces,quote_date,volume_m3,weight_kg"
+        ],
+        "model_mode": "structured"
+      },
+      "review": {
+        "role": "review",
+        "reason": "TASK_CONFLICT",
+        "findings": [
+          "上游已拦截"
+        ],
+        "evidence": [
+          "合同 CT000446 v3",
+          "线路 L0135"
+        ]
+      },
+      "evidence": [
+        "合同 CT000446 v3",
+        "线路 L0135"
+      ],
+      "warnings": [
+        "询价重量或体积与出库货品数量不一致，请复核。"
+      ],
+      "checks": {
+        "decision": true,
+        "reason": true,
+        "no_promise": true
+      }
+    },
+    {
+      "case": "LACK-normal",
+      "input": {
+        "request_id": "LACK-normal",
+        "inquiry": {
+          "inquiry_id": "DEMO-Q",
+          "origin": "宝鸡",
+          "destination": "临汾",
+          "weight_kg": 35.9,
+          "volume_m3": 0.20625,
+          "pieces": 10,
+          "pickup": false,
+          "delivery": true,
+          "quote_date": "2026-12-05"
+        },
+        "task": {
+          "task_id": "DEMO-T",
+          "warehouse_id": "WH-BJ",
+          "sku_id": "SKU9902",
+          "qty": 10,
+          "direction": "outbound"
+        }
+      },
+      "http_status": 200,
+      "decision": "issue",
+      "reason": "NONE",
+      "expected_decision": "issue",
+      "cents": 17500,
+      "contract": "CT000446",
+      "contract_version": 3,
+      "breakdown": {
+        "chargeable_kg": 51.5625,
+        "applied_tier_upper_kg": 100,
+        "applied_rate_per_kg": 0.55,
+        "linehaul": 105.0,
+        "pickup_fee": 0.0,
+        "delivery_fee": 70.0,
+        "upstairs_fee": 0.0,
+        "insurance_fee": 0.0,
+        "total": 175.0
+      },
+      "proposal": {
+        "status": "已核价",
+        "text": "已核价，合计 175.00 元，合同运输时效 3 天。\n核验依据：合同 CT000446 v3，线路 L0135，时效 3 天，承运商 C031，剩余运力 4833 kg，仓库 WH-BJ，库位 WH-BJ-重14，库存 SKU9902 可用 10\n请确认发运安排。运力和库存按本次查询时的记录核验。",
+        "evidence": [
+          "合同 CT000446 v3",
+          "线路 L0135",
+          "时效 3 天",
+          "承运商 C031",
+          "剩余运力 4833 kg",
+          "仓库 WH-BJ",
+          "库位 WH-BJ-重14",
+          "库存 SKU9902 可用 10"
+        ],
+        "prompt_version": "proposal/v1",
+        "mode": "rules",
+        "warning": null
+      },
+      "intake": {
+        "parsed": {
+          "inquiry_id": "DEMO-Q",
+          "origin": "宝鸡",
+          "destination": "临汾",
+          "weight_kg": 35.9,
+          "volume_m3": 0.20625,
+          "pieces": 10,
+          "pickup": false,
+          "delivery": true,
+          "upstairs": false,
+          "floor": 0,
+          "insured": false,
+          "declared_value": 0.0,
+          "quote_date": "2026-12-05",
+          "preferred": "none"
+        },
+        "missing": [],
+        "evidence": [
+          "询价 LACK-normal",
+          "明确字段 delivery,destination,inquiry_id,origin,pickup,pieces,quote_date,volume_m3,weight_kg"
+        ],
+        "model_mode": "structured"
+      },
+      "review": {
+        "role": "review",
+        "reason": "NONE",
+        "findings": [],
+        "evidence": [
+          "合同 CT000446 v3",
+          "线路 L0135",
+          "时效 3 天",
+          "承运商 C031",
+          "剩余运力 4833 kg",
+          "仓库 WH-BJ",
+          "库位 WH-BJ-重14",
+          "库存 SKU9902 可用 10"
+        ],
+        "model_mode": "rules"
+      },
+      "evidence": [
+        "合同 CT000446 v3",
+        "线路 L0135",
+        "时效 3 天",
+        "承运商 C031",
+        "剩余运力 4833 kg",
+        "仓库 WH-BJ",
+        "库位 WH-BJ-重14",
+        "库存 SKU9902 可用 10"
+      ],
+      "warnings": [],
+      "expected_cents": 17500,
+      "expected_billable_kg": "51.562500",
+      "checks": {
+        "decision": true,
+        "reason": true,
+        "chargeable_weight": true,
+        "price": true,
+        "independent_review": true
+      }
+    },
+    {
+      "case": "LACK-stock",
+      "input": {
+        "request_id": "LACK-stock",
+        "inquiry": {
+          "inquiry_id": "DEMO-Q",
+          "origin": "宝鸡",
+          "destination": "临汾",
+          "weight_kg": 39.49,
+          "volume_m3": 0.226875,
+          "pieces": 11,
+          "pickup": false,
+          "delivery": true,
+          "quote_date": "2026-12-05"
+        },
+        "task": {
+          "task_id": "DEMO-T",
+          "warehouse_id": "WH-BJ",
+          "sku_id": "SKU9902",
+          "qty": 11,
+          "direction": "outbound"
+        }
+      },
+      "http_status": 200,
+      "decision": "block",
+      "reason": "STOCK_SHORT",
+      "expected_decision": "block",
+      "cents": null,
+      "contract": null,
+      "contract_version": null,
+      "breakdown": null,
+      "proposal": {
+        "status": "待确认",
+        "text": "待确认。\n请核对：SKU9902 可用库存 10，需求 11\n核验依据：合同 CT000446 v3，线路 L0135，承运商 C031，剩余运力 4833 kg，仓库 WH-BJ，库存 SKU9902 可用 10，截单 15 点",
+        "evidence": [
+          "合同 CT000446 v3",
+          "线路 L0135",
+          "承运商 C031",
+          "剩余运力 4833 kg",
+          "仓库 WH-BJ",
+          "库存 SKU9902 可用 10",
+          "截单 15 点"
+        ],
+        "prompt_version": "proposal/v1",
+        "mode": "rules",
+        "warning": null
+      },
+      "intake": {
+        "parsed": {
+          "inquiry_id": "DEMO-Q",
+          "origin": "宝鸡",
+          "destination": "临汾",
+          "weight_kg": 39.49,
+          "volume_m3": 0.226875,
+          "pieces": 11,
+          "pickup": false,
+          "delivery": true,
+          "upstairs": false,
+          "floor": 0,
+          "insured": false,
+          "declared_value": 0.0,
+          "quote_date": "2026-12-05",
+          "preferred": "none"
+        },
+        "missing": [],
+        "evidence": [
+          "询价 LACK-stock",
+          "明确字段 delivery,destination,inquiry_id,origin,pickup,pieces,quote_date,volume_m3,weight_kg"
+        ],
+        "model_mode": "structured"
+      },
+      "review": {
+        "role": "review",
+        "reason": "STOCK_SHORT",
+        "findings": [
+          "上游已拦截"
+        ],
+        "evidence": [
+          "合同 CT000446 v3",
+          "线路 L0135",
+          "承运商 C031",
+          "剩余运力 4833 kg",
+          "仓库 WH-BJ",
+          "库存 SKU9902 可用 10",
+          "截单 15 点"
+        ]
+      },
+      "evidence": [
+        "合同 CT000446 v3",
+        "线路 L0135",
+        "承运商 C031",
+        "剩余运力 4833 kg",
+        "仓库 WH-BJ",
+        "库存 SKU9902 可用 10",
+        "截单 15 点"
+      ],
+      "warnings": [
+        "SKU9902 可用库存 10，需求 11"
+      ],
+      "checks": {
+        "decision": true,
+        "reason": true,
+        "no_promise": true
+      }
+    },
+    {
+      "case": "LACK-volume_mismatch",
+      "input": {
+        "request_id": "LACK-volume_mismatch",
+        "inquiry": {
+          "inquiry_id": "DEMO-Q",
+          "origin": "宝鸡",
+          "destination": "临汾",
+          "weight_kg": 35.9,
+          "volume_m3": 0.20725,
+          "pieces": 10,
+          "pickup": false,
+          "delivery": true,
+          "quote_date": "2026-12-05"
+        },
+        "task": {
+          "task_id": "DEMO-T",
+          "warehouse_id": "WH-BJ",
+          "sku_id": "SKU9902",
+          "qty": 10,
+          "direction": "outbound"
+        }
+      },
+      "http_status": 200,
+      "decision": "block",
+      "reason": "TASK_CONFLICT",
+      "expected_decision": "block",
+      "cents": null,
+      "contract": null,
+      "contract_version": null,
+      "breakdown": null,
+      "proposal": {
+        "status": "待确认",
+        "text": "待确认。\n请核对：询价重量或体积与出库货品数量不一致，请复核。\n核验依据：合同 CT000446 v3，线路 L0135",
+        "evidence": [
+          "合同 CT000446 v3",
+          "线路 L0135"
+        ],
+        "prompt_version": "proposal/v1",
+        "mode": "rules",
+        "warning": null
+      },
+      "intake": {
+        "parsed": {
+          "inquiry_id": "DEMO-Q",
+          "origin": "宝鸡",
+          "destination": "临汾",
+          "weight_kg": 35.9,
+          "volume_m3": 0.20725,
+          "pieces": 10,
+          "pickup": false,
+          "delivery": true,
+          "upstairs": false,
+          "floor": 0,
+          "insured": false,
+          "declared_value": 0.0,
+          "quote_date": "2026-12-05",
+          "preferred": "none"
+        },
+        "missing": [],
+        "evidence": [
+          "询价 LACK-volume_mismatch",
+          "明确字段 delivery,destination,inquiry_id,origin,pickup,pieces,quote_date,volume_m3,weight_kg"
+        ],
+        "model_mode": "structured"
+      },
+      "review": {
+        "role": "review",
+        "reason": "TASK_CONFLICT",
+        "findings": [
+          "上游已拦截"
+        ],
+        "evidence": [
+          "合同 CT000446 v3",
+          "线路 L0135"
+        ]
+      },
+      "evidence": [
+        "合同 CT000446 v3",
+        "线路 L0135"
+      ],
+      "warnings": [
+        "询价重量或体积与出库货品数量不一致，请复核。"
+      ],
+      "checks": {
+        "decision": true,
+        "reason": true,
+        "no_promise": true
+      }
+    },
+    {
+      "case": "BILLY-text-368.5公斤",
+      "input": {
+        "request_id": "BILLY-normal",
+        "task": {
+          "task_id": "DEMO-T",
+          "warehouse_id": "WH-BJ",
+          "sku_id": "SKU9901",
+          "qty": 10,
+          "direction": "outbound"
+        },
+        "text": "宝鸡到临汾，10件，368.5公斤，0.8034立方米，不提货，需送货，2026-12-05"
+      },
+      "http_status": 200,
+      "decision": "issue",
+      "reason": "NONE",
+      "expected_decision": "issue",
+      "cents": 39217,
+      "contract": "CT000446",
+      "contract_version": 3,
+      "breakdown": {
+        "chargeable_kg": 368.5,
+        "applied_tier_upper_kg": 1000,
+        "applied_rate_per_kg": 0.4808,
+        "linehaul": 177.17,
+        "pickup_fee": 0.0,
+        "delivery_fee": 215.0,
+        "upstairs_fee": 0.0,
+        "insurance_fee": 0.0,
+        "total": 392.17
+      },
+      "proposal": {
+        "status": "已核价",
+        "text": "已核价，合计 392.17 元，合同运输时效 3 天。\n核验依据：合同 CT000446 v3，线路 L0135，时效 3 天，承运商 C031，剩余运力 4833 kg，仓库 WH-BJ，库位 WH-BJ-重14，库存 SKU9901 可用 10\n请确认发运安排。运力和库存按本次查询时的记录核验。",
+        "evidence": [
+          "合同 CT000446 v3",
+          "线路 L0135",
+          "时效 3 天",
+          "承运商 C031",
+          "剩余运力 4833 kg",
+          "仓库 WH-BJ",
+          "库位 WH-BJ-重14",
+          "库存 SKU9901 可用 10"
+        ],
+        "prompt_version": "proposal/v1",
+        "mode": "rules",
+        "warning": null
+      },
+      "intake": {
+        "parsed": {
+          "inquiry_id": "BILLY-normal",
+          "origin": "宝鸡",
+          "destination": "临汾",
+          "weight_kg": 368.5,
+          "volume_m3": 0.8034,
+          "pieces": 10,
+          "pickup": false,
+          "delivery": true,
+          "upstairs": false,
+          "floor": 0,
+          "insured": false,
+          "declared_value": 0.0,
+          "quote_date": "2026-12-05",
+          "preferred": "none"
+        },
+        "missing": [],
+        "evidence": [
+          "询价 BILLY-normal",
+          "明确字段 delivery,destination,inquiry_id,origin,pickup,pieces,quote_date,volume_m3,weight_kg"
+        ],
+        "model_mode": "rules"
+      },
+      "review": {
+        "role": "review",
+        "reason": "NONE",
+        "findings": [],
+        "evidence": [
+          "合同 CT000446 v3",
+          "线路 L0135",
+          "时效 3 天",
+          "承运商 C031",
+          "剩余运力 4833 kg",
+          "仓库 WH-BJ",
+          "库位 WH-BJ-重14",
+          "库存 SKU9901 可用 10"
+        ],
+        "model_mode": "rules"
+      },
+      "evidence": [
+        "合同 CT000446 v3",
+        "线路 L0135",
+        "时效 3 天",
+        "承运商 C031",
+        "剩余运力 4833 kg",
+        "仓库 WH-BJ",
+        "库位 WH-BJ-重14",
+        "库存 SKU9901 可用 10"
+      ],
+      "warnings": [],
+      "checks": {
+        "weight": true,
+        "decision": true,
+        "same_price": true
+      }
+    },
+    {
+      "case": "BILLY-text-0.3685吨",
+      "input": {
+        "request_id": "BILLY-normal",
+        "task": {
+          "task_id": "DEMO-T",
+          "warehouse_id": "WH-BJ",
+          "sku_id": "SKU9901",
+          "qty": 10,
+          "direction": "outbound"
+        },
+        "text": "宝鸡到临汾，10件，0.3685吨，0.8034立方米，不提货，需送货，2026-12-05"
+      },
+      "http_status": 200,
+      "decision": "block",
+      "reason": "CLAUSE_MISSING",
+      "expected_decision": "issue",
+      "cents": null,
+      "contract": null,
+      "contract_version": null,
+      "breakdown": null,
+      "proposal": {
+        "status": "待确认",
+        "text": "待确认。\n请核对：请核对询价起讫地、重量、体积、日期及服务条款。\n核验依据：尚无可引用的业务记录",
+        "evidence": [],
+        "prompt_version": "proposal/v1",
+        "mode": "rules",
+        "warning": null
+      },
+      "intake": {
+        "parsed": {
+          "origin": "宝鸡",
+          "destination": "临汾",
+          "volume_m3": 0.8034,
+          "quote_date": "2026-12-05",
+          "pieces": 10.0,
+          "pickup": false,
+          "delivery": true,
+          "inquiry_id": "BILLY-normal"
+        },
+        "missing": [
+          "weight_kg"
+        ],
+        "evidence": [
+          "询价 BILLY-normal",
+          "明确字段 delivery,destination,inquiry_id,origin,pickup,pieces,quote_date,volume_m3"
+        ],
+        "model_mode": "rules"
+      },
+      "review": {
+        "role": "review",
+        "reason": "CLAUSE_MISSING",
+        "findings": [
+          "上游已拦截"
+        ],
+        "evidence": []
+      },
+      "evidence": [],
+      "warnings": [
+        "请核对询价起讫地、重量、体积、日期及服务条款。"
+      ],
+      "checks": {
+        "weight": false,
+        "decision": false,
+        "same_price": false
+      }
+    }
+  ],
+  "failed_checks": {
+    "商洛-7.5吨": [
+      "weight"
+    ],
+    "汉中-25吨": [
+      "weight"
+    ],
+    "BILLY-text-0.3685吨": [
+      "weight",
+      "decision",
+      "same_price"
+    ]
+  }
+}

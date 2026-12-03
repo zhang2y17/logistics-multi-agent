@@ -1,0 +1,32 @@
+{
+  "seed": 20261203,
+  "data_version": "2026.12-v2",
+  "source": "虚构示范数据",
+  "volumetric_kg_per_m3": 250.0,
+  "counts": {
+    "work_orders": 288,
+    "purchase_orders": 288,
+    "inventory_holds": 288,
+    "production_plans": 288,
+    "picking_routes": 288,
+    "replenishments": 288,
+    "cycle_counts": 288,
+    "devices": 288,
+    "drafts": 288,
+    "cities": 22,
+    "lanes": 420,
+    "lanes_without_contract": 12,
+    "lanes_expired_only": 12,
+    "carriers": 60,
+    "rate_cards": 1589,
+    "warehouses": 5,
+    "bins": 200,
+    "skus": 300,
+    "inventory_rows": 1313,
+    "capacity_rows": 2700,
+    "quote_cases": 800,
+    "evidence_cases": 800,
+    "exception_cases": 512,
+    "exception_controls": 112
+  }
+}

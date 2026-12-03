@@ -1,0 +1,12 @@
+.venv/
+.wheels/
+__pycache__/
+.pytest_cache/
+data/eval/runs/replay-*/
+.env
+.env.*
+*.db
+*.sqlite*
+*.zip
+data/logs/
+.release-tmp/

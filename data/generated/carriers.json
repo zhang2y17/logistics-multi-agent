@@ -1,0 +1,422 @@
+[
+  {
+    "carrier_id": "C001",
+    "name": "陕北货运",
+    "kind": "专线",
+    "daily_capacity_kg": 39000,
+    "on_time_rate": 0.975
+  },
+  {
+    "carrier_id": "C002",
+    "name": "榆溪供应链",
+    "kind": "专线",
+    "daily_capacity_kg": 39000,
+    "on_time_rate": 0.977
+  },
+  {
+    "carrier_id": "C003",
+    "name": "延河供应链",
+    "kind": "专线",
+    "daily_capacity_kg": 21000,
+    "on_time_rate": 0.974
+  },
+  {
+    "carrier_id": "C004",
+    "name": "雍城货运",
+    "kind": "专线",
+    "daily_capacity_kg": 39000,
+    "on_time_rate": 0.952
+  },
+  {
+    "carrier_id": "C005",
+    "name": "商山速运",
+    "kind": "专线",
+    "daily_capacity_kg": 19000,
+    "on_time_rate": 0.935
+  },
+  {
+    "carrier_id": "C006",
+    "name": "汉江速运",
+    "kind": "专线",
+    "daily_capacity_kg": 23000,
+    "on_time_rate": 0.867
+  },
+  {
+    "carrier_id": "C007",
+    "name": "秦川供应链",
+    "kind": "专线",
+    "daily_capacity_kg": 34000,
+    "on_time_rate": 0.893
+  },
+  {
+    "carrier_id": "C008",
+    "name": "商山专线",
+    "kind": "专线",
+    "daily_capacity_kg": 16000,
+    "on_time_rate": 0.871
+  },
+  {
+    "carrier_id": "C009",
+    "name": "关中速运",
+    "kind": "专线",
+    "daily_capacity_kg": 11000,
+    "on_time_rate": 0.861
+  },
+  {
+    "carrier_id": "C010",
+    "name": "商山供应链",
+    "kind": "专线",
+    "daily_capacity_kg": 36000,
+    "on_time_rate": 0.898
+  },
+  {
+    "carrier_id": "C011",
+    "name": "延河货运",
+    "kind": "专线",
+    "daily_capacity_kg": 42000,
+    "on_time_rate": 0.989
+  },
+  {
+    "carrier_id": "C012",
+    "name": "关中货运",
+    "kind": "专线",
+    "daily_capacity_kg": 22000,
+    "on_time_rate": 0.948
+  },
+  {
+    "carrier_id": "C013",
+    "name": "陈仓联运",
+    "kind": "专线",
+    "daily_capacity_kg": 30000,
+    "on_time_rate": 0.892
+  },
+  {
+    "carrier_id": "C014",
+    "name": "陕北专线",
+    "kind": "专线",
+    "daily_capacity_kg": 11000,
+    "on_time_rate": 0.952
+  },
+  {
+    "carrier_id": "C015",
+    "name": "陕南物流",
+    "kind": "专线",
+    "daily_capacity_kg": 41000,
+    "on_time_rate": 0.942
+  },
+  {
+    "carrier_id": "C016",
+    "name": "陈仓物流",
+    "kind": "专线",
+    "daily_capacity_kg": 39000,
+    "on_time_rate": 0.864
+  },
+  {
+    "carrier_id": "C017",
+    "name": "陕南速运",
+    "kind": "专线",
+    "daily_capacity_kg": 9000,
+    "on_time_rate": 0.984
+  },
+  {
+    "carrier_id": "C018",
+    "name": "陈仓专线",
+    "kind": "专线",
+    "daily_capacity_kg": 39000,
+    "on_time_rate": 0.98
+  },
+  {
+    "carrier_id": "C019",
+    "name": "商山物流",
+    "kind": "区域零担",
+    "daily_capacity_kg": 16000,
+    "on_time_rate": 0.882
+  },
+  {
+    "carrier_id": "C020",
+    "name": "陕南专线",
+    "kind": "区域零担",
+    "daily_capacity_kg": 45000,
+    "on_time_rate": 0.865
+  },
+  {
+    "carrier_id": "C021",
+    "name": "秦川货运",
+    "kind": "区域零担",
+    "daily_capacity_kg": 9000,
+    "on_time_rate": 0.873
+  },
+  {
+    "carrier_id": "C022",
+    "name": "渭水专线",
+    "kind": "区域零担",
+    "daily_capacity_kg": 23000,
+    "on_time_rate": 0.911
+  },
+  {
+    "carrier_id": "C023",
+    "name": "渭水物流",
+    "kind": "区域零担",
+    "daily_capacity_kg": 38000,
+    "on_time_rate": 0.981
+  },
+  {
+    "carrier_id": "C024",
+    "name": "陕北联运",
+    "kind": "区域零担",
+    "daily_capacity_kg": 45000,
+    "on_time_rate": 0.974
+  },
+  {
+    "carrier_id": "C025",
+    "name": "陕南联运",
+    "kind": "区域零担",
+    "daily_capacity_kg": 36000,
+    "on_time_rate": 0.906
+  },
+  {
+    "carrier_id": "C026",
+    "name": "陕北供应链",
+    "kind": "区域零担",
+    "daily_capacity_kg": 21000,
+    "on_time_rate": 0.984
+  },
+  {
+    "carrier_id": "C027",
+    "name": "长安联运",
+    "kind": "区域零担",
+    "daily_capacity_kg": 31000,
+    "on_time_rate": 0.884
+  },
+  {
+    "carrier_id": "C028",
+    "name": "雍城速运",
+    "kind": "区域零担",
+    "daily_capacity_kg": 12000,
+    "on_time_rate": 0.964
+  },
+  {
+    "carrier_id": "C029",
+    "name": "长安专线",
+    "kind": "区域零担",
+    "daily_capacity_kg": 23000,
+    "on_time_rate": 0.864
+  },
+  {
+    "carrier_id": "C030",
+    "name": "秦川专线",
+    "kind": "区域零担",
+    "daily_capacity_kg": 18000,
+    "on_time_rate": 0.984
+  },
+  {
+    "carrier_id": "C031",
+    "name": "渭水速运",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 30000,
+    "on_time_rate": 0.937
+  },
+  {
+    "carrier_id": "C032",
+    "name": "榆溪速运",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 30000,
+    "on_time_rate": 0.868
+  },
+  {
+    "carrier_id": "C033",
+    "name": "长安物流",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 31000,
+    "on_time_rate": 0.894
+  },
+  {
+    "carrier_id": "C034",
+    "name": "榆溪专线",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 43000,
+    "on_time_rate": 0.958
+  },
+  {
+    "carrier_id": "C035",
+    "name": "秦川速运",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 39000,
+    "on_time_rate": 0.871
+  },
+  {
+    "carrier_id": "C036",
+    "name": "陈仓货运",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 20000,
+    "on_time_rate": 0.933
+  },
+  {
+    "carrier_id": "C037",
+    "name": "渭水联运",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 14000,
+    "on_time_rate": 0.959
+  },
+  {
+    "carrier_id": "C038",
+    "name": "延河专线",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 22000,
+    "on_time_rate": 0.931
+  },
+  {
+    "carrier_id": "C039",
+    "name": "秦川物流",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 22000,
+    "on_time_rate": 0.937
+  },
+  {
+    "carrier_id": "C040",
+    "name": "长安供应链",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 31000,
+    "on_time_rate": 0.926
+  },
+  {
+    "carrier_id": "C041",
+    "name": "商山联运",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 30000,
+    "on_time_rate": 0.934
+  },
+  {
+    "carrier_id": "C042",
+    "name": "关中物流",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 36000,
+    "on_time_rate": 0.896
+  },
+  {
+    "carrier_id": "C043",
+    "name": "长安货运",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 11000,
+    "on_time_rate": 0.86
+  },
+  {
+    "carrier_id": "C044",
+    "name": "榆溪联运",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 44000,
+    "on_time_rate": 0.884
+  },
+  {
+    "carrier_id": "C045",
+    "name": "汉江专线",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 21000,
+    "on_time_rate": 0.966
+  },
+  {
+    "carrier_id": "C046",
+    "name": "榆溪物流",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 15000,
+    "on_time_rate": 0.881
+  },
+  {
+    "carrier_id": "C047",
+    "name": "渭水货运",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 8000,
+    "on_time_rate": 0.912
+  },
+  {
+    "carrier_id": "C048",
+    "name": "关中联运",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 27000,
+    "on_time_rate": 0.966
+  },
+  {
+    "carrier_id": "C049",
+    "name": "商山货运",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 10000,
+    "on_time_rate": 0.926
+  },
+  {
+    "carrier_id": "C050",
+    "name": "陕南货运",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 43000,
+    "on_time_rate": 0.978
+  },
+  {
+    "carrier_id": "C051",
+    "name": "延河联运",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 9000,
+    "on_time_rate": 0.872
+  },
+  {
+    "carrier_id": "C052",
+    "name": "关中专线",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 43000,
+    "on_time_rate": 0.972
+  },
+  {
+    "carrier_id": "C053",
+    "name": "汉江货运",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 34000,
+    "on_time_rate": 0.871
+  },
+  {
+    "carrier_id": "C054",
+    "name": "关中供应链",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 45000,
+    "on_time_rate": 0.956
+  },
+  {
+    "carrier_id": "C055",
+    "name": "雍城联运",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 41000,
+    "on_time_rate": 0.946
+  },
+  {
+    "carrier_id": "C056",
+    "name": "延河物流",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 8000,
+    "on_time_rate": 0.876
+  },
+  {
+    "carrier_id": "C057",
+    "name": "雍城供应链",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 9000,
+    "on_time_rate": 0.979
+  },
+  {
+    "carrier_id": "C058",
+    "name": "汉江联运",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 35000,
+    "on_time_rate": 0.884
+  },
+  {
+    "carrier_id": "C059",
+    "name": "陕南供应链",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 24000,
+    "on_time_rate": 0.894
+  },
+  {
+    "carrier_id": "C060",
+    "name": "陈仓速运",
+    "kind": "仓配一体",
+    "daily_capacity_kg": 29000,
+    "on_time_rate": 0.879
+  }
+]

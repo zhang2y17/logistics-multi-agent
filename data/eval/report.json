@@ -1,0 +1,184 @@
+{
+  "generated_at": "2026-12-03T00:57:55+08:00",
+  "seed": 20261203,
+  "execution_mode": "rules",
+  "model_endpoint_configured": false,
+  "store_backend": "sqlite",
+  "graph_backend": "pyoxigraph",
+  "elapsed_seconds": 25.6,
+  "denominators": {
+    "quote_cases": 800,
+    "exception_cases": 512,
+    "exception_controls": 112,
+    "evidence_cases": 800
+  },
+  "metrics": {
+    "quote_amount": {
+      "baseline": {
+        "correct": 90,
+        "total": 800
+      },
+      "multi_agent": {
+        "correct": 800,
+        "total": 800
+      },
+      "latency_ms": {
+        "baseline_p50": 4.14,
+        "multi_agent_p50": 11.68
+      },
+      "sample_failures": []
+    },
+    "exception_block": {
+      "baseline": {
+        "wrong_issue": 448,
+        "total": 512
+      },
+      "multi_agent": {
+        "wrong_issue": 0,
+        "total": 512,
+        "reason_hit": 512
+      },
+      "controls": {
+        "baseline_false_block": 0,
+        "multi_agent_false_block": 0,
+        "total": 112
+      },
+      "by_kind": {
+        "NO_LANE": {
+          "total": 32,
+          "baseline_wrong": 0,
+          "system_wrong": 0
+        },
+        "RATE_EXPIRED": {
+          "total": 32,
+          "baseline_wrong": 32,
+          "system_wrong": 0
+        },
+        "TIER_AMBIGUOUS": {
+          "total": 32,
+          "baseline_wrong": 32,
+          "system_wrong": 0
+        },
+        "CLAUSE_MISSING": {
+          "total": 32,
+          "baseline_wrong": 0,
+          "system_wrong": 0
+        },
+        "STOCK_SHORT": {
+          "total": 32,
+          "baseline_wrong": 32,
+          "system_wrong": 0
+        },
+        "BIN_UNAVAILABLE": {
+          "total": 32,
+          "baseline_wrong": 32,
+          "system_wrong": 0
+        },
+        "CAPACITY_SHORT": {
+          "total": 32,
+          "baseline_wrong": 32,
+          "system_wrong": 0
+        },
+        "CUTOFF_MISSED": {
+          "total": 32,
+          "baseline_wrong": 32,
+          "system_wrong": 0
+        },
+        "PURCHASE_GAP": {
+          "total": 32,
+          "baseline_wrong": 32,
+          "system_wrong": 0
+        },
+        "INVENTORY_FROZEN": {
+          "total": 32,
+          "baseline_wrong": 32,
+          "system_wrong": 0
+        },
+        "PRODUCTION_CONFLICT": {
+          "total": 32,
+          "baseline_wrong": 32,
+          "system_wrong": 0
+        },
+        "PICK_PATH_BLOCKED": {
+          "total": 32,
+          "baseline_wrong": 32,
+          "system_wrong": 0
+        },
+        "REPLENISH_SHORT": {
+          "total": 32,
+          "baseline_wrong": 32,
+          "system_wrong": 0
+        },
+        "COUNT_VARIANCE": {
+          "total": 32,
+          "baseline_wrong": 32,
+          "system_wrong": 0
+        },
+        "DEVICE_CONFLICT": {
+          "total": 32,
+          "baseline_wrong": 32,
+          "system_wrong": 0
+        },
+        "REVIEW_REJECTED": {
+          "total": 32,
+          "baseline_wrong": 32,
+          "system_wrong": 0
+        }
+      }
+    },
+    "evidence_chain": {
+      "baseline": {
+        "ok": 400,
+        "total": 800
+      },
+      "multi_agent": {
+        "ok": 800,
+        "total": 800
+      },
+      "by_domain": {
+        "quote": {
+          "total": 400,
+          "baseline_ok": 400,
+          "system_ok": 400
+        },
+        "warehouse": {
+          "total": 200,
+          "baseline_ok": 0,
+          "system_ok": 200
+        },
+        "supply": {
+          "total": 200,
+          "baseline_ok": 0,
+          "system_ok": 200
+        }
+      }
+    }
+  },
+  "latency_supplement_ms": {
+    "scope": "quote_cases; rules; SQLite; no model; graph initialization excluded",
+    "unit": "ms",
+    "p95_method": "nearest rank",
+    "baseline": {
+      "n": 800,
+      "p50": 4.2,
+      "p95": 4.87
+    },
+    "multi_agent": {
+      "n": 800,
+      "p50": 11.83,
+      "p95": 13.07
+    }
+  },
+  "tests": {
+    "tests": 82,
+    "skipped": 0,
+    "errors": 0,
+    "failures": 0
+  },
+  "prompt_version": {
+    "requirement": "requirement/v1",
+    "proposal": "proposal/v1",
+    "review": "review/v1"
+  },
+  "data_version": "2026.12-v2"
+}

@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-12-02T16:50:08+08:00",
+  "seed": 20261202,
+  "execution_mode": "rules",
+  "model_endpoint_configured": false,
+  "store_backend": "sqlite",
+  "graph_backend": "pyoxigraph",
+  "elapsed_seconds": 19.52,
+  "denominators": {
+    "quote_cases": 400,
+    "exception_cases": 240,
+    "exception_controls": 40,
+    "evidence_cases": 400
+  },
+  "metrics": {
+    "quote_amount": {
+      "baseline": {
+        "correct": 81,
+        "total": 400
+      },
+      "multi_agent": {
+        "correct": 400,
+        "total": 400
+      },
+      "latency_ms": {
+        "baseline_p50": 3.94,
+        "multi_agent_p50": 16.96
+      },
+      "sample_failures": []
+    },
+    "exception_block": {
+      "baseline": {
+        "wrong_issue": 180,
+        "total": 240
+      },
+      "multi_agent": {
+        "wrong_issue": 0,
+        "total": 240,
+        "reason_hit": 238
+      },
+      "controls": {
+        "baseline_false_block": 0,
+        "multi_agent_false_block": 0,
+        "total": 40
+      },
+      "by_kind": {
+        "NO_LANE": {
+          "total": 30,
+          "baseline_wrong": 0,
+          "system_wrong": 0
+        },
+        "RATE_EXPIRED": {
+          "total": 30,
+          "baseline_wrong": 30,
+          "system_wrong": 0
+        },
+        "TIER_AMBIGUOUS": {
+          "total": 30,
+          "baseline_wrong": 30,
+          "system_wrong": 0
+        },
+        "CLAUSE_MISSING": {
+          "total": 30,
+          "baseline_wrong": 0,
+          "system_wrong": 0
+        },
+        "STOCK_SHORT": {
+          "total": 30,
+          "baseline_wrong": 30,
+          "system_wrong": 0
+        },
+        "BIN_UNAVAILABLE": {
+          "total": 30,
+          "baseline_wrong": 30,
+          "system_wrong": 0
+        },
+        "CAPACITY_SHORT": {
+          "total": 30,
+          "baseline_wrong": 30,
+          "system_wrong": 0
+        },
+        "CUTOFF_MISSED": {
+          "total": 30,
+          "baseline_wrong": 30,
+          "system_wrong": 0
+        }
+      }
+    },
+    "evidence_chain": {
+      "baseline": {
+        "ok": 200,
+        "total": 400
+      },
+      "multi_agent": {
+        "ok": 400,
+        "total": 400
+      },
+      "by_domain": {
+        "quote": {
+          "total": 200,
+          "baseline_ok": 200,
+          "system_ok": 200
+        },
+        "warehouse": {
+          "total": 100,
+          "baseline_ok": 0,
+          "system_ok": 100
+        },
+        "supply": {
+          "total": 100,
+          "baseline_ok": 0,
+          "system_ok": 100
+        }
+      }
+    }
+  }
+}

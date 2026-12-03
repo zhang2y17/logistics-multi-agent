@@ -1,0 +1,102 @@
+name: logistics-cooperation
+x-agent: &agent
+  image: logistics-agent:offline
+  pull_policy: never
+  build:
+    context: .
+    dockerfile: agent_service/Dockerfile
+    args:
+      BASE_IMAGE: ${BASE_IMAGE:-logistics-python-runtime:offline}
+x-env: &settings
+  DATABASE_URL: postgresql://logistics:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}@postgres/logistics
+  CHECKPOINT_DSN: postgresql://logistics:${POSTGRES_PASSWORD}@postgres/logistics
+  REDIS_URL: redis://redis:6379/1
+  CELERY_BROKER_URL: redis://redis:6379/0
+  CELERY_RESULT_BACKEND: redis://redis:6379/2
+  AI_BASE_URL: ${AI_BASE_URL:-}
+  AI_MODEL: ${AI_MODEL:-}
+  AI_BACKUP_MODEL: ${AI_BACKUP_MODEL:-}
+  AI_API_KEY: ${AI_API_KEY:-}
+  LANGFUSE_ENABLED: ${LANGFUSE_ENABLED:-0}
+  LANGFUSE_HOST: http://langfuse:3000
+  LANGFUSE_PUBLIC_KEY: ${LANGFUSE_PUBLIC_KEY:-}
+  LANGFUSE_SECRET_KEY: ${LANGFUSE_SECRET_KEY:-}
+services:
+  postgres:
+    image: postgres:16
+    pull_policy: never
+    environment:
+      POSTGRES_USER: logistics
+      POSTGRES_DB: logistics
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes: ["pg-data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD","pg_isready","-U","logistics","-d","logistics"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+  redis:
+    image: redis:7
+    pull_policy: never
+    healthcheck:
+      test: ["CMD","redis-cli","ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+  bootstrap:
+    <<: *agent
+    environment: *settings
+    depends_on:
+      postgres: {condition: service_healthy}
+    command: ["python","-m","logistics_ma.bootstrap"]
+  mcp:
+    image: logistics-mcp:offline
+    pull_policy: never
+    build:
+      context: .
+      args:
+        BASE_IMAGE: ${BASE_IMAGE:-logistics-python-runtime:offline}
+    ports: ["127.0.0.1:8081:8081"]
+    healthcheck:
+      test: ["CMD","python","-c","import socket; socket.create_connection(('localhost',8081),2).close()"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+  agent:
+    <<: *agent
+    environment:
+      <<: *settings
+      MCP_URL: http://mcp:8081/mcp
+      APPROVER_ID: ${APPROVER_ID:-}
+      APPROVAL_TOKEN: ${APPROVAL_TOKEN:-}
+    ports: ["127.0.0.1:8080:8080"]
+    volumes: ["audit-log:/app/data/logs"]
+    depends_on:
+      bootstrap: {condition: service_completed_successfully}
+      redis: {condition: service_healthy}
+      mcp: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://localhost:8080/health',timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+  worker:
+    <<: *agent
+    environment: *settings
+    command: ["celery","-A","logistics_ma.tasks:app","worker","--loglevel=INFO"]
+    depends_on:
+      bootstrap: {condition: service_completed_successfully}
+      redis: {condition: service_healthy}
+  langfuse:
+    profiles: ["observability"]
+    image: langfuse/langfuse:2
+    pull_policy: never
+    environment:
+      DATABASE_URL: ${TRACE_DATABASE_URL:-}
+      NEXTAUTH_URL: http://localhost:3000
+      NEXTAUTH_SECRET: ${TRACE_AUTH_SECRET:-}
+      SALT: ${TRACE_SALT:-}
+    ports: ["127.0.0.1:3000:3000"]
+volumes:
+  pg-data: {}
+  audit-log: {}

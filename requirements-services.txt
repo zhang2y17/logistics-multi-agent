@@ -1,0 +1,7 @@
+# Additional packages for the prebuilt Linux service runtime.
+fastmcp==3.4.7
+psycopg[binary]
+langgraph-checkpoint-postgres
+redis
+celery[redis]
+langfuse

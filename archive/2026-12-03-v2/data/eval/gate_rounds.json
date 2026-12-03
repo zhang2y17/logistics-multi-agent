@@ -1,0 +1,35 @@
+{
+  "consistent": true,
+  "rounds": [
+    {
+      "round": 1,
+      "at": "2026-12-03T01:01:49.083006+08:00",
+      "gate_sha256": "bb0ab1ecffa67bf03ac287c70e0b6f786758b0c0094775faa0c5734d526cf3e9",
+      "self_sha256": "644084e14584250a4eff63f3a7b65d41a26183bb1219f2820507bd328b9e4f84",
+      "passed": 100,
+      "total": 100,
+      "allowed_to_declare_done": true,
+      "failed": []
+    },
+    {
+      "round": 2,
+      "at": "2026-12-03T01:01:49.348449+08:00",
+      "gate_sha256": "bb0ab1ecffa67bf03ac287c70e0b6f786758b0c0094775faa0c5734d526cf3e9",
+      "self_sha256": "644084e14584250a4eff63f3a7b65d41a26183bb1219f2820507bd328b9e4f84",
+      "passed": 100,
+      "total": 100,
+      "allowed_to_declare_done": true,
+      "failed": []
+    },
+    {
+      "round": 3,
+      "at": "2026-12-03T01:01:49.613060+08:00",
+      "gate_sha256": "bb0ab1ecffa67bf03ac287c70e0b6f786758b0c0094775faa0c5734d526cf3e9",
+      "self_sha256": "644084e14584250a4eff63f3a7b65d41a26183bb1219f2820507bd328b9e4f84",
+      "passed": 100,
+      "total": 100,
+      "allowed_to_declare_done": true,
+      "failed": []
+    }
+  ]
+}

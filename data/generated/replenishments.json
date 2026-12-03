@@ -1,0 +1,1730 @@
+[
+  {
+    "job_id": "WK0001",
+    "target_qty": 18,
+    "pick_face_qty": 10,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0002",
+    "target_qty": 11,
+    "pick_face_qty": 5,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0003",
+    "target_qty": 12,
+    "pick_face_qty": 5,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0004",
+    "target_qty": 13,
+    "pick_face_qty": 6,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0005",
+    "target_qty": 12,
+    "pick_face_qty": 6,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0006",
+    "target_qty": 10,
+    "pick_face_qty": 6,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0007",
+    "target_qty": 11,
+    "pick_face_qty": 9,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0008",
+    "target_qty": 12,
+    "pick_face_qty": 6,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0009",
+    "target_qty": 15,
+    "pick_face_qty": 7,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0010",
+    "target_qty": 13,
+    "pick_face_qty": 7,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0011",
+    "target_qty": 8,
+    "pick_face_qty": 6,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0012",
+    "target_qty": 12,
+    "pick_face_qty": 10,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0013",
+    "target_qty": 15,
+    "pick_face_qty": 8,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0014",
+    "target_qty": 8,
+    "pick_face_qty": 4,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0015",
+    "target_qty": 13,
+    "pick_face_qty": 7,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0016",
+    "target_qty": 12,
+    "pick_face_qty": 10,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0017",
+    "target_qty": 14,
+    "pick_face_qty": 7,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0018",
+    "target_qty": 16,
+    "pick_face_qty": 9,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0019",
+    "target_qty": 9,
+    "pick_face_qty": 4,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0020",
+    "target_qty": 13,
+    "pick_face_qty": 5,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0021",
+    "target_qty": 8,
+    "pick_face_qty": 4,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0022",
+    "target_qty": 15,
+    "pick_face_qty": 8,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0023",
+    "target_qty": 8,
+    "pick_face_qty": 6,
+    "reserve_qty": 1
+  },
+  {
+    "job_id": "WK0024",
+    "target_qty": 6,
+    "pick_face_qty": 4,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0025",
+    "target_qty": 15,
+    "pick_face_qty": 7,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0026",
+    "target_qty": 14,
+    "pick_face_qty": 8,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0027",
+    "target_qty": 15,
+    "pick_face_qty": 8,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0028",
+    "target_qty": 14,
+    "pick_face_qty": 6,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0029",
+    "target_qty": 9,
+    "pick_face_qty": 7,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0030",
+    "target_qty": 15,
+    "pick_face_qty": 7,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0031",
+    "target_qty": 10,
+    "pick_face_qty": 7,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0032",
+    "target_qty": 15,
+    "pick_face_qty": 9,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0033",
+    "target_qty": 15,
+    "pick_face_qty": 8,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0034",
+    "target_qty": 11,
+    "pick_face_qty": 9,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0035",
+    "target_qty": 8,
+    "pick_face_qty": 5,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0036",
+    "target_qty": 10,
+    "pick_face_qty": 8,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0037",
+    "target_qty": 10,
+    "pick_face_qty": 7,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0038",
+    "target_qty": 12,
+    "pick_face_qty": 5,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0039",
+    "target_qty": 13,
+    "pick_face_qty": 5,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0040",
+    "target_qty": 12,
+    "pick_face_qty": 8,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0041",
+    "target_qty": 12,
+    "pick_face_qty": 9,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0042",
+    "target_qty": 14,
+    "pick_face_qty": 7,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0043",
+    "target_qty": 10,
+    "pick_face_qty": 8,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0044",
+    "target_qty": 10,
+    "pick_face_qty": 7,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0045",
+    "target_qty": 13,
+    "pick_face_qty": 5,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0046",
+    "target_qty": 9,
+    "pick_face_qty": 5,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0047",
+    "target_qty": 11,
+    "pick_face_qty": 7,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0048",
+    "target_qty": 12,
+    "pick_face_qty": 5,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0049",
+    "target_qty": 18,
+    "pick_face_qty": 10,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0050",
+    "target_qty": 12,
+    "pick_face_qty": 4,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0051",
+    "target_qty": 12,
+    "pick_face_qty": 4,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0052",
+    "target_qty": 15,
+    "pick_face_qty": 8,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0053",
+    "target_qty": 7,
+    "pick_face_qty": 5,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0054",
+    "target_qty": 11,
+    "pick_face_qty": 4,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0055",
+    "target_qty": 7,
+    "pick_face_qty": 4,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0056",
+    "target_qty": 15,
+    "pick_face_qty": 7,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0057",
+    "target_qty": 10,
+    "pick_face_qty": 6,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0058",
+    "target_qty": 10,
+    "pick_face_qty": 5,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0059",
+    "target_qty": 18,
+    "pick_face_qty": 10,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0060",
+    "target_qty": 12,
+    "pick_face_qty": 4,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0061",
+    "target_qty": 12,
+    "pick_face_qty": 6,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0062",
+    "target_qty": 15,
+    "pick_face_qty": 8,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0063",
+    "target_qty": 14,
+    "pick_face_qty": 9,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0064",
+    "target_qty": 10,
+    "pick_face_qty": 8,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0065",
+    "target_qty": 10,
+    "pick_face_qty": 4,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0066",
+    "target_qty": 14,
+    "pick_face_qty": 7,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0067",
+    "target_qty": 10,
+    "pick_face_qty": 4,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0068",
+    "target_qty": 9,
+    "pick_face_qty": 5,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0069",
+    "target_qty": 10,
+    "pick_face_qty": 5,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0070",
+    "target_qty": 13,
+    "pick_face_qty": 10,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0071",
+    "target_qty": 14,
+    "pick_face_qty": 6,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0072",
+    "target_qty": 15,
+    "pick_face_qty": 7,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0073",
+    "target_qty": 12,
+    "pick_face_qty": 9,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0074",
+    "target_qty": 14,
+    "pick_face_qty": 6,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0075",
+    "target_qty": 12,
+    "pick_face_qty": 8,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0076",
+    "target_qty": 10,
+    "pick_face_qty": 8,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0077",
+    "target_qty": 13,
+    "pick_face_qty": 10,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0078",
+    "target_qty": 13,
+    "pick_face_qty": 6,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0079",
+    "target_qty": 7,
+    "pick_face_qty": 4,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0080",
+    "target_qty": 13,
+    "pick_face_qty": 9,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0081",
+    "target_qty": 12,
+    "pick_face_qty": 10,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0082",
+    "target_qty": 18,
+    "pick_face_qty": 10,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0083",
+    "target_qty": 10,
+    "pick_face_qty": 6,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0084",
+    "target_qty": 17,
+    "pick_face_qty": 10,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0085",
+    "target_qty": 11,
+    "pick_face_qty": 9,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0086",
+    "target_qty": 12,
+    "pick_face_qty": 10,
+    "reserve_qty": 1
+  },
+  {
+    "job_id": "WK0087",
+    "target_qty": 8,
+    "pick_face_qty": 6,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0088",
+    "target_qty": 12,
+    "pick_face_qty": 8,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0089",
+    "target_qty": 13,
+    "pick_face_qty": 6,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0090",
+    "target_qty": 8,
+    "pick_face_qty": 4,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0091",
+    "target_qty": 12,
+    "pick_face_qty": 10,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0092",
+    "target_qty": 13,
+    "pick_face_qty": 5,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0093",
+    "target_qty": 7,
+    "pick_face_qty": 4,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0094",
+    "target_qty": 15,
+    "pick_face_qty": 7,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0095",
+    "target_qty": 16,
+    "pick_face_qty": 10,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0096",
+    "target_qty": 10,
+    "pick_face_qty": 6,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0097",
+    "target_qty": 14,
+    "pick_face_qty": 7,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0098",
+    "target_qty": 14,
+    "pick_face_qty": 9,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0099",
+    "target_qty": 14,
+    "pick_face_qty": 6,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0100",
+    "target_qty": 11,
+    "pick_face_qty": 7,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0101",
+    "target_qty": 16,
+    "pick_face_qty": 8,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0102",
+    "target_qty": 13,
+    "pick_face_qty": 5,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0103",
+    "target_qty": 12,
+    "pick_face_qty": 4,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0104",
+    "target_qty": 11,
+    "pick_face_qty": 6,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0105",
+    "target_qty": 13,
+    "pick_face_qty": 7,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0106",
+    "target_qty": 8,
+    "pick_face_qty": 4,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0107",
+    "target_qty": 14,
+    "pick_face_qty": 8,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0108",
+    "target_qty": 12,
+    "pick_face_qty": 4,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0109",
+    "target_qty": 10,
+    "pick_face_qty": 5,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0110",
+    "target_qty": 10,
+    "pick_face_qty": 8,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0111",
+    "target_qty": 14,
+    "pick_face_qty": 10,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0112",
+    "target_qty": 8,
+    "pick_face_qty": 5,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0113",
+    "target_qty": 8,
+    "pick_face_qty": 6,
+    "reserve_qty": 1
+  },
+  {
+    "job_id": "WK0114",
+    "target_qty": 15,
+    "pick_face_qty": 9,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0115",
+    "target_qty": 13,
+    "pick_face_qty": 10,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0116",
+    "target_qty": 12,
+    "pick_face_qty": 4,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0117",
+    "target_qty": 16,
+    "pick_face_qty": 8,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0118",
+    "target_qty": 14,
+    "pick_face_qty": 8,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0119",
+    "target_qty": 7,
+    "pick_face_qty": 5,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0120",
+    "target_qty": 10,
+    "pick_face_qty": 5,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0121",
+    "target_qty": 12,
+    "pick_face_qty": 9,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0122",
+    "target_qty": 15,
+    "pick_face_qty": 9,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0123",
+    "target_qty": 13,
+    "pick_face_qty": 5,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0124",
+    "target_qty": 13,
+    "pick_face_qty": 9,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0125",
+    "target_qty": 16,
+    "pick_face_qty": 9,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0126",
+    "target_qty": 12,
+    "pick_face_qty": 7,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0127",
+    "target_qty": 14,
+    "pick_face_qty": 6,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0128",
+    "target_qty": 13,
+    "pick_face_qty": 9,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0129",
+    "target_qty": 9,
+    "pick_face_qty": 5,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0130",
+    "target_qty": 12,
+    "pick_face_qty": 8,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0131",
+    "target_qty": 10,
+    "pick_face_qty": 8,
+    "reserve_qty": 1
+  },
+  {
+    "job_id": "WK0132",
+    "target_qty": 10,
+    "pick_face_qty": 8,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0133",
+    "target_qty": 15,
+    "pick_face_qty": 8,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0134",
+    "target_qty": 13,
+    "pick_face_qty": 6,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0135",
+    "target_qty": 16,
+    "pick_face_qty": 9,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0136",
+    "target_qty": 16,
+    "pick_face_qty": 9,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0137",
+    "target_qty": 10,
+    "pick_face_qty": 7,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0138",
+    "target_qty": 11,
+    "pick_face_qty": 7,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0139",
+    "target_qty": 11,
+    "pick_face_qty": 8,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0140",
+    "target_qty": 14,
+    "pick_face_qty": 8,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0141",
+    "target_qty": 11,
+    "pick_face_qty": 5,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0142",
+    "target_qty": 15,
+    "pick_face_qty": 7,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0143",
+    "target_qty": 7,
+    "pick_face_qty": 4,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0144",
+    "target_qty": 14,
+    "pick_face_qty": 8,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0145",
+    "target_qty": 14,
+    "pick_face_qty": 10,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0146",
+    "target_qty": 8,
+    "pick_face_qty": 6,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0147",
+    "target_qty": 13,
+    "pick_face_qty": 7,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0148",
+    "target_qty": 11,
+    "pick_face_qty": 5,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0149",
+    "target_qty": 11,
+    "pick_face_qty": 8,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0150",
+    "target_qty": 14,
+    "pick_face_qty": 9,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0151",
+    "target_qty": 9,
+    "pick_face_qty": 6,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0152",
+    "target_qty": 12,
+    "pick_face_qty": 7,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0153",
+    "target_qty": 15,
+    "pick_face_qty": 7,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0154",
+    "target_qty": 12,
+    "pick_face_qty": 8,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0155",
+    "target_qty": 12,
+    "pick_face_qty": 9,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0156",
+    "target_qty": 11,
+    "pick_face_qty": 6,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0157",
+    "target_qty": 6,
+    "pick_face_qty": 4,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0158",
+    "target_qty": 11,
+    "pick_face_qty": 4,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0159",
+    "target_qty": 9,
+    "pick_face_qty": 4,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0160",
+    "target_qty": 10,
+    "pick_face_qty": 6,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0161",
+    "target_qty": 12,
+    "pick_face_qty": 6,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0162",
+    "target_qty": 11,
+    "pick_face_qty": 8,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0163",
+    "target_qty": 13,
+    "pick_face_qty": 9,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0164",
+    "target_qty": 13,
+    "pick_face_qty": 6,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0165",
+    "target_qty": 8,
+    "pick_face_qty": 6,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0166",
+    "target_qty": 12,
+    "pick_face_qty": 5,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0167",
+    "target_qty": 6,
+    "pick_face_qty": 4,
+    "reserve_qty": 1
+  },
+  {
+    "job_id": "WK0168",
+    "target_qty": 11,
+    "pick_face_qty": 8,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0169",
+    "target_qty": 13,
+    "pick_face_qty": 5,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0170",
+    "target_qty": 16,
+    "pick_face_qty": 10,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0171",
+    "target_qty": 8,
+    "pick_face_qty": 6,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0172",
+    "target_qty": 9,
+    "pick_face_qty": 4,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0173",
+    "target_qty": 14,
+    "pick_face_qty": 7,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0174",
+    "target_qty": 11,
+    "pick_face_qty": 8,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0175",
+    "target_qty": 12,
+    "pick_face_qty": 5,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0176",
+    "target_qty": 10,
+    "pick_face_qty": 5,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0177",
+    "target_qty": 12,
+    "pick_face_qty": 7,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0178",
+    "target_qty": 12,
+    "pick_face_qty": 8,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0179",
+    "target_qty": 9,
+    "pick_face_qty": 7,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0180",
+    "target_qty": 13,
+    "pick_face_qty": 5,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0181",
+    "target_qty": 14,
+    "pick_face_qty": 7,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0182",
+    "target_qty": 11,
+    "pick_face_qty": 8,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0183",
+    "target_qty": 8,
+    "pick_face_qty": 5,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0184",
+    "target_qty": 13,
+    "pick_face_qty": 10,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0185",
+    "target_qty": 14,
+    "pick_face_qty": 7,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0186",
+    "target_qty": 7,
+    "pick_face_qty": 4,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0187",
+    "target_qty": 11,
+    "pick_face_qty": 5,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0188",
+    "target_qty": 14,
+    "pick_face_qty": 6,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0189",
+    "target_qty": 10,
+    "pick_face_qty": 4,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0190",
+    "target_qty": 17,
+    "pick_face_qty": 10,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0191",
+    "target_qty": 9,
+    "pick_face_qty": 5,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0192",
+    "target_qty": 14,
+    "pick_face_qty": 7,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0193",
+    "target_qty": 14,
+    "pick_face_qty": 6,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0194",
+    "target_qty": 15,
+    "pick_face_qty": 8,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0195",
+    "target_qty": 9,
+    "pick_face_qty": 7,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0196",
+    "target_qty": 11,
+    "pick_face_qty": 8,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0197",
+    "target_qty": 13,
+    "pick_face_qty": 9,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0198",
+    "target_qty": 12,
+    "pick_face_qty": 6,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0199",
+    "target_qty": 10,
+    "pick_face_qty": 4,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0200",
+    "target_qty": 11,
+    "pick_face_qty": 7,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0201",
+    "target_qty": 18,
+    "pick_face_qty": 10,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0202",
+    "target_qty": 13,
+    "pick_face_qty": 6,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0203",
+    "target_qty": 9,
+    "pick_face_qty": 7,
+    "reserve_qty": 1
+  },
+  {
+    "job_id": "WK0204",
+    "target_qty": 7,
+    "pick_face_qty": 4,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0205",
+    "target_qty": 10,
+    "pick_face_qty": 4,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0206",
+    "target_qty": 15,
+    "pick_face_qty": 10,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0207",
+    "target_qty": 9,
+    "pick_face_qty": 6,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0208",
+    "target_qty": 9,
+    "pick_face_qty": 7,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0209",
+    "target_qty": 16,
+    "pick_face_qty": 8,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0210",
+    "target_qty": 10,
+    "pick_face_qty": 7,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0211",
+    "target_qty": 15,
+    "pick_face_qty": 10,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0212",
+    "target_qty": 14,
+    "pick_face_qty": 10,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0213",
+    "target_qty": 14,
+    "pick_face_qty": 7,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0214",
+    "target_qty": 12,
+    "pick_face_qty": 4,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0215",
+    "target_qty": 10,
+    "pick_face_qty": 7,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0216",
+    "target_qty": 14,
+    "pick_face_qty": 7,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0217",
+    "target_qty": 13,
+    "pick_face_qty": 9,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0218",
+    "target_qty": 15,
+    "pick_face_qty": 7,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0219",
+    "target_qty": 11,
+    "pick_face_qty": 7,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0220",
+    "target_qty": 8,
+    "pick_face_qty": 6,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0221",
+    "target_qty": 14,
+    "pick_face_qty": 10,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0222",
+    "target_qty": 8,
+    "pick_face_qty": 6,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0223",
+    "target_qty": 8,
+    "pick_face_qty": 5,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0224",
+    "target_qty": 16,
+    "pick_face_qty": 10,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0225",
+    "target_qty": 9,
+    "pick_face_qty": 4,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0226",
+    "target_qty": 10,
+    "pick_face_qty": 6,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0227",
+    "target_qty": 14,
+    "pick_face_qty": 9,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0228",
+    "target_qty": 17,
+    "pick_face_qty": 9,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0229",
+    "target_qty": 10,
+    "pick_face_qty": 5,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0230",
+    "target_qty": 14,
+    "pick_face_qty": 8,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0231",
+    "target_qty": 13,
+    "pick_face_qty": 6,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0232",
+    "target_qty": 11,
+    "pick_face_qty": 4,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0233",
+    "target_qty": 16,
+    "pick_face_qty": 9,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0234",
+    "target_qty": 15,
+    "pick_face_qty": 9,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0235",
+    "target_qty": 12,
+    "pick_face_qty": 10,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0236",
+    "target_qty": 7,
+    "pick_face_qty": 5,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0237",
+    "target_qty": 10,
+    "pick_face_qty": 7,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0238",
+    "target_qty": 10,
+    "pick_face_qty": 5,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0239",
+    "target_qty": 8,
+    "pick_face_qty": 5,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0240",
+    "target_qty": 10,
+    "pick_face_qty": 7,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0241",
+    "target_qty": 14,
+    "pick_face_qty": 9,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0242",
+    "target_qty": 12,
+    "pick_face_qty": 8,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0243",
+    "target_qty": 13,
+    "pick_face_qty": 5,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0244",
+    "target_qty": 18,
+    "pick_face_qty": 10,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0245",
+    "target_qty": 8,
+    "pick_face_qty": 5,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0246",
+    "target_qty": 8,
+    "pick_face_qty": 5,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0247",
+    "target_qty": 15,
+    "pick_face_qty": 10,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0248",
+    "target_qty": 11,
+    "pick_face_qty": 8,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0249",
+    "target_qty": 10,
+    "pick_face_qty": 4,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0250",
+    "target_qty": 14,
+    "pick_face_qty": 9,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0251",
+    "target_qty": 10,
+    "pick_face_qty": 7,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0252",
+    "target_qty": 10,
+    "pick_face_qty": 5,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0253",
+    "target_qty": 8,
+    "pick_face_qty": 6,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0254",
+    "target_qty": 13,
+    "pick_face_qty": 6,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0255",
+    "target_qty": 9,
+    "pick_face_qty": 4,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0256",
+    "target_qty": 12,
+    "pick_face_qty": 7,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0257",
+    "target_qty": 10,
+    "pick_face_qty": 6,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0258",
+    "target_qty": 7,
+    "pick_face_qty": 5,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0259",
+    "target_qty": 15,
+    "pick_face_qty": 8,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0260",
+    "target_qty": 12,
+    "pick_face_qty": 9,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0261",
+    "target_qty": 15,
+    "pick_face_qty": 9,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0262",
+    "target_qty": 16,
+    "pick_face_qty": 8,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0263",
+    "target_qty": 6,
+    "pick_face_qty": 4,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0264",
+    "target_qty": 16,
+    "pick_face_qty": 8,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0265",
+    "target_qty": 11,
+    "pick_face_qty": 5,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0266",
+    "target_qty": 10,
+    "pick_face_qty": 7,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0267",
+    "target_qty": 13,
+    "pick_face_qty": 6,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0268",
+    "target_qty": 11,
+    "pick_face_qty": 6,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0269",
+    "target_qty": 11,
+    "pick_face_qty": 6,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0270",
+    "target_qty": 10,
+    "pick_face_qty": 8,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0271",
+    "target_qty": 9,
+    "pick_face_qty": 5,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0272",
+    "target_qty": 14,
+    "pick_face_qty": 6,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0273",
+    "target_qty": 7,
+    "pick_face_qty": 5,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0274",
+    "target_qty": 13,
+    "pick_face_qty": 7,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0275",
+    "target_qty": 16,
+    "pick_face_qty": 8,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0276",
+    "target_qty": 10,
+    "pick_face_qty": 6,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0277",
+    "target_qty": 17,
+    "pick_face_qty": 10,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0278",
+    "target_qty": 12,
+    "pick_face_qty": 10,
+    "reserve_qty": 2
+  },
+  {
+    "job_id": "WK0279",
+    "target_qty": 17,
+    "pick_face_qty": 9,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0280",
+    "target_qty": 12,
+    "pick_face_qty": 9,
+    "reserve_qty": 3
+  },
+  {
+    "job_id": "WK0281",
+    "target_qty": 13,
+    "pick_face_qty": 7,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0282",
+    "target_qty": 12,
+    "pick_face_qty": 6,
+    "reserve_qty": 6
+  },
+  {
+    "job_id": "WK0283",
+    "target_qty": 15,
+    "pick_face_qty": 10,
+    "reserve_qty": 5
+  },
+  {
+    "job_id": "WK0284",
+    "target_qty": 9,
+    "pick_face_qty": 4,
+    "reserve_qty": 4
+  },
+  {
+    "job_id": "WK0285",
+    "target_qty": 16,
+    "pick_face_qty": 8,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0286",
+    "target_qty": 12,
+    "pick_face_qty": 5,
+    "reserve_qty": 7
+  },
+  {
+    "job_id": "WK0287",
+    "target_qty": 14,
+    "pick_face_qty": 6,
+    "reserve_qty": 8
+  },
+  {
+    "job_id": "WK0288",
+    "target_qty": 16,
+    "pick_face_qty": 8,
+    "reserve_qty": 8
+  }
+]

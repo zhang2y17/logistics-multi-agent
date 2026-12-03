@@ -1,0 +1,15 @@
+{
+  "scope": "quote_cases; rules; SQLite; no model; graph initialization excluded",
+  "unit": "ms",
+  "p95_method": "nearest rank",
+  "baseline": {
+    "n": 800,
+    "p50": 4.2,
+    "p95": 4.87
+  },
+  "multi_agent": {
+    "n": 800,
+    "p50": 11.83,
+    "p95": 13.07
+  }
+}

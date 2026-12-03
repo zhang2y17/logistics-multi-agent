@@ -1,0 +1,842 @@
+[
+  {
+    "sku_id": "SKU0001",
+    "name": "面粉001",
+    "unit_weight_kg": 13.53,
+    "unit_volume_m3": 0.1349,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0002",
+    "name": "食用油002",
+    "unit_weight_kg": 11.21,
+    "unit_volume_m3": 0.502,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0003",
+    "name": "洗衣液003",
+    "unit_weight_kg": 62.87,
+    "unit_volume_m3": 0.1326,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0004",
+    "name": "瓷砖004",
+    "unit_weight_kg": 69.45,
+    "unit_volume_m3": 0.0775,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0005",
+    "name": "轴承005",
+    "unit_weight_kg": 30.24,
+    "unit_volume_m3": 0.3843,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0006",
+    "name": "化肥006",
+    "unit_weight_kg": 71.31,
+    "unit_volume_m3": 0.2525,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0007",
+    "name": "电饭煲007",
+    "unit_weight_kg": 3.01,
+    "unit_volume_m3": 0.1972,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0008",
+    "name": "纸箱008",
+    "unit_weight_kg": 17.6,
+    "unit_volume_m3": 0.0724,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0009",
+    "name": "饮料009",
+    "unit_weight_kg": 60.09,
+    "unit_volume_m3": 0.2434,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0010",
+    "name": "饲料010",
+    "unit_weight_kg": 27.96,
+    "unit_volume_m3": 0.0251,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0011",
+    "name": "面粉011",
+    "unit_weight_kg": 2.87,
+    "unit_volume_m3": 0.5157,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0012",
+    "name": "食用油012",
+    "unit_weight_kg": 6.97,
+    "unit_volume_m3": 0.4305,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0013",
+    "name": "洗衣液013",
+    "unit_weight_kg": 32.12,
+    "unit_volume_m3": 0.1669,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0014",
+    "name": "瓷砖014",
+    "unit_weight_kg": 7.98,
+    "unit_volume_m3": 0.2088,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0015",
+    "name": "轴承015",
+    "unit_weight_kg": 32.16,
+    "unit_volume_m3": 0.3783,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0016",
+    "name": "化肥016",
+    "unit_weight_kg": 14.35,
+    "unit_volume_m3": 0.175,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0017",
+    "name": "电饭煲017",
+    "unit_weight_kg": 64.59,
+    "unit_volume_m3": 0.2029,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0018",
+    "name": "纸箱018",
+    "unit_weight_kg": 78.67,
+    "unit_volume_m3": 0.3497,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0019",
+    "name": "饮料019",
+    "unit_weight_kg": 53.82,
+    "unit_volume_m3": 0.5251,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0020",
+    "name": "饲料020",
+    "unit_weight_kg": 26.6,
+    "unit_volume_m3": 0.5084,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0021",
+    "name": "面粉021",
+    "unit_weight_kg": 14.87,
+    "unit_volume_m3": 0.4593,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0022",
+    "name": "食用油022",
+    "unit_weight_kg": 68.83,
+    "unit_volume_m3": 0.3813,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0023",
+    "name": "洗衣液023",
+    "unit_weight_kg": 48.45,
+    "unit_volume_m3": 0.1535,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0024",
+    "name": "瓷砖024",
+    "unit_weight_kg": 35.91,
+    "unit_volume_m3": 0.2214,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0025",
+    "name": "轴承025",
+    "unit_weight_kg": 78.02,
+    "unit_volume_m3": 0.1751,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0026",
+    "name": "化肥026",
+    "unit_weight_kg": 71.85,
+    "unit_volume_m3": 0.4091,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0027",
+    "name": "电饭煲027",
+    "unit_weight_kg": 22.12,
+    "unit_volume_m3": 0.0837,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0028",
+    "name": "纸箱028",
+    "unit_weight_kg": 79.26,
+    "unit_volume_m3": 0.4281,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0029",
+    "name": "饮料029",
+    "unit_weight_kg": 69.09,
+    "unit_volume_m3": 0.1956,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0030",
+    "name": "饲料030",
+    "unit_weight_kg": 59.03,
+    "unit_volume_m3": 0.4026,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0031",
+    "name": "面粉031",
+    "unit_weight_kg": 70.31,
+    "unit_volume_m3": 0.3196,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0032",
+    "name": "食用油032",
+    "unit_weight_kg": 32.84,
+    "unit_volume_m3": 0.1921,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0033",
+    "name": "洗衣液033",
+    "unit_weight_kg": 48.02,
+    "unit_volume_m3": 0.2272,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0034",
+    "name": "瓷砖034",
+    "unit_weight_kg": 56.75,
+    "unit_volume_m3": 0.0472,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0035",
+    "name": "轴承035",
+    "unit_weight_kg": 38.55,
+    "unit_volume_m3": 0.3183,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0036",
+    "name": "化肥036",
+    "unit_weight_kg": 39.95,
+    "unit_volume_m3": 0.0051,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0037",
+    "name": "电饭煲037",
+    "unit_weight_kg": 3.06,
+    "unit_volume_m3": 0.4905,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0038",
+    "name": "纸箱038",
+    "unit_weight_kg": 28.62,
+    "unit_volume_m3": 0.0107,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0039",
+    "name": "饮料039",
+    "unit_weight_kg": 63.07,
+    "unit_volume_m3": 0.0875,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0040",
+    "name": "饲料040",
+    "unit_weight_kg": 61.85,
+    "unit_volume_m3": 0.223,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0041",
+    "name": "面粉041",
+    "unit_weight_kg": 52.31,
+    "unit_volume_m3": 0.3061,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0042",
+    "name": "食用油042",
+    "unit_weight_kg": 34.71,
+    "unit_volume_m3": 0.1683,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0043",
+    "name": "洗衣液043",
+    "unit_weight_kg": 44.49,
+    "unit_volume_m3": 0.2994,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0044",
+    "name": "瓷砖044",
+    "unit_weight_kg": 30.8,
+    "unit_volume_m3": 0.3217,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0045",
+    "name": "轴承045",
+    "unit_weight_kg": 61.2,
+    "unit_volume_m3": 0.0776,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0046",
+    "name": "化肥046",
+    "unit_weight_kg": 61.16,
+    "unit_volume_m3": 0.4579,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0047",
+    "name": "电饭煲047",
+    "unit_weight_kg": 24.36,
+    "unit_volume_m3": 0.4204,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0048",
+    "name": "纸箱048",
+    "unit_weight_kg": 52.07,
+    "unit_volume_m3": 0.1809,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0049",
+    "name": "饮料049",
+    "unit_weight_kg": 32.13,
+    "unit_volume_m3": 0.3053,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0050",
+    "name": "饲料050",
+    "unit_weight_kg": 2.24,
+    "unit_volume_m3": 0.0252,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0051",
+    "name": "面粉051",
+    "unit_weight_kg": 19.97,
+    "unit_volume_m3": 0.2263,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0052",
+    "name": "食用油052",
+    "unit_weight_kg": 63.3,
+    "unit_volume_m3": 0.2535,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0053",
+    "name": "洗衣液053",
+    "unit_weight_kg": 47.01,
+    "unit_volume_m3": 0.389,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0054",
+    "name": "瓷砖054",
+    "unit_weight_kg": 65.04,
+    "unit_volume_m3": 0.0528,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0055",
+    "name": "轴承055",
+    "unit_weight_kg": 35.71,
+    "unit_volume_m3": 0.4378,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0056",
+    "name": "化肥056",
+    "unit_weight_kg": 75.21,
+    "unit_volume_m3": 0.0786,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0057",
+    "name": "电饭煲057",
+    "unit_weight_kg": 10.81,
+    "unit_volume_m3": 0.1093,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0058",
+    "name": "纸箱058",
+    "unit_weight_kg": 47.7,
+    "unit_volume_m3": 0.3952,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0059",
+    "name": "饮料059",
+    "unit_weight_kg": 73.39,
+    "unit_volume_m3": 0.4003,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0060",
+    "name": "饲料060",
+    "unit_weight_kg": 74.85,
+    "unit_volume_m3": 0.5347,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0061",
+    "name": "面粉061",
+    "unit_weight_kg": 61.79,
+    "unit_volume_m3": 0.2187,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0062",
+    "name": "食用油062",
+    "unit_weight_kg": 29.62,
+    "unit_volume_m3": 0.1576,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0063",
+    "name": "洗衣液063",
+    "unit_weight_kg": 6.51,
+    "unit_volume_m3": 0.5057,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0064",
+    "name": "瓷砖064",
+    "unit_weight_kg": 64.59,
+    "unit_volume_m3": 0.2702,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0065",
+    "name": "轴承065",
+    "unit_weight_kg": 18.48,
+    "unit_volume_m3": 0.252,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0066",
+    "name": "化肥066",
+    "unit_weight_kg": 54.35,
+    "unit_volume_m3": 0.1061,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0067",
+    "name": "电饭煲067",
+    "unit_weight_kg": 26.36,
+    "unit_volume_m3": 0.2369,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0068",
+    "name": "纸箱068",
+    "unit_weight_kg": 18.48,
+    "unit_volume_m3": 0.3168,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0069",
+    "name": "饮料069",
+    "unit_weight_kg": 26.03,
+    "unit_volume_m3": 0.0079,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0070",
+    "name": "饲料070",
+    "unit_weight_kg": 41.22,
+    "unit_volume_m3": 0.5384,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0071",
+    "name": "面粉071",
+    "unit_weight_kg": 64.12,
+    "unit_volume_m3": 0.147,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0072",
+    "name": "食用油072",
+    "unit_weight_kg": 45.99,
+    "unit_volume_m3": 0.2548,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0073",
+    "name": "洗衣液073",
+    "unit_weight_kg": 28.0,
+    "unit_volume_m3": 0.0697,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0074",
+    "name": "瓷砖074",
+    "unit_weight_kg": 6.85,
+    "unit_volume_m3": 0.1461,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0075",
+    "name": "轴承075",
+    "unit_weight_kg": 60.76,
+    "unit_volume_m3": 0.5217,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0076",
+    "name": "化肥076",
+    "unit_weight_kg": 74.72,
+    "unit_volume_m3": 0.5495,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0077",
+    "name": "电饭煲077",
+    "unit_weight_kg": 71.92,
+    "unit_volume_m3": 0.2154,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0078",
+    "name": "纸箱078",
+    "unit_weight_kg": 9.93,
+    "unit_volume_m3": 0.3576,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0079",
+    "name": "饮料079",
+    "unit_weight_kg": 65.91,
+    "unit_volume_m3": 0.2934,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0080",
+    "name": "饲料080",
+    "unit_weight_kg": 7.01,
+    "unit_volume_m3": 0.2448,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0081",
+    "name": "面粉081",
+    "unit_weight_kg": 39.7,
+    "unit_volume_m3": 0.2719,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0082",
+    "name": "食用油082",
+    "unit_weight_kg": 56.53,
+    "unit_volume_m3": 0.1766,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0083",
+    "name": "洗衣液083",
+    "unit_weight_kg": 7.73,
+    "unit_volume_m3": 0.0827,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0084",
+    "name": "瓷砖084",
+    "unit_weight_kg": 37.6,
+    "unit_volume_m3": 0.3692,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0085",
+    "name": "轴承085",
+    "unit_weight_kg": 69.1,
+    "unit_volume_m3": 0.2822,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0086",
+    "name": "化肥086",
+    "unit_weight_kg": 74.12,
+    "unit_volume_m3": 0.2093,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0087",
+    "name": "电饭煲087",
+    "unit_weight_kg": 65.78,
+    "unit_volume_m3": 0.5094,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0088",
+    "name": "纸箱088",
+    "unit_weight_kg": 45.3,
+    "unit_volume_m3": 0.1782,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0089",
+    "name": "饮料089",
+    "unit_weight_kg": 52.58,
+    "unit_volume_m3": 0.1385,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0090",
+    "name": "饲料090",
+    "unit_weight_kg": 76.05,
+    "unit_volume_m3": 0.1809,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0091",
+    "name": "面粉091",
+    "unit_weight_kg": 6.24,
+    "unit_volume_m3": 0.4009,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0092",
+    "name": "食用油092",
+    "unit_weight_kg": 79.55,
+    "unit_volume_m3": 0.0308,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0093",
+    "name": "洗衣液093",
+    "unit_weight_kg": 65.41,
+    "unit_volume_m3": 0.509,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0094",
+    "name": "瓷砖094",
+    "unit_weight_kg": 61.44,
+    "unit_volume_m3": 0.4281,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0095",
+    "name": "轴承095",
+    "unit_weight_kg": 14.21,
+    "unit_volume_m3": 0.4906,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0096",
+    "name": "化肥096",
+    "unit_weight_kg": 57.44,
+    "unit_volume_m3": 0.2328,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0097",
+    "name": "电饭煲097",
+    "unit_weight_kg": 73.44,
+    "unit_volume_m3": 0.4326,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0098",
+    "name": "纸箱098",
+    "unit_weight_kg": 71.6,
+    "unit_volume_m3": 0.0971,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0099",
+    "name": "饮料099",
+    "unit_weight_kg": 38.29,
+    "unit_volume_m3": 0.0706,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0100",
+    "name": "饲料100",
+    "unit_weight_kg": 36.53,
+    "unit_volume_m3": 0.2434,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0101",
+    "name": "面粉101",
+    "unit_weight_kg": 38.35,
+    "unit_volume_m3": 0.1468,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0102",
+    "name": "食用油102",
+    "unit_weight_kg": 27.27,
+    "unit_volume_m3": 0.4943,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0103",
+    "name": "洗衣液103",
+    "unit_weight_kg": 55.32,
+    "unit_volume_m3": 0.3445,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0104",
+    "name": "瓷砖104",
+    "unit_weight_kg": 26.45,
+    "unit_volume_m3": 0.2741,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0105",
+    "name": "轴承105",
+    "unit_weight_kg": 10.53,
+    "unit_volume_m3": 0.2864,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0106",
+    "name": "化肥106",
+    "unit_weight_kg": 59.48,
+    "unit_volume_m3": 0.0739,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0107",
+    "name": "电饭煲107",
+    "unit_weight_kg": 41.97,
+    "unit_volume_m3": 0.0442,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0108",
+    "name": "纸箱108",
+    "unit_weight_kg": 21.48,
+    "unit_volume_m3": 0.335,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0109",
+    "name": "饮料109",
+    "unit_weight_kg": 71.44,
+    "unit_volume_m3": 0.2974,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0110",
+    "name": "饲料110",
+    "unit_weight_kg": 24.59,
+    "unit_volume_m3": 0.016,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0111",
+    "name": "面粉111",
+    "unit_weight_kg": 62.86,
+    "unit_volume_m3": 0.4941,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0112",
+    "name": "食用油112",
+    "unit_weight_kg": 13.06,
+    "unit_volume_m3": 0.2069,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0113",
+    "name": "洗衣液113",
+    "unit_weight_kg": 6.56,
+    "unit_volume_m3": 0.1846,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0114",
+    "name": "瓷砖114",
+    "unit_weight_kg": 45.65,
+    "unit_volume_m3": 0.2922,
+    "category": "家电"
+  },
+  {
+    "sku_id": "SKU0115",
+    "name": "轴承115",
+    "unit_weight_kg": 29.87,
+    "unit_volume_m3": 0.3089,
+    "category": "食品"
+  },
+  {
+    "sku_id": "SKU0116",
+    "name": "化肥116",
+    "unit_weight_kg": 70.32,
+    "unit_volume_m3": 0.0276,
+    "category": "日化"
+  },
+  {
+    "sku_id": "SKU0117",
+    "name": "电饭煲117",
+    "unit_weight_kg": 29.11,
+    "unit_volume_m3": 0.2143,
+    "category": "建材"
+  },
+  {
+    "sku_id": "SKU0118",
+    "name": "纸箱118",
+    "unit_weight_kg": 79.71,
+    "unit_volume_m3": 0.1936,
+    "category": "汽配"
+  },
+  {
+    "sku_id": "SKU0119",
+    "name": "饮料119",
+    "unit_weight_kg": 64.83,
+    "unit_volume_m3": 0.1509,
+    "category": "农资"
+  },
+  {
+    "sku_id": "SKU0120",
+    "name": "饲料120",
+    "unit_weight_kg": 7.27,
+    "unit_volume_m3": 0.468,
+    "category": "家电"
+  }
+]

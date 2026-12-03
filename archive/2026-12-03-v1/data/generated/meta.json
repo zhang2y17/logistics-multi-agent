@@ -1,0 +1,21 @@
+{
+  "seed": 20261202,
+  "volumetric_kg_per_m3": 250.0,
+  "counts": {
+    "cities": 22,
+    "lanes": 220,
+    "lanes_without_contract": 12,
+    "lanes_expired_only": 12,
+    "carriers": 36,
+    "rate_cards": 601,
+    "warehouses": 3,
+    "bins": 120,
+    "skus": 120,
+    "inventory_rows": 317,
+    "capacity_rows": 1620,
+    "quote_cases": 400,
+    "evidence_cases": 400,
+    "exception_cases": 240,
+    "exception_controls": 40
+  }
+}
